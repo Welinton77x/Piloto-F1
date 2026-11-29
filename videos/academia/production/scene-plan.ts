@@ -31,7 +31,7 @@ export type ScenePlan = {
 export const videoConfig: VideoConfig = {width: 1080, height: 1920, fps: 30, durationInFrames: 2566, theme: "academia", language: "pt-BR"};
 export const tts = {provider: "elevenlabs", voiceName: "Will - Deep", voiceId: "CstacWqMhJQlnfLPxRG4", model: "eleven_v4", settings: {stability: 0.5, similarity_boost: 0.75}} as const;
 export const finalTargetSeconds = 90;
-export const captionReplace = {"dois mil": "2000"} as const;
+export const captionReplace = {} as const;
 
 export const scenes: ScenePlan[] = [
   {
@@ -46,10 +46,10 @@ export const scenes: ScenePlan[] = [
   },
   {
     id: "s2", startFrame: 173, durationInFrames: 309, voKey: "s2", set: "academia",
-    narration: "Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, modelo Cavaleiro 2000, com capa vermelha e trilha sonora própria.",
+    narration: "Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, com capa vermelha e trilha sonora própria.",
     delivery: "Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, modelo Cavaleiro dois mil, com capa vermelha e trilha sonora própria.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #1", f: 0}, {kind: "doc", text: "CAVALEIRO 2000|Armadura medieval · 47 kg|Capa vermelha · Trilha sonora inclusa", f: 190}],
+    badges: [{kind: "dica", text: "NUNCA #1", f: 0}, {kind: "doc", text: "ARMADURA MEDIEVAL|47 kg · Capa vermelha|Trilha sonora inclusa", f: 190}],
     highlights: ["armadura", "chinelo", "capa"], captions: "word-by-word",
     audioCues: [],
     moods: {prof: [{f: 0, mood: "sereno"}], trainer: [{f: 0, mood: "surpreso"}]},

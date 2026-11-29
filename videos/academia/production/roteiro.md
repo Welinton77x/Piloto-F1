@@ -1,4 +1,4 @@
-# Roteiro v1 — "Primeiro dia na academia? Então nunca faça essas 5 coisas" (sem sentido, ~1:30)
+# Roteiro v1.1 (sem "modelo Cavaleiro 2000") — "Primeiro dia na academia? Então nunca faça essas 5 coisas" (sem sentido, ~1:30)
 
 Origem: pedido do usuário "Faz outro vídeo sem sentido para mim, que seja bem engraçado". Segue o `videos/GUIA-DO-CANAL.md` e o formato do vídeo do encontro, que o usuário aprovou. Status: **AGUARDANDO APROVAÇÃO**.
 
@@ -8,7 +8,7 @@ Origem: pedido do usuário "Faz outro vídeo sem sentido para mim, que seja bem 
 - Termos pomposos: "HIPERTROFIA HISTÓRICA" e "TREINO LÍRICO".
 - Reviravolta no final, que volta nas piadas anteriores (a armadura e o Valdemar).
 - **Ponte com o vídeo da padaria**: o Professor sai voando da esteira e pousa na padaria do primeiro vídeo.
-- Marcas inventadas ("Cavaleiro 2000").
+- Sem marca/modelo na armadura (pedido do usuário).
 - Sem fato real.
 
 ## 1. Briefing
@@ -27,7 +27,7 @@ Origem: pedido do usuário "Faz outro vídeo sem sentido para mim, que seja bem 
 | Timestamp (Início - Fim) | Quadro (Frame Inicial - Final a 30 fps) | Narração (Locução TTS) | Descrição da Cena & Câmera | Props & Elementos 3D/2D | Animações & Transições (Remotion Props / Spring / Interpolate) | Badges & Textos (Highlights) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 00:00:00 - 00:05:23 | 0 - 173 | Primeiro dia na academia? Então nunca faça essas cinco coisas. | Plano aberto da academia; o Professor entra **de jaleco**, olhando tudo com cara de espanto; o personal acena. | Academia completa. | Professor entra x 8 → 3 (caminhada, jaleco com física); câmera aproxima. | Título "Primeiro dia na **academia**?" no alto; contador "5 COISAS" no alto. |
-| 00:05:23 - 00:16:02 | 173 - 482 | Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, modelo Cavaleiro 2000, com capa vermelha e trilha sonora própria. | A porta se abre em contraluz, com fumaça e **holofote**: o Professor entra **de armadura prateada** (elmo com o bigode aparecendo), **capa vermelha** esvoaçando e **trombetas** tocando. Ele anda devagar, "tlec, tlec". | Armadura (peitoral, ombreiras, elmo com viseira); capa; fumaça; holofote; 2 trombetas no ar. | Entrada em câmera lenta; capa balança (seno); cada passo faz a câmera tremer de leve. | **NUNCA #1**; **ficha no alto**: "CAVALEIRO 2000 · Armadura medieval · 47 kg · Capa vermelha · Trilha sonora inclusa". |
+| 00:05:23 - 00:16:02 | 173 - 482 | Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, com capa vermelha e trilha sonora própria. | A porta se abre em contraluz, com fumaça e **holofote**: o Professor entra **de armadura prateada** (elmo com o bigode aparecendo), **capa vermelha** esvoaçando e **trombetas** tocando. Ele anda devagar, "tlec, tlec". | Armadura (peitoral, ombreiras, elmo com viseira); capa; fumaça; holofote; 2 trombetas no ar. | Entrada em câmera lenta; capa balança (seno); cada passo faz a câmera tremer de leve. | **NUNCA #1**; **ficha no alto**: "ARMADURA MEDIEVAL · 47 kg · Capa vermelha|Trilha sonora inclusa". |
 | 00:16:02 - 00:23:15 | 482 - 705 | O personal vai achar que você veio treinar pra uma guerra. Isso é chamado de hipertrofia histórica. | O personal assusta, sopra o apito e faz continência; o Professor ergue um halterinho como se fosse uma espada. | Apito; halterinho. | Personal: surpreso → continência (spring). | **Termo amarelo acima das cabeças**: "HIPERTROFIA HISTÓRICA". |
 | 00:23:15 - 00:31:23 | 705 - 953 | Segundo: nunca peça ajuda pra levantar peso. Levante sozinho um halter de trezentos e doze quilos, cor-de-rosa, chamado Valdemar. | Close no **Valdemar**: halter gigante cor-de-rosa, com olhos e sorriso, e uma etiqueta de nome; o Professor (de armadura) se agacha para pegar. | Valdemar (barra + 2 anilhas enormes, rosto na anilha da frente, etiqueta "VALDEMAR"). | Câmera passa do Professor ao Valdemar; Valdemar pisca. | **NUNCA #2**; **ficha no alto**: "VALDEMAR · Halter · 312 kg · Cor: rosa · Humor: estável". |
 | 00:31:23 - 00:40:00 | 953 - 1200 | O Valdemar não sai do chão. Mas o chão sai do lugar, e a academia desce dois andares, até o estacionamento. | O Professor puxa com força (tremendo); o Valdemar nem se mexe; **o piso inteiro afunda** como um elevador, com todos dentro; corte para o **estacionamento** (vagas, carros, placa "G2"), com a academia pousando lá. | Piso da academia como plataforma; estacionamento (vagas pintadas, 2 carrinhos, pilares, placa "G2"). | Piso desce y 0 → −8 (easeIn); poeira; câmera acompanha; tremor forte na chegada. | Pílula "● −2 ANDARES" vermelha no alto. |
@@ -57,9 +57,9 @@ Origem: pedido do usuário "Faz outro vídeo sem sentido para mim, que seja bem 
 ## 4. Áudio
 
 **Narração completa (~195 palavras):**
-Primeiro dia na academia? Então nunca faça essas cinco coisas. Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, modelo Cavaleiro 2000, com capa vermelha e trilha sonora própria. O personal vai achar que você veio treinar pra uma guerra. Isso é chamado de hipertrofia histórica. Segundo: nunca peça ajuda pra levantar peso. Levante sozinho um halter de trezentos e doze quilos, cor-de-rosa, chamado Valdemar. O Valdemar não sai do chão. Mas o chão sai do lugar, e a academia desce dois andares, até o estacionamento. Terceiro: nunca use a esteira no modo normal. Use no modo turbo, velocidade noventa, com vento contra e chuva artificial. Você vai sair voando pela janela e pousar na padaria, bem na hora da fornada. Quarto: nunca tire selfie no espelho. Tire selfie com o espelho, que tem dezesseis anos de academia e não aguenta mais ver ninguém. Quinto: nunca grite quando levantar peso. Cante ópera. Em italiano. Com um coral de sete fisiculturistas. E no final, o coral pede bis. Isso é conhecido como treino lírico. Seguindo tudo isso, no segundo dia o personal chega primeiro. De armadura. E o Valdemar vem junto, de mochila.
+Primeiro dia na academia? Então nunca faça essas cinco coisas. Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, com capa vermelha e trilha sonora própria. O personal vai achar que você veio treinar pra uma guerra. Isso é chamado de hipertrofia histórica. Segundo: nunca peça ajuda pra levantar peso. Levante sozinho um halter de trezentos e doze quilos, cor-de-rosa, chamado Valdemar. O Valdemar não sai do chão. Mas o chão sai do lugar, e a academia desce dois andares, até o estacionamento. Terceiro: nunca use a esteira no modo normal. Use no modo turbo, velocidade noventa, com vento contra e chuva artificial. Você vai sair voando pela janela e pousar na padaria, bem na hora da fornada. Quarto: nunca tire selfie no espelho. Tire selfie com o espelho, que tem dezesseis anos de academia e não aguenta mais ver ninguém. Quinto: nunca grite quando levantar peso. Cante ópera. Em italiano. Com um coral de sete fisiculturistas. E no final, o coral pede bis. Isso é conhecido como treino lírico. Seguindo tudo isso, no segundo dia o personal chega primeiro. De armadura. E o Valdemar vem junto, de mochila.
 
-- **Pronúncia:** "Cavaleiro 2000" vai para a voz como "Cavaleiro dois mil"; a legenda mostra "2000".
+- **Pronúncia:** sem números escritos que precisem de ajuste.
 - **Efeitos:** trombetas, passos de armadura ("tlec"), apito, rangido e queda de elevador, tremor, bipes da esteira, vento, chuva, vidro quebrando, "tum" do pouso, flash de câmera, suspiro do espelho, coral "aaah" (ópera), aplausos curtos.
 
 ## 5. Critérios de aceite
@@ -67,5 +67,5 @@ Primeiro dia na academia? Então nunca faça essas cinco coisas. Primeiro: nunca
 - [x] Bem engraçado e sem sentido, com absurdo por especificidade, como no vídeo aprovado do encontro
 - [x] 5 "nunca faça", termos pomposos, reviravolta que volta na armadura e no Valdemar
 - [x] Ponte com o vídeo da padaria
-- [x] Guia do canal: voz Will – Deep v4, termos amarelos acima das cabeças, nada cobrindo rostos, ~1:30, sem fato real, marcas inventadas
+- [x] Guia do canal: voz Will – Deep v4, termos amarelos acima das cabeças, nada cobrindo rostos, ~1:30, sem fato real, nada de modelo na armadura
 - [ ] Fase 2: voz, render, conferência
