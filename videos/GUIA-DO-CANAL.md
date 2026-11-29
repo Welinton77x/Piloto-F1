@@ -8,7 +8,7 @@ Padrão dos vídeos, tirado das referências que o usuário enviou (vídeo do al
 - Um cenário 3D principal persistente, com a câmera passeando por ele; cortes rápidos para lugares aleatórios quando a piada pede.
 
 ## Como o narrador conta (o mais importante)
-- **Quanto mais sem sentido, melhor** (pedido do usuário): saltos absurdos e aleatórios, mas sempre narrados com seriedade, como se fossem consequência lógica do passo anterior.
+- **Dose de sem-sentido varia por vídeo**: no vídeo da prova o usuário pediu "mais sem sentido"; no do encontro pediu "mais sentido" (situações reais exageradas). Na dúvida, perguntar. Quando for sem sentido: saltos absurdos e aleatórios, mas sempre narrados com seriedade, como se fossem consequência lógica do passo anterior.
 - **Uma história só, em corrente de consequências**: "Se você fizer X… então acontece Y… e aí Z…". Cada passo é mais absurdo que o anterior, mas segue a "lógica" do anterior.
 - **Nomes técnicos sérios para absurdos**: "Isso é chamado de…", com termos de escritório, lei, ciência ou burocracia aplicados à bagunça (ex. da referência: "gestão felina de pessoas", "auditoria trabalhista de bigode", "convenção coletiva do sachê", "plano de carreira de sete vidas").
 - **Coisas aleatórias**: bichos e objetos que aparecem do nada, cortes inesperados, documentos e telas falsas na tela (convite de reunião, carteira de trabalho, planilha, crachá).
