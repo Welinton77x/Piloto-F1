@@ -128,7 +128,7 @@ const InfoCard: React.FC<{text: string; k: number}> = ({text, k}) => {
 const TermText: React.FC<{text: string; k: number}> = ({text, k}) => (
   <div style={{position: "absolute", left: 0, right: 0, top: 380, textAlign: "center", transform: `scale(${0.4 + 0.6 * k})`, opacity: Math.min(1, k * 2), padding: "0 60px"}}>
     {text.split("|").map((l, i) => (
-      <div key={i} style={{fontFamily, fontWeight: 900, fontSize: 118, color: YELLOW, lineHeight: 1.0, ...stroke(20), textShadow: "0 8px 0 rgba(0,0,0,0.3)", letterSpacing: -1}}>{l}</div>
+      <div key={i} style={{fontFamily, fontWeight: 900, fontSize: Math.min(118, Math.floor(1260 / Math.max(...text.split("|").map((x) => x.length)))), color: YELLOW, lineHeight: 1.0, ...stroke(20), textShadow: "0 8px 0 rgba(0,0,0,0.3)", letterSpacing: -1}}>{l}</div>
     ))}
   </div>
 );
