@@ -37,7 +37,7 @@ const same = (t: string) => ({narration: t, delivery: t});
 export const scenes: ScenePlan[] = [
   {
     id: "s1", startFrame: 0, durationInFrames: 180, voKey: "s1", set: "quarto",
-    ...same("Vai sair com a namorada pela primeira vez? Nunca faça essas cinco coisas."),
+    ...same("Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas."),
     camera: [{f: 0, target: [0, 3.0, 0], radius: 12, az: -10, el: 6, fov: 24}, {f: 180, target: [0, 3.2, 0], radius: 8, az: 8, el: 6}],
     objects: [{id: "mirror", kind: "espelho"}, {id: "comb", kind: "pente"}],
     animations: [{target: "prof.comb", from: 0, to: 1, unit: "frac", f0: 0, f1: 170, fn: "sine"}],
