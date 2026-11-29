@@ -1,68 +1,71 @@
-# Roteiro v2 — "Vai sair com a namorada pela primeira vez? Nunca faça essas 5 coisas"
+# Roteiro v3 — "Vai sair com a namorada pela primeira vez? Então nunca faça essas 5 coisas"
 
-Origem: v1 (sem sentido, com samambaia e ex) arquivada em `roteiro-v1.md`. O usuário pediu: "Faz mais sentido, sem samambaia e sem ex". Status: **AGUARDANDO APROVAÇÃO**.
+Status: **AGUARDANDO APROVAÇÃO**.
 
-**O que muda da v1 para a v2:**
-- Situações reconhecíveis de primeiro encontro (atraso, perfume demais, celular, conta, despedida), só exageradas para ficar engraçado.
-- Sem samambaia, sem ex.
-- Os termos pomposos continuam: "PERFUME DE ALCANCE REGIONAL" e "ENCONTRO CORPORATIVO".
-- O final volta na dica 1.
+**Histórico:**
+- v1: sem sentido, com samambaia e ex.
+- v2: mais sentido, sem samambaia e sem ex.
+- v3: pedido do usuário: "+ sem sentido tipo quero assim, nunca chegue com uma escavadeira tal tamanho tal tonelada e marca etc".
+
+**O estilo da v3:** o absurdo vem dos **detalhes específicos demais** (tamanho, peso, modelo, nome, quantidade exata), ditos com seriedade. As marcas são **inventadas** (ex.: "Cavadora 3000"); nenhuma empresa real é citada. Continua sem samambaia e sem ex, e a abertura usa "Então nunca faça…".
 
 ## 1. Briefing
 
 | Item | Definição |
 | --- | --- |
-| Formato | Vertical 1080 × 1920, 30 fps. ~64 s na voz normal → **~58 s no ritmo final 1,1×** |
-| Voz | ElevenLabs **Will – Deep** (`CstacWqMhJQlnfLPxRG4`), `eleven_v4`, stability 0.50, similarity 0.75. ~780 caracteres: **gasta créditos; a aprovação autoriza** |
-| Personagens | **Professor** (o "você"; boca parada, só expressões); **namorada** (bonequinha: cabelo comprido castanho, vestido vermelho; expressões feliz/surpresa/brava); **garçom** (gravata-borboleta, bigode) |
-| Cenários | **Quarto** (espelho), **calçada na porta da casa dela** (fachada, porta, poste, relógio de rua), **restaurante** (mesa com toalha xadrez, vela, janela) |
-| Tela | Legenda palavra a palavra; selos **"NUNCA #1…#5"** em amarelo (somem em ~2,4 s); termos pomposos **grandes, amarelos, contorno preto, acima das cabeças**; pílulas e documentos falsos **no alto**, nada cobrindo rostos; card **@professorpowerguido** |
+| Formato | Vertical 1080 × 1920, 30 fps. ~78 s na voz normal → **~71 s no ritmo final 1,1×** |
+| Voz | ElevenLabs **Will – Deep** (`CstacWqMhJQlnfLPxRG4`), `eleven_v4`, stability 0.50, similarity 0.75. ~1000 caracteres: **gasta créditos; a aprovação autoriza** |
+| Personagens | **Professor** (o "você"; boca parada, só expressões); **namorada** (bonequinha: cabelo castanho comprido, vestido vermelho); **garçom** (gravata-borboleta, bigode); **Roberto, a lagosta** (gigante, com olhos e crachá de nome) |
+| Veículos e objetos | **Escavadeira amarela "Cavadora 3000"** (e no final a **rosa "Cavadora 4000"**); **helicóptero** com rede de rosas; **montanha de moedas**; **contrato de 17 páginas** |
+| Cenários | **Rua na porta da casa dela** (fachada, calçada, poste) e **restaurante** (mesa com toalha xadrez, vela, janela) |
+| Tela | Legenda palavra a palavra; selos **"NUNCA #1…#5"** em amarelo (somem em ~2,4 s); **fichas técnicas falsas no alto** (como etiqueta de produto) com as especificações absurdas; termos pomposos **grandes, amarelos, contorno preto, acima das cabeças**; nada cobrindo rostos; card **@professorpowerguido** |
 | Áudio | Música bem baixa + versão sem música; efeitos sintetizados; final **1,1×** |
 
 ## 2. Tabela cronológica (estimativa na voz normal; os cortes seguem a voz depois de gerada)
 
 | Timestamp (Início - Fim) | Quadro (Frame Inicial - Final a 30 fps) | Narração (Locução TTS) | Descrição da Cena & Câmera | Props & Elementos 3D/2D | Animações & Transições (Remotion Props / Spring / Interpolate) | Badges & Textos (Highlights) |
 | --- | --- | --- | --- | --- | --- | --- |
-| 00:00:00 - 00:06:00 | 0 - 180 | Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas. | O Professor se arruma no espelho, ajeitando a gravata e penteando o cabelo maluco. | Espelho; pente. | Braço penteia (seno); câmera aproxima. | Título "Vai sair com a **namorada**?" no alto.<br>Contador "5 COISAS" no alto. |
-| 00:06:00 - 00:14:24 | 180 - 444 | Primeiro: nunca chegue atrasado. Mas também não chegue três horas antes e fique encarando a porta dela da calçada. | Calçada na porta da casa: o Professor **sentado no meio-fio, encarando a porta**, sem piscar; o **relógio de rua** gira rápido (3 horas passam), o céu escurece, um passarinho pousa na cabeça dele. A namorada abre a porta e leva um susto. | Fachada; porta; relógio de rua; passarinho. | Ponteiros do relógio giram (3 voltas); céu: azul → laranja; passarinho pousa (spring); porta abre (rotY 0 → 70°, spring) no fim. | **NUNCA #1** no alto.<br>Pílula "● 3 HORAS ANTES" laranja no alto.<br>Legenda: "atrasado" e "porta" em amarelo. |
-| 00:14:24 - 00:22:12 | 444 - 672 | Segundo: nunca exagere no perfume. Se o garçom precisar abrir a janela do restaurante, foi demais. | Restaurante: o Professor chega envolto numa **nuvem de perfume rosa**; a vela da mesa apaga; o garçom tosse e **abre a janela**, abanando com o cardápio. | Nuvem rosa (partículas); vela; janela que abre; cardápio. | Nuvem segue o Professor (20 partículas); chama da vela some (escala 1 → 0); janela abre (rotY, spring) na palavra "janela"; garçom abana (seno). | **NUNCA #2** no alto.<br>Legenda: "perfume" e "janela" em amarelo. |
-| 00:22:12 - 00:26:12 | 672 - 792 | Isso é conhecido como perfume de alcance regional. | Plano aberto: a nuvem rosa sai pela janela e se espalha pela cidade; prédios lá fora "fecham as janelas". | Nuvem rosa grande do lado de fora. | Nuvem cresce para fora (escala 1 → 4); janelinhas dos prédios apagam uma a uma. | **Termo grande amarelo acima das cabeças**: "PERFUME DE ALCANCE REGIONAL". |
-| 00:26:12 - 00:34:24 | 792 - 1044 | Terceiro: nunca fique no celular. Se ela estiver contando algo e você responder "kkk" em voz alta, já era. | A namorada contando algo, empolgada (gesticulando); o Professor olhando o celular com a luz da tela no rosto. Na palavra "kkk" aparece a pílula; corte para ela de braços cruzados, brava. | Celular com tela acesa. | Braços da namorada gesticulam (seno); tela do celular brilha no rosto dele; corte seco em "já era". | **NUNCA #3** no alto.<br>Pílula "● KKK" vermelha no alto.<br>Legenda: "celular" e "kkk" em amarelo. |
-| 00:34:24 - 00:42:00 | 1044 - 1260 | Quarto: nunca peça o prato mais caro do cardápio e depois diga que esqueceu a carteira. | O garçom traz uma **lagosta gigante** que ocupa a mesa toda; o Professor abre a carteira e **saem mariposas** voando. | Lagosta 3D (bem maior que o prato); carteira; mariposas. | Lagosta chega deslizando (spring); carteira abre (rotY); 8 mariposas saem voando (`random(seed)`). | **NUNCA #4** no alto.<br>**Documento falso no alto**: "CARTEIRA · Saldo: 3 mariposas". |
-| 00:42:00 - 00:50:00 | 1260 - 1500 | Quinto: nunca termine a noite com um aperto de mão dizendo: foi um prazer fazer negócios com você. | Na porta da casa dela, à noite: o Professor estende a mão **em pose de reunião**; ela olha a mão, sem acreditar. Ele entrega um **cartão de visita**. | Cartão de visita. | Braço estende (spring); cartão aparece (pop). | **NUNCA #5** no alto.<br>Pílula "● FOI UM PRAZER FAZER NEGÓCIOS" vermelha no alto.<br>**Documento falso no alto**: "CARTÃO DE VISITA · Professor · Encontros & Negócios". |
-| 00:50:00 - 00:53:18 | 1500 - 1608 | Isso é chamado de encontro corporativo. | Os dois parados na porta, ela de braços cruzados; o Professor sorri, achando que foi ótimo. | — | Câmera recua devagar. | **Termo grande amarelo acima das cabeças**: "ENCONTRO CORPORATIVO". |
-| 00:53:18 - 01:03:27 | 1608 - 1917 | Agora, se você fizer o contrário de tudo isso, no segundo encontro quem vai chegar três horas antes é ela. | Volta na dica 1: agora é **a namorada sentada no meio-fio na porta do Professor**, encarando a porta; o relógio de rua gira; o passarinho pousa na cabeça dela. O Professor abre a porta, surpreso. Card de seguir. | Mesma calçada (porta do Professor); relógio; passarinho. | Ponteiros giram; passarinho pousa; porta abre (spring); card entra (spring) e vira "Seguindo ✓". | Pílula "● 3 HORAS ANTES" laranja no alto (agora com ela).<br>Card "@professorpowerguido" no alto. |
+| 00:00:00 - 00:06:12 | 0 - 192 | Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas. | Plano aberto da rua na porta da casa dela, de dia; o Professor arrumado, ajeitando a gravata, nervoso. | Fachada; calçada; poste. | Câmera aproxima devagar; o Professor balança o pé (seno). | Título "Vai sair com a **namorada**?" no alto.<br>Contador "5 COISAS" no alto. |
+| 00:06:12 - 00:17:06 | 192 - 516 | Primeiro: nunca chegue de escavadeira. Principalmente uma amarela, de trinta e duas toneladas, modelo Cavadora 3000, com buzina de navio. | **Uma escavadeira amarela enorme** entra na rua, com o Professor na cabine; a pá amassa a caixa de correio; a buzina de navio faz as janelas tremerem. | Escavadeira (esteiras, cabine, braço e pá); caixa de correio. | Escavadeira entra x 14 → 4 (esteiras giram); pá desce e amassa a caixa (spring); tremor na palavra "navio". | **NUNCA #1** no alto.<br>**Ficha técnica falsa no alto**: "CAVADORA 3000 · Cor: amarela · Peso: 32 toneladas · Buzina: de navio".<br>Legenda: "escavadeira" e "toneladas" em amarelo. |
+| 00:17:06 - 00:23:18 | 516 - 708 | Ela vai achar que você veio cavar um relacionamento. Isso é chamado de terraplanagem afetiva. | A namorada na porta, de boca aberta; a pá da escavadeira entrega um **coraçãozinho de terra**. | Coração de terra na pá. | Pá sobe e "oferece" o coração (spring); câmera recua. | **Termo grande amarelo acima das cabeças**: "TERRAPLANAGEM AFETIVA". |
+| 00:23:18 - 00:33:18 | 708 - 1008 | Segundo: nunca leve flores. Leve cento e quarenta e sete rosas, entregues por um helicóptero alugado, com três pilotos cantando sertanejo. | **Um helicóptero** desce sobre a rua com uma **rede cheia de rosas** pendurada; o vento do rotor descabela a namorada; três pilotos acenam na janela, com notas musicais saindo. | Helicóptero; rede com rosas; notas musicais. | Rotor gira; helicóptero desce y 14 → 8; rosas caem como chuva (40, `random(seed)`); cabelo dela balança forte (seno). | **NUNCA #2** no alto.<br>**Ficha no alto**: "ENTREGA · 147 rosas · 1 helicóptero · 3 pilotos cantando". |
+| 00:33:18 - 00:43:06 | 1008 - 1296 | Terceiro: no restaurante, nunca peça lagosta. Muito menos uma de noventa quilos, chamada Roberto, que ainda está viva e quer conversar. | Restaurante: o garçom traz, com esforço, **uma lagosta gigante viva** que ocupa a mesa; ela tem um **crachá "ROBERTO"** e se vira para a namorada, como quem puxa assunto. | Lagosta gigante com olhos e crachá; mesa; vela. | Garçom entra empurrando (cambaleia); lagosta pousa na mesa (spring, tremor); antenas balançam; garras abrem e fecham (seno). | **NUNCA #3** no alto.<br>Pílula "● ROBERTO, 90 KG" laranja no alto.<br>Legenda: "Roberto" e "conversar" em amarelo. |
+| 00:43:06 - 00:52:00 | 1296 - 1560 | Quarto: nunca pague com cartão. Pague com quatro mil moedas de cinco centavos, contadas uma por uma, em voz alta, pelo garçom. | Uma **montanha de moedas** na mesa; o garçom contando, suando; a lagosta Roberto ajuda a contar com a garra. | Montanha de moedas (centenas de discos dourados); contador. | Moedas caem do saco (cascata, `random(seed)`); garçom pega uma a uma (braço sobe e desce); contador sobe. | **NUNCA #4** no alto.<br>Contador no alto: "MOEDAS CONTADAS: 1… 2… 3…" (subindo devagar). |
+| 00:52:00 - 01:03:06 | 1560 - 1896 | Quinto: nunca se despeça com um beijo. Se despeça com um aperto de mão, um cartão de visita e um contrato de dezessete páginas em papel timbrado. | De volta à porta da casa dela, à noite: o Professor estende a mão em pose de reunião; entrega um cartão de visita e depois um **contrato enorme** que se desenrola até o chão. | Cartão; contrato de 17 páginas (folhas que se desdobram em sanfona). | Mão estende (spring); contrato desdobra página por página até o chão (17 folhas, 3 f cada). | **NUNCA #5** no alto.<br>**Documento no alto**: "CONTRATO · 17 páginas · Papel timbrado · Assine aqui ✍". |
+| 01:03:06 - 01:06:24 | 1896 - 2004 | Isso é conhecido como encontro corporativo. | Os dois na porta, ela de braços cruzados; ele sorrindo, achando que foi um sucesso. | — | Câmera recua. | **Termo grande amarelo acima das cabeças**: "ENCONTRO CORPORATIVO". |
+| 01:06:24 - 01:18:09 | 2004 - 2349 | Mas se você seguir tudo isso, no segundo encontro ela chega primeiro. De escavadeira. Uma rosa, de quarenta toneladas, modelo Cavadora 4000. | **Reviravolta**: agora é a casa do Professor; **uma escavadeira rosa, ainda maior**, chega com a namorada na cabine e buzina; o Professor abre a porta, surpreso. Card de seguir. | Escavadeira rosa (maior que a amarela); fachada do Professor. | Escavadeira entra (esteiras); buzina com tremor; porta abre (spring); card entra (spring) e vira "Seguindo ✓". | **Ficha no alto**: "CAVADORA 4000 · Cor: rosa · Peso: 40 toneladas".<br>Card "@professorpowerguido". |
 
-**Soma estimada:** 1917 frames = 63,9 s na voz normal (≈ 58 s no 1,1×).
+**Soma estimada:** 2349 frames = 78,3 s na voz normal (≈ 71 s no 1,1×).
 
 ## 3. Dados (Remotion)
 
-`production/scene-plan.ts` (v2) tem as 9 cenas.
+`production/scene-plan.ts` (v3) tem as 9 cenas.
 
-**Reaproveitado:** o motor dos vídeos anteriores (Professor, cortes pela voz, legendas, pílulas, termos amarelos, documentos falsos, render, versões 1,1× e sem música). O garçom é o modelo do barbeiro, com colete preto.
+**Reaproveitado:** o motor dos vídeos anteriores (Professor, cortes pela voz, legendas, pílulas, termos amarelos, documentos falsos, render, versões 1,1× e sem música). O garçom é o modelo do barbeiro, com colete.
 
 **Novo:**
-- quarto com espelho, calçada com fachada e relógio de rua, restaurante;
+- rua com fachada e restaurante;
 - namorada;
-- nuvem de perfume;
-- celular;
-- lagosta;
-- carteira com mariposas;
-- cartão de visita;
-- passarinho.
+- escavadeiras (amarela e rosa);
+- helicóptero com rosas;
+- lagosta Roberto;
+- montanha de moedas;
+- cartão e contrato;
+- fichas técnicas falsas.
 
 ## 4. Áudio
 
-**Narração completa (~136 palavras):**
-Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas. Primeiro: nunca chegue atrasado. Mas também não chegue três horas antes e fique encarando a porta dela da calçada. Segundo: nunca exagere no perfume. Se o garçom precisar abrir a janela do restaurante, foi demais. Isso é conhecido como perfume de alcance regional. Terceiro: nunca fique no celular. Se ela estiver contando algo e você responder "kkk" em voz alta, já era. Quarto: nunca peça o prato mais caro do cardápio e depois diga que esqueceu a carteira. Quinto: nunca termine a noite com um aperto de mão dizendo: foi um prazer fazer negócios com você. Isso é chamado de encontro corporativo. Agora, se você fizer o contrário de tudo isso, no segundo encontro quem vai chegar três horas antes é ela.
+**Narração completa (~170 palavras):**
+Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas. Primeiro: nunca chegue de escavadeira. Principalmente uma amarela, de trinta e duas toneladas, modelo Cavadora 3000, com buzina de navio. Ela vai achar que você veio cavar um relacionamento. Isso é chamado de terraplanagem afetiva. Segundo: nunca leve flores. Leve cento e quarenta e sete rosas, entregues por um helicóptero alugado, com três pilotos cantando sertanejo. Terceiro: no restaurante, nunca peça lagosta. Muito menos uma de noventa quilos, chamada Roberto, que ainda está viva e quer conversar. Quarto: nunca pague com cartão. Pague com quatro mil moedas de cinco centavos, contadas uma por uma, em voz alta, pelo garçom. Quinto: nunca se despeça com um beijo. Se despeça com um aperto de mão, um cartão de visita e um contrato de dezessete páginas em papel timbrado. Isso é conhecido como encontro corporativo. Mas se você seguir tudo isso, no segundo encontro ela chega primeiro. De escavadeira. Uma rosa, de quarenta toneladas, modelo Cavadora 4000.
 
-- **Pronúncia:** "kkk" vai para a voz escrito como "cá cá cá"; a legenda mostra "kkk".
-- **Efeitos:** tique-taque acelerado, piu do passarinho, porta rangendo, borrifo de perfume, tosse, janela abrindo, notificação, "tum" da lagosta, mariposas (bater de asas), "plim" do cartão.
+- **Pronúncia:** "Cavadora 3000" / "4000" vão para a voz escritos por extenso ("Cavadora três mil" / "quatro mil").
+- **Efeitos:** motor e esteira da escavadeira, buzina de navio (grave e longa), amassado de metal, hélice do helicóptero, violão sertanejo curtinho (sintetizado), "tum" da lagosta, moedas tilintando, papel desdobrando, buzina final.
 
 ## 5. Critérios de aceite
 
-- [x] Mais sentido: situações reais de primeiro encontro, só exageradas
-- [x] Sem samambaia e sem ex
-- [x] 5 "nunca faça", termos pomposos, volta na dica 1 no final
+- [x] Absurdo por especificidade (tamanho, peso, modelo, nome, quantidade)
+- [x] Sem samambaia e sem ex; abertura com "Então nunca faça…"
+- [x] 5 "nunca faça", termos pomposos, reviravolta que volta na dica 1
+- [x] Marcas inventadas (nenhuma empresa real)
 - [x] Guia do canal: voz Will – Deep v4, termos amarelos acima das cabeças, nada cobrindo rosto, 1,1×
 - [ ] Fase 2: voz, render, conferência
