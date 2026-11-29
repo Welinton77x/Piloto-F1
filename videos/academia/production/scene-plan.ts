@@ -47,7 +47,7 @@ export const scenes: ScenePlan[] = [
   {
     id: "s2", startFrame: 173, durationInFrames: 309, voKey: "s2", set: "academia",
     narration: "Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, com capa vermelha e trilha sonora própria.",
-    delivery: "Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, modelo Cavaleiro dois mil, com capa vermelha e trilha sonora própria.",
+    delivery: "Primeiro: nunca chegue de chinelo. Chegue de armadura medieval, de quarenta e sete quilos, com capa vermelha e trilha sonora própria.",
     camera: [], objects: [], animations: [],
     badges: [{kind: "dica", text: "NUNCA #1", f: 0}, {kind: "doc", text: "ARMADURA MEDIEVAL|47 kg · Capa vermelha|Trilha sonora inclusa", f: 190}],
     highlights: ["armadura", "chinelo", "capa"], captions: "word-by-word",
