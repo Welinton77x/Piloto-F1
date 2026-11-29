@@ -49,6 +49,7 @@ import {VideoSol, TOTAL_SOL} from "./VideoSol";
 import {VideoSol2, TOTAL_SOL2} from "./VideoSol2";
 import {VideoBanana, TOTAL_BANANA} from "./VideoBanana";
 import {VideoMeia, TOTAL_MEIA} from "./VideoMeia";
+import {VideoDormir, TOTAL_DORMIR} from "./VideoDormir";
 import {VideoChule, TOTAL_CHULE} from "./VideoChule";
 import {VideoMec, TOTAL_MEC} from "./VideoMec";
 import {VideoBolo, TOTAL_BOLO} from "./VideoBolo";
@@ -92,6 +93,7 @@ export const Root: React.FC = () => (
     <Composition id="Sol2" component={VideoSol2} durationInFrames={TOTAL_SOL2} fps={30} width={1080} height={1920} />
     <Composition id="Banana" component={VideoBanana} durationInFrames={TOTAL_BANANA} fps={30} width={1080} height={1920} />
     <Composition id="Meia" component={VideoMeia} durationInFrames={TOTAL_MEIA} fps={30} width={1080} height={1920} />
+    <Composition id="Dormir" component={VideoDormir} durationInFrames={TOTAL_DORMIR} fps={30} width={1080} height={1920} />
     <Composition id="BlockTest" component={BlockTest} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="ChulePreview" component={ChulePreview} durationInFrames={8} fps={30} width={1080} height={1920} />
     <Composition id="MecPreview" component={MecPreview} durationInFrames={6} fps={30} width={1080} height={1920} />
