@@ -28,6 +28,10 @@ Padrão dos vídeos, tirado das referências que o usuário enviou (vídeo do al
 
 - **Duração:** o usuário pediu vídeo de **1:30** (encontro). Ajustar a aceleração final (1,1×–1,17×) para fechar o tempo pedido.
 
+## Cenários (pedido do usuário em 2026-11-29)
+- **Tetos e telhados sempre corretos**, em todo vídeo: construção vista de dentro tem **forro** (com luminárias) e a frente aberta tem viga; vista de fora tem **laje com mureta** (prédio comercial, academia) ou **telhado de duas águas** apoiado nas paredes, com oitão fechando a frente e beiral (casa, padaria). Nada de telhado flutuando, desalinhado da parede ou faltando.
+- Conferir nos quadros de teste se o teto aparece inteiro e encaixado antes de renderizar.
+
 ## Tela
 - **Nada cobrindo o rosto dos personagens** (pedido do usuário): os termos "pomposos" (ex.: "PÂNICO ACADÊMICO COLETIVO") aparecem como **o termo sozinho, grande, amarelo com contorno preto grosso, sem caixa e sem etiqueta "DEFINIÇÃO TÉCNICA"**, no alto da cena, acima da cabeça do personagem (modelo: o "PASTEL SOLAR" do exemplo do usuário); enquadrar a cena para o texto ficar no "céu" acima dele; pílulas, crachás e documentos também ficam no alto.
 - Legenda **uma palavra por vez**, branca, contorno escuro, no centro; palavra-chave em **amarelo**.
