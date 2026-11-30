@@ -193,8 +193,20 @@ export function makeDragon() {
     }
   };
   setMood("feliz");
-  apron.visible = chef.visible = heart.visible = false;
-  root.userData.parts = {body, head, arms, legs, wings, tail, fire, apron, chef, heart, setMood, eyes};
+  // gravata-borboleta (maestro)
+  const bow = new THREE.Group();
+  bow.position.set(0, 2.92, 0.86);
+  for (const sx of [-1, 1]) {
+    const w = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.36, 4), mat("#1d1d1d"));
+    w.rotation.z = sx * Math.PI / 2;
+    w.position.x = sx * 0.17;
+    w.scale.z = 0.4;
+    bow.add(w);
+  }
+  bow.add(sphere(0.08, "#1d1d1d"));
+  body.add(bow);
+  apron.visible = chef.visible = heart.visible = bow.visible = false;
+  root.userData.parts = {body, head, arms, legs, wings, tail, fire, apron, chef, heart, setMood, eyes, bow};
   return root;
 }
 

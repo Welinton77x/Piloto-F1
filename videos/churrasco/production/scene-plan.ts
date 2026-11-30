@@ -1,4 +1,4 @@
-// Plano de cenas v1 — "Vai fazer churrasco pela primeira vez? Então nunca faça essas 5 coisas" (APROVADO 2026-11-30)
+// Plano de cenas v1 — "Vai fazer churrasco pela primeira vez? Então nunca faça essas 5 coisas" (APROVADO 2026-11-30; v2: "eu sei que… mas nunca…" + mais especificações)
 // Câmera, objetos e animações detalhados na tabela do roteiro; aqui ficam falas, tempos, selos, destaques e expressões.
 // Frames a 30 fps (voz normal), intervalos [início, fim); estimativas até existir a voz. Selos/efeitos com w = índice da palavra da fala (sincronia com a voz real).
 
@@ -45,12 +45,12 @@ export const scenes: ScenePlan[] = [
   },
   {
     id: "s2", startFrame: 172, durationInFrames: 263, voKey: "s2", set: "quintal",
-    narration: "Primeiro: nunca acenda a churrasqueira com álcool. Acenda com um dragão de estimação, de três metros, verde-limão, chamado Cleiton.",
-    delivery: "Primeiro: nunca acenda a churrasqueira com álcool. Acenda com um dragão de estimação, de três metros, verde-limão, chamado Cleiton.",
+    narration: "Primeiro: eu sei que o fogo demora, e você quer acender rápido. Mas nunca chame o seu dragão de estimação, de três metros e quarenta, cento e oitenta quilos, verde-limão, que come carvão no café da manhã, chamado Cleiton.",
+    delivery: "Primeiro: eu sei que o fogo demora, e você quer acender rápido. Mas nunca chame o seu dragão de estimação, de três metros e quarenta, cento e oitenta quilos, verde-limão, que come carvão no café da manhã, chamado Cleiton.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #1", f: 0}, {kind: "doc", text: "CLEITON|Dragão de estimação · 3 m|Cor: verde-limão", f: 0, w: 12}],
+    badges: [{kind: "dica", text: "NUNCA #1", f: 0}, {kind: "doc", text: "CLEITON|3,40 m · 180 kg · Verde-limão|Café da manhã: carvão", f: 0, w: 21}],
     highlights: ["álcool", "dragão", "Cleiton"], captions: "word-by-word",
-    audioCues: [{kind: "sfx", name: "apito", f: 0, w: 7, d: -6, status: "made"}, {kind: "sfx", name: "rolando", f: 0, w: 8, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 18, d: 0, status: "made"}],
+    audioCues: [{kind: "sfx", name: "apito", f: 0, w: 14, d: -6, status: "made"}, {kind: "sfx", name: "rolando", f: 0, w: 15, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 38, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -65,12 +65,12 @@ export const scenes: ScenePlan[] = [
   },
   {
     id: "s4", startFrame: 659, durationInFrames: 315, voKey: "s4", set: "rua",
-    narration: "Segundo: nunca compre só um quilo de linguiça. Compre uma linguiça de vinte e sete metros, que chega enrolada num caminhão de bombeiro.",
-    delivery: "Segundo: nunca compre só um quilo de linguiça. Compre uma linguiça de vinte e sete metros, que chega enrolada num caminhão de bombeiro.",
+    narration: "Segundo: eu sei que um quilo de linguiça parece pouco. Mas nunca compre uma linguiça toscana de vinte e sete metros, com quatrocentos e doze gomos, que chega enrolada num caminhão de bombeiro vermelho, com a sirene ligada.",
+    delivery: "Segundo: eu sei que um quilo de linguiça parece pouco. Mas nunca compre uma linguiça toscana de vinte e sete metros, com quatrocentos e doze gomos, que chega enrolada num caminhão de bombeiro vermelho, com a sirene ligada.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #2", f: 0}, {kind: "doc", text: "LINGUIÇA|27 metros · Toscana|Entrega: caminhão de bombeiro", f: 0, w: 14}],
+    badges: [{kind: "dica", text: "NUNCA #2", f: 0}, {kind: "doc", text: "LINGUIÇA|27 m · 412 gomos|Entrega: caminhão de bombeiro", f: 0, w: 17}],
     highlights: ["linguiça", "metros", "bombeiro"], captions: "word-by-word",
-    audioCues: [{kind: "sfx", name: "sirene", f: 0, w: 8, d: 0, status: "made"}, {kind: "sfx", name: "tum", f: 0, w: 17, d: 10, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 14, d: 0, status: "made"}],
+    audioCues: [{kind: "sfx", name: "sirene", f: 0, w: 12, d: 0, status: "made"}, {kind: "sfx", name: "tum", f: 0, w: 27, d: 10, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 17, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -85,12 +85,12 @@ export const scenes: ScenePlan[] = [
   },
   {
     id: "s6", startFrame: 1250, durationInFrames: 302, voKey: "s6", set: "rua",
-    narration: "Terceiro: nunca vire a carne com garfo. Vire com um guindaste amarelo de dezoito metros, operado pelo seu tio Valdir, de chinelo.",
-    delivery: "Terceiro: nunca vire a carne com garfo. Vire com um guindaste amarelo de dezoito metros, operado pelo seu tio Valdir, de chinelo.",
+    narration: "Terceiro: eu sei que virar a carne com garfo queima a mão. Mas nunca chame um guindaste amarelo de dezoito metros e doze toneladas, operado pelo seu tio Valdir, de regata branca e chinelo azul número quarenta e quatro.",
+    delivery: "Terceiro: eu sei que virar a carne com garfo queima a mão. Mas nunca chame um guindaste amarelo de dezoito metros e doze toneladas, operado pelo seu tio Valdir, de regata branca e chinelo azul número quarenta e quatro.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #3", f: 0}, {kind: "doc", text: "GUINDASTE|18 m · Operador: tio Valdir|Calçado: chinelo", f: 0, w: 11}],
+    badges: [{kind: "dica", text: "NUNCA #3", f: 0}, {kind: "doc", text: "GUINDASTE|18 m · 12 t · Operador: tio Valdir|Chinelo nº 44", f: 0, w: 17}],
     highlights: ["guindaste", "Valdir", "chinelo"], captions: "word-by-word",
-    audioCues: [{kind: "sfx", name: "motor", f: 0, w: 9, d: 0, status: "made"}, {kind: "sfx", name: "buzina", f: 0, w: 19, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 11, d: 0, status: "made"}],
+    audioCues: [{kind: "sfx", name: "motor", f: 0, w: 16, d: 0, status: "made"}, {kind: "sfx", name: "buzina", f: 0, w: 28, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 17, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -105,12 +105,12 @@ export const scenes: ScenePlan[] = [
   },
   {
     id: "s8", startFrame: 1854, durationInFrames: 302, voKey: "s8", set: "rua",
-    narration: "Quarto: nunca leve pão de alho do mercado. Leve da padaria, numa limusine branca de nove metros, com o padeiro de motorista.",
-    delivery: "Quarto: nunca leve pão de alho do mercado. Leve da padaria, numa limusine branca de nove metros, com o padeiro de motorista.",
+    narration: "Quarto: eu sei que o pão de alho do mercado não é a mesma coisa. Mas nunca busque na padaria numa limusine branca de nove metros, com seis portas, frigobar de pão de queijo e o padeiro de motorista.",
+    delivery: "Quarto: eu sei que o pão de alho do mercado não é a mesma coisa. Mas nunca busque na padaria numa limusine branca de nove metros, com seis portas, frigobar de pão de queijo e o padeiro de motorista.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #4", f: 0}, {kind: "doc", text: "LIMUSINE|9 m · Branca|Motorista: o padeiro", f: 0, w: 12}],
+    badges: [{kind: "dica", text: "NUNCA #4", f: 0}, {kind: "doc", text: "LIMUSINE|9 m · 6 portas|Frigobar de pão de queijo", f: 0, w: 21}],
     highlights: ["padaria", "limusine", "padeiro"], captions: "word-by-word",
-    audioCues: [{kind: "sfx", name: "motor", f: 0, w: 8, d: 0, status: "made"}, {kind: "sfx", name: "buzina", f: 0, w: 19, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 12, d: 0, status: "made"}],
+    audioCues: [{kind: "sfx", name: "motor", f: 0, w: 17, d: 0, status: "made"}, {kind: "sfx", name: "buzina", f: 0, w: 36, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 21, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -125,12 +125,12 @@ export const scenes: ScenePlan[] = [
   },
   {
     id: "s10", startFrame: 2328, durationInFrames: 224, voKey: "s10", set: "quintal",
-    narration: "Quinto: nunca coloque música baixa. Contrate uma orquestra de trinta e dois cavaquinhos, regida pelo Cleiton.",
-    delivery: "Quinto: nunca coloque música baixa. Contrate uma orquestra de trinta e dois cavaquinhos, regida pelo Cleiton.",
+    narration: "Quinto: eu sei que churrasco sem música fica triste. Mas nunca contrate uma orquestra de trinta e dois cavaquinhos afinados em dó maior, com chapéu-panamá, regida pelo Cleiton de gravata-borboleta.",
+    delivery: "Quinto: eu sei que churrasco sem música fica triste. Mas nunca contrate uma orquestra de trinta e dois cavaquinhos afinados em dó maior, com chapéu-panamá, regida pelo Cleiton de gravata-borboleta.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #5", f: 0}, {kind: "doc", text: "ORQUESTRA|32 cavaquinhos|Maestro: Cleiton", f: 0, w: 10}],
+    badges: [{kind: "dica", text: "NUNCA #5", f: 0}, {kind: "doc", text: "ORQUESTRA|32 cavaquinhos|Afinação: dó maior", f: 0, w: 15}],
     highlights: ["cavaquinhos", "orquestra", "Cleiton"], captions: "word-by-word",
-    audioCues: [{kind: "sfx", name: "cavaquinho", f: 0, w: 9, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 10, d: 0, status: "made"}],
+    audioCues: [{kind: "sfx", name: "cavaquinho", f: 0, w: 15, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 15, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {

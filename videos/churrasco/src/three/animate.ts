@@ -59,10 +59,10 @@ function dragonPose(frame: number): DPose | null {
   const {id, local} = sceneAt(frame);
   const base = {yaw: 0, pitch: 0, fire: 0, walk: 0, y: 0};
   if (id === "s2") {
-    if (local < W("s2", 9) - 2) return null;
-    const k = prog(local, W("s2", 9), W("s2", 16));
+    if (local < W("s2", 17) - 2) return null;
+    const k = prog(local, W("s2", 17), W("s2", 30));
     const from = {x: 6.4, z: -10.6};
-    return {...base, x: lerp(from.x, DRAGON_POS.x, k), z: lerp(from.z, DRAGON_POS.z, k), rot: k < 1 ? -0.38 : lerp(-0.38, 0.1, prog(local, W("s2", 16), W("s2", 17) + 4)), walk: k > 0 && k < 1 ? 1 : 0};
+    return {...base, x: lerp(from.x, DRAGON_POS.x, k), z: lerp(from.z, DRAGON_POS.z, k), rot: k < 1 ? -0.38 : lerp(-0.38, 0.1, prog(local, W("s2", 30), W("s2", 32) + 4)), walk: k > 0 && k < 1 ? 1 : 0};
   }
   if (id === "s3") {
     // 1) assa a picanha (vira para a churrasqueira)  2) assa a garagem (vira para trás)  3) volta sorrindo
@@ -109,13 +109,13 @@ function valdemarPose(frame: number): (Pose & {roll: number}) | null {
 // ---------- rua ----------
 const truckX = (frame: number) => {
   const {id, local} = sceneAt(frame);
-  if (id === "s4") return lerp(34, TRUCK.x, 1 - Math.pow(1 - prog(local, W("s4", 8) - 12, W("s4", 17) + 8), 2.2));
+  if (id === "s4") return lerp(34, TRUCK.x, 1 - Math.pow(1 - prog(local, W("s4", 12) - 12, W("s4", 27) + 8), 2.2));
   return TRUCK.x;
 };
 const limoFront = (frame: number) => {
   const {id, local} = sceneAt(frame);
   if (id !== "s8") return -3.5;
-  return lerp(42, -3.5, 1 - Math.pow(1 - prog(local, W("s8", 8) - 14, W("s8", 15)), 2));
+  return lerp(42, -3.5, 1 - Math.pow(1 - prog(local, W("s8", 17) - 14, W("s8", 24)), 2));
 };
 /** picanha: posição e cozimento (s6 no gancho; s7 sobe, orbita, volta à grelha) */
 const HOOK_Y = 2.25;
@@ -182,12 +182,12 @@ function camKeys(id: string, local: number): Key[] {
   const d = cutById[id].dur;
   switch (id) {
     case "s1": return [[0, [-0.8, 3.0, -5.0], 27, -4, 9], [d, [-0.8, 3.0, -4.6], 24, 4, 9]];
-    case "s2": return [[0, [-0.2, 2.8, -4.2], 22, 6, 8], [W("s2", 8), [-0.2, 2.8, -4.2], 22, 6, 8], [W("s2", 12), [3.2, 2.9, -6.0], 27, 4, 9], [d, [3.2, 2.9, -5.6], 25, 2, 9]];
+    case "s2": return [[0, [-0.2, 2.8, -4.2], 22, 6, 8], [W("s2", 14), [-0.2, 2.8, -4.2], 22, 6, 8], [W("s2", 19), [3.2, 2.9, -6.0], 27, 4, 9], [d, [3.2, 2.9, -5.6], 25, 2, 9]];
     case "s3": return [[0, [1.4, 3.0, -5.4], 30, 6, 10], [d, [1.4, 3.0, -5.4], 28, 2, 10]];
     case "s4": return [[0, [1.2, 2.7, 8.0], 31, -2, 8], [d, [1.2, 2.7, 8.0], 29, 2, 8]];
     case "s5": return [[0, [-6.5, 1.8, 8.4], 42, -58, 12], [d, [-6.5, 1.8, 8.4], 39, -52, 12]];
     case "s6": {
-      const c = W("s6", 15) - 2;
+      const c = W("s6", 24) - 2;
       return [[0, [-6.4, 7.5, 9.5], 44, 8, 6], [c, [-6.4, 7.5, 9.5], 42, 12, 6], [c + 1, CAB, 9.5, 14, 4], [d, CAB, 8.5, 6, 4]];
     }
     case "s7": {
@@ -225,7 +225,7 @@ export function cameraAt(frame: number): CamPose {
     pos.y += Math.cos(s * 3.3) * a;
   };
   if (id === "s3") shakeAt(W("s3", 7), 0.25, 30);
-  if (id === "s4") shakeAt(W("s4", 17) + 8, 0.3, 24);
+  if (id === "s4") shakeAt(W("s4", 27) + 8, 0.3, 24);
   if (id === "s7") shakeAt(W("s7", 21) - 6, 0.3, 20);
   if (id === "s11") for (const w of [4, 7]) shakeAt(W("s11", w), 0.12, 14);
   return {pos, target: t, fov: 24};
@@ -266,7 +266,7 @@ export function applyFrame(refs: any, frame: number) {
     if (pp.seated) P.flaps.L.rotation.x = P.flaps.R.rotation.x = -1.35;
     let aL: any = {raise: 0.08, forward: walking ? -leg : 0, bend: walking ? 0.2 : 0};
     let aR: any = {raise: 0.08, forward: walking ? leg : 0, bend: walking ? 0.2 : 0};
-    if (id === "s2" && local >= W("s2", 5) && local < W("s2", 9) + 6) aR = {raise: 0.3, forward: 1.25, bend: 2.0}; // assobio
+    if (id === "s2" && local >= W("s2", 12) && local < W("s2", 17) + 6) aR = {raise: 0.3, forward: 1.25, bend: 2.0}; // assobio
     if (id === "s7" && local >= W("s7", 21) - 4) aL = {raise: lerp(0.08, 2.3, spr(local, W("s7", 21) - 4)), forward: 0.3, bend: 0.4};
     if (id === "s9" || id === "s11") aL = aR = {raise: 0.2, forward: 0.9, bend: 0.6};
     if (id === "s12") aL = aR = {raise: 2.6, forward: -0.2, bend: 2.3}; // mãos atrás da cabeça
@@ -296,6 +296,7 @@ export function applyFrame(refs: any, frame: number) {
     D.setMood(dp.fire > 0.1 ? "surpreso" : "feliz");
     const late = YARD_LATE(id);
     D.apron.visible = D.chef.visible = late;
+    D.bow.visible = id === "s10" || id === "s11";
     D.heart.visible = id === "s13" && local >= W("s13", 10) - 2;
     D.heart.scale.setScalar(spr(local, W("s13", 10) - 2) * (1 + 0.08 * Math.sin(local * 0.4)));
     D.heart.position.y = 0.2 + Math.max(0, local - W("s13", 10)) * 0.01;
@@ -310,7 +311,7 @@ export function applyFrame(refs: any, frame: number) {
   refs.baton.visible = id === "s10";
 
   // --- garagem: porta sobe (s2) e tosta (s3 em diante) ---
-  const open = id === "s1" ? 0 : id === "s2" ? smooth(W("s2", 8) - 4, W("s2", 9) + 10, local) : 1;
+  const open = id === "s1" ? 0 : id === "s2" ? smooth(W("s2", 14) - 4, W("s2", 17) + 10, local) : 1;
   const G = GARAGE;
   refs.garageDoor.scale.y = Math.max(0.04, 1 - open);
   refs.garageDoor.position.y = G.doorH - (G.doorH * Math.max(0.04, 1 - open)) / 2;
@@ -380,7 +381,7 @@ export function applyFrame(refs: any, frame: number) {
     Cr.cable.scale.set(1, lenC, 1);
     Cr.hook.position.copy(refs.crane.worldToLocal(hookW.clone()));
     const U = refs.uncle.userData.parts;
-    setBigLimb(U.arms[0], id === "s6" && local >= W("s6", 15) ? {raise: 2.4 + Math.sin(local * 0.5) * 0.3, bend: 0.4} : {raise: 0.3, forward: 0.8, bend: 1.0});
+    setBigLimb(U.arms[0], id === "s6" && local >= W("s6", 24) ? {raise: 2.4 + Math.sin(local * 0.5) * 0.3, bend: 0.4} : {raise: 0.3, forward: 0.8, bend: 1.0});
     setBigLimb(U.arms[1], {raise: 0.3, forward: 0.8, bend: 1.0});
     U.face.userData.set("feliz");
   }
@@ -414,14 +415,14 @@ export function applyFrame(refs: any, frame: number) {
   if (id === "s8") {
     refs.baker.position.set(limoFront(frame) + 2.4, 0.45, LIMO_Z);
     refs.baker.rotation.y = -Math.PI / 2 + 1.1;
-    B.setMood(local > W("s8", 15) ? "feliz" : "feliz");
+    B.setMood(local > W("s8", 24) ? "feliz" : "feliz");
   } else if (atTable) {
     refs.baker.position.set(-5.9, -0.85, -4.0);
     refs.baker.rotation.y = 0.15;
     B.setMood("feliz");
   }
   for (const a of B.arms) {
-    const wave = id === "s8" && local > W("s8", 19);
+    const wave = id === "s8" && local > W("s8", 36);
     a.userData.upper.rotation.z = a.userData.side * -(wave && a.userData.side > 0 ? 2.4 : atTable ? 0.25 : 0.1);
     a.userData.upper.rotation.x = atTable ? -0.9 : 0;
     a.userData.elbow.rotation.x = atTable ? -0.6 : -0.3;
@@ -432,7 +433,7 @@ export function applyFrame(refs: any, frame: number) {
   refs.stands.visible = orch;
   refs.musicians.forEach((m: any, i: number) => {
     if (!orch) return;
-    const k = id === "s11" ? 1 : spr(local, W("s10", 9) - 6 + (i % 8) * 2 + Math.floor(i / 8) * 4, 12);
+    const k = id === "s11" ? 1 : spr(local, W("s10", 15) - 6 + (i % 8) * 2 + Math.floor(i / 8) * 4, 12);
     const h = m.userData.home;
     m.position.set(h.x, h.y - 3.5 * (1 - k), h.z);
     m.visible = k > 0.02;

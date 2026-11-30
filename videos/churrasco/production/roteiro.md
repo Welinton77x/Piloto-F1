@@ -1,6 +1,6 @@
 # Roteiro v1 — "Vai fazer churrasco pela primeira vez? Então nunca faça essas 5 coisas" (sem sentido, ~1:30)
 
-Origem: ideia 3 da lista, escolhida pelo usuário ("Pode fazer o do churrasco"). Segue o `videos/GUIA-DO-CANAL.md` e o formato aprovado do encontro e da academia. Status: **AGUARDANDO APROVAÇÃO**.
+Origem: ideia 3 da lista, escolhida pelo usuário ("Pode fazer o do churrasco"). Segue o `videos/GUIA-DO-CANAL.md` e o formato aprovado do encontro e da academia. Status: **APROVADO**. **v2 (2026-11-30, pedido do usuário):** os 5 "nunca" passam a abrir com "eu sei que… mas nunca…" e ganham mais especificações (falas e fichas atualizadas em `scene-plan.ts`); final ~1:53 com aceleração 1,15× (a mesma usada até aqui).
 
 **Estilo:**
 - **Absurdo por especificidade** (dragão de 3 m verde-limão; linguiça de 27 m; guindaste de 18 m; limusine de 9 m; 32 cavaquinhos).
