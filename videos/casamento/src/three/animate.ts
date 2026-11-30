@@ -187,7 +187,7 @@ function camKeys(id: string, local: number, frame: number): Key[] {
     }
     case "s4": return [[0, [0, 5.2, 0.4], 11.5, 0, 6], [d, [0, 5.2, 0.4], 10.5, 6, 6]];
     case "s5": {
-      if (local < s5Out()) return [[0, [0, 5.2, 0.4], 11.5, 4, 6], [s5Out(), [0, 5.2, 0.4], 12.5, -4, 6]];
+      if (local < s5Out()) return [[0, [0, 5.4, 0.4], 10.2, 4, 5], [s5Out(), [0, 5.4, 0.4], 10.6, -4, 5]];
       return [[s5Out(), [5.0, 9.0, CH.z1 + 1], 34, -18, 6], [d, [6.5, 12.0, TOWER.bell[2]], 26, -22, 4]];
     }
     case "s6": return [[0, [1.1, 2.0, PROF_SEAT.z], 9.6, 166, 8], [d, [1.1, 2.0, PROF_SEAT.z], 9.0, 174, 8]];
