@@ -1,0 +1,1256 @@
+{
+ "s1": {
+  "text": "Vai fazer churrasco pela primeira vez? Então nunca faça essas cinco coisas.",
+  "said": "Vai fazer churrasco pela primeira vez? Então nunca faça essas cinco coisas.",
+  "model": "eleven_v4",
+  "duration": 5.251,
+  "words": [
+   {
+    "w": "Vai",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "fazer",
+    "s": 0.2,
+    "e": 0.4
+   },
+   {
+    "w": "churrasco",
+    "s": 0.48,
+    "e": 0.96
+   },
+   {
+    "w": "pela",
+    "s": 1.0,
+    "e": 1.12
+   },
+   {
+    "w": "primeira",
+    "s": 1.2,
+    "e": 1.52
+   },
+   {
+    "w": "vez?",
+    "s": 1.6,
+    "e": 2.16
+   },
+   {
+    "w": "Então",
+    "s": 2.32,
+    "e": 2.64
+   },
+   {
+    "w": "nunca",
+    "s": 2.88,
+    "e": 3.2
+   },
+   {
+    "w": "faça",
+    "s": 3.36,
+    "e": 3.68
+   },
+   {
+    "w": "essas",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "cinco",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": "coisas.",
+    "s": 4.48,
+    "e": 5.28
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: nunca acenda a churrasqueira com álcool. Acenda com um dragão de estimação, de três metros, verde-limão, chamado Cleiton.",
+  "said": "Primeiro: nunca acenda a churrasqueira com álcool. Acenda com um dragão de estimação, de três metros, verde-limão, chamado Cleiton.",
+  "model": "eleven_v4",
+  "duration": 8.986,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": "nunca",
+    "s": 1.04,
+    "e": 1.36
+   },
+   {
+    "w": "acenda",
+    "s": 1.52,
+    "e": 1.84
+   },
+   {
+    "w": "a",
+    "s": 1.867,
+    "e": 1.893
+   },
+   {
+    "w": "churrasqueira",
+    "s": 1.92,
+    "e": 2.48
+   },
+   {
+    "w": "com",
+    "s": 2.56,
+    "e": 2.72
+   },
+   {
+    "w": "álcool.",
+    "s": 2.8,
+    "e": 3.52
+   },
+   {
+    "w": "Acenda",
+    "s": 3.64,
+    "e": 4.0
+   },
+   {
+    "w": "com",
+    "s": 4.08,
+    "e": 4.16
+   },
+   {
+    "w": "um",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "dragão",
+    "s": 4.36,
+    "e": 4.64
+   },
+   {
+    "w": "de",
+    "s": 4.68,
+    "e": 4.72
+   },
+   {
+    "w": "estimação,",
+    "s": 4.8,
+    "e": 5.6
+   },
+   {
+    "w": "de",
+    "s": 5.64,
+    "e": 5.68
+   },
+   {
+    "w": "três",
+    "s": 5.84,
+    "e": 6.08
+   },
+   {
+    "w": "metros,",
+    "s": 6.16,
+    "e": 6.8
+   },
+   {
+    "w": "verde-limão,",
+    "s": 6.88,
+    "e": 7.76
+   },
+   {
+    "w": "chamado",
+    "s": 7.8,
+    "e": 8.16
+   },
+   {
+    "w": "Cleiton.",
+    "s": 8.32,
+    "e": 9.04
+   }
+  ]
+ },
+ "s3": {
+  "text": "O Cleiton assa a picanha, a churrasqueira e a garagem. Isso é chamado de pirotecnia bovina.",
+  "said": "O Cleiton assa a picanha, a churrasqueira e a garagem. Isso é chamado de pirotecnia bovina.",
+  "model": "eleven_v4",
+  "duration": 6.844,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "Cleiton",
+    "s": 0.16,
+    "e": 0.64
+   },
+   {
+    "w": "assa",
+    "s": 0.76,
+    "e": 0.88
+   },
+   {
+    "w": "a",
+    "s": 0.92,
+    "e": 0.96
+   },
+   {
+    "w": "picanha,",
+    "s": 1.04,
+    "e": 1.76
+   },
+   {
+    "w": "a",
+    "s": 1.8,
+    "e": 1.84
+   },
+   {
+    "w": "churrasqueira",
+    "s": 1.92,
+    "e": 2.64
+   },
+   {
+    "w": "e",
+    "s": 2.8,
+    "e": 2.88
+   },
+   {
+    "w": "a",
+    "s": 2.92,
+    "e": 2.96
+   },
+   {
+    "w": "garagem.",
+    "s": 3.04,
+    "e": 3.6
+   },
+   {
+    "w": "Isso",
+    "s": 4.0,
+    "e": 4.24
+   },
+   {
+    "w": "é",
+    "s": 4.32,
+    "e": 4.4
+   },
+   {
+    "w": "chamado",
+    "s": 4.44,
+    "e": 4.8
+   },
+   {
+    "w": "de",
+    "s": 4.88,
+    "e": 5.0
+   },
+   {
+    "w": "pirotecnia",
+    "s": 5.12,
+    "e": 5.92
+   },
+   {
+    "w": "bovina.",
+    "s": 6.0,
+    "e": 6.88
+   }
+  ]
+ },
+ "s4": {
+  "text": "Segundo: nunca compre só um quilo de linguiça. Compre uma linguiça de vinte e sete metros, que chega enrolada num caminhão de bombeiro.",
+  "said": "Segundo: nunca compre só um quilo de linguiça. Compre uma linguiça de vinte e sete metros, que chega enrolada num caminhão de bombeiro.",
+  "model": "eleven_v4",
+  "duration": 8.986,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "nunca",
+    "s": 1.12,
+    "e": 1.44
+   },
+   {
+    "w": "compre",
+    "s": 1.52,
+    "e": 2.0
+   },
+   {
+    "w": "só",
+    "s": 2.08,
+    "e": 2.24
+   },
+   {
+    "w": "um",
+    "s": 2.28,
+    "e": 2.32
+   },
+   {
+    "w": "quilo",
+    "s": 2.48,
+    "e": 2.72
+   },
+   {
+    "w": "de",
+    "s": 2.8,
+    "e": 2.84
+   },
+   {
+    "w": "linguiça.",
+    "s": 2.88,
+    "e": 3.56
+   },
+   {
+    "w": "Compre",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "uma",
+    "s": 4.12,
+    "e": 4.16
+   },
+   {
+    "w": "linguiça",
+    "s": 4.24,
+    "e": 4.72
+   },
+   {
+    "w": "de",
+    "s": 4.84,
+    "e": 4.96
+   },
+   {
+    "w": "vinte",
+    "s": 5.04,
+    "e": 5.28
+   },
+   {
+    "w": "e",
+    "s": 5.36,
+    "e": 5.44
+   },
+   {
+    "w": "sete",
+    "s": 5.56,
+    "e": 5.76
+   },
+   {
+    "w": "metros,",
+    "s": 5.84,
+    "e": 6.48
+   },
+   {
+    "w": "que",
+    "s": 6.52,
+    "e": 6.56
+   },
+   {
+    "w": "chega",
+    "s": 6.64,
+    "e": 6.8
+   },
+   {
+    "w": "enrolada",
+    "s": 6.88,
+    "e": 7.44
+   },
+   {
+    "w": "num",
+    "s": 7.52,
+    "e": 7.68
+   },
+   {
+    "w": "caminhão",
+    "s": 7.76,
+    "e": 8.08
+   },
+   {
+    "w": "de",
+    "s": 8.16,
+    "e": 8.24
+   },
+   {
+    "w": "bombeiro.",
+    "s": 8.293,
+    "e": 9.04
+   }
+  ]
+ },
+ "s5": {
+  "text": "A linguiça não cabe na grelha. Então a grelha vai até a linguiça, e o churrasco acontece na rua inteira.",
+  "said": "A linguiça não cabe na grelha. Então a grelha vai até a linguiça, e o churrasco acontece na rua inteira.",
+  "model": "eleven_v4",
+  "duration": 7.811,
+  "words": [
+   {
+    "w": "A",
+    "s": 0.0,
+    "e": 0.04
+   },
+   {
+    "w": "linguiça",
+    "s": 0.08,
+    "e": 0.68
+   },
+   {
+    "w": "não",
+    "s": 0.8,
+    "e": 1.2
+   },
+   {
+    "w": "cabe",
+    "s": 1.24,
+    "e": 1.52
+   },
+   {
+    "w": "na",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "grelha.",
+    "s": 1.72,
+    "e": 2.28
+   },
+   {
+    "w": "Então",
+    "s": 2.48,
+    "e": 2.88
+   },
+   {
+    "w": "a",
+    "s": 2.96,
+    "e": 3.04
+   },
+   {
+    "w": "grelha",
+    "s": 3.12,
+    "e": 3.6
+   },
+   {
+    "w": "vai",
+    "s": 3.68,
+    "e": 3.84
+   },
+   {
+    "w": "até",
+    "s": 3.96,
+    "e": 4.16
+   },
+   {
+    "w": "a",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "linguiça,",
+    "s": 4.36,
+    "e": 5.12
+   },
+   {
+    "w": "e",
+    "s": 5.16,
+    "e": 5.2
+   },
+   {
+    "w": "o",
+    "s": 5.24,
+    "e": 5.28
+   },
+   {
+    "w": "churrasco",
+    "s": 5.32,
+    "e": 5.84
+   },
+   {
+    "w": "acontece",
+    "s": 5.96,
+    "e": 6.4
+   },
+   {
+    "w": "na",
+    "s": 6.52,
+    "e": 6.64
+   },
+   {
+    "w": "rua",
+    "s": 6.72,
+    "e": 6.96
+   },
+   {
+    "w": "inteira.",
+    "s": 7.16,
+    "e": 7.84
+   }
+  ]
+ },
+ "s6": {
+  "text": "Terceiro: nunca vire a carne com garfo. Vire com um guindaste amarelo de dezoito metros, operado pelo seu tio Valdir, de chinelo.",
+  "said": "Terceiro: nunca vire a carne com garfo. Vire com um guindaste amarelo de dezoito metros, operado pelo seu tio Valdir, de chinelo.",
+  "model": "eleven_v4",
+  "duration": 9.561,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.0,
+    "e": 1.12
+   },
+   {
+    "w": "nunca",
+    "s": 1.2,
+    "e": 1.68
+   },
+   {
+    "w": "vire",
+    "s": 1.76,
+    "e": 2.0
+   },
+   {
+    "w": "a",
+    "s": 2.08,
+    "e": 2.16
+   },
+   {
+    "w": "carne",
+    "s": 2.24,
+    "e": 2.48
+   },
+   {
+    "w": "com",
+    "s": 2.56,
+    "e": 2.72
+   },
+   {
+    "w": "garfo.",
+    "s": 2.8,
+    "e": 3.68
+   },
+   {
+    "w": "Vire",
+    "s": 3.72,
+    "e": 3.92
+   },
+   {
+    "w": "com",
+    "s": 4.0,
+    "e": 4.08
+   },
+   {
+    "w": "um",
+    "s": 4.12,
+    "e": 4.16
+   },
+   {
+    "w": "guindaste",
+    "s": 4.24,
+    "e": 4.72
+   },
+   {
+    "w": "amarelo",
+    "s": 4.8,
+    "e": 5.28
+   },
+   {
+    "w": "de",
+    "s": 5.36,
+    "e": 5.44
+   },
+   {
+    "w": "dezoito",
+    "s": 5.56,
+    "e": 6.0
+   },
+   {
+    "w": "metros,",
+    "s": 6.08,
+    "e": 6.64
+   },
+   {
+    "w": "operado",
+    "s": 6.8,
+    "e": 7.12
+   },
+   {
+    "w": "pelo",
+    "s": 7.2,
+    "e": 7.36
+   },
+   {
+    "w": "seu",
+    "s": 7.44,
+    "e": 7.6
+   },
+   {
+    "w": "tio",
+    "s": 7.64,
+    "e": 7.84
+   },
+   {
+    "w": "Valdir,",
+    "s": 8.0,
+    "e": 8.56
+   },
+   {
+    "w": "de",
+    "s": 8.6,
+    "e": 8.64
+   },
+   {
+    "w": "chinelo.",
+    "s": 8.72,
+    "e": 9.52
+   }
+  ]
+ },
+ "s7": {
+  "text": "O tio Valdir vira a picanha tão alto que ela entra em órbita, dá duas voltas na Terra, e volta ao ponto.",
+  "said": "O tio Valdir vira a picanha tão alto que ela entra em órbita, dá duas voltas na Terra, e volta ao ponto.",
+  "model": "eleven_v4",
+  "duration": 7.158,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "tio",
+    "s": 0.16,
+    "e": 0.32
+   },
+   {
+    "w": "Valdir",
+    "s": 0.44,
+    "e": 0.8
+   },
+   {
+    "w": "vira",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "a",
+    "s": 1.08,
+    "e": 1.12
+   },
+   {
+    "w": "picanha",
+    "s": 1.16,
+    "e": 1.68
+   },
+   {
+    "w": "tão",
+    "s": 1.72,
+    "e": 2.0
+   },
+   {
+    "w": "alto",
+    "s": 2.2,
+    "e": 2.4
+   },
+   {
+    "w": "que",
+    "s": 2.48,
+    "e": 2.56
+   },
+   {
+    "w": "ela",
+    "s": 2.68,
+    "e": 2.8
+   },
+   {
+    "w": "entra",
+    "s": 2.92,
+    "e": 3.08
+   },
+   {
+    "w": "em",
+    "s": 3.12,
+    "e": 3.28
+   },
+   {
+    "w": "órbita,",
+    "s": 3.36,
+    "e": 4.08
+   },
+   {
+    "w": "dá",
+    "s": 4.12,
+    "e": 4.4
+   },
+   {
+    "w": "duas",
+    "s": 4.48,
+    "e": 4.72
+   },
+   {
+    "w": "voltas",
+    "s": 4.8,
+    "e": 5.12
+   },
+   {
+    "w": "na",
+    "s": 5.2,
+    "e": 5.28
+   },
+   {
+    "w": "Terra,",
+    "s": 5.36,
+    "e": 5.92
+   },
+   {
+    "w": "e",
+    "s": 5.96,
+    "e": 6.0
+   },
+   {
+    "w": "volta",
+    "s": 6.16,
+    "e": 6.4
+   },
+   {
+    "w": "ao",
+    "s": 6.48,
+    "e": 6.56
+   },
+   {
+    "w": "ponto.",
+    "s": 6.6,
+    "e": 7.2
+   }
+  ]
+ },
+ "s8": {
+  "text": "Quarto: nunca leve pão de alho do mercado. Leve da padaria, numa limusine branca de nove metros, com o padeiro de motorista.",
+  "said": "Quarto: nunca leve pão de alho do mercado. Leve da padaria, numa limusine branca de nove metros, com o padeiro de motorista.",
+  "model": "eleven_v4",
+  "duration": 8.829,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": "nunca",
+    "s": 1.12,
+    "e": 1.52
+   },
+   {
+    "w": "leve",
+    "s": 1.6,
+    "e": 1.92
+   },
+   {
+    "w": "pão",
+    "s": 2.08,
+    "e": 2.32
+   },
+   {
+    "w": "de",
+    "s": 2.4,
+    "e": 2.48
+   },
+   {
+    "w": "alho",
+    "s": 2.56,
+    "e": 2.72
+   },
+   {
+    "w": "do",
+    "s": 2.76,
+    "e": 2.8
+   },
+   {
+    "w": "mercado.",
+    "s": 2.96,
+    "e": 3.68
+   },
+   {
+    "w": "Leve",
+    "s": 3.76,
+    "e": 3.92
+   },
+   {
+    "w": "da",
+    "s": 4.0,
+    "e": 4.08
+   },
+   {
+    "w": "padaria,",
+    "s": 4.16,
+    "e": 4.8
+   },
+   {
+    "w": "numa",
+    "s": 4.88,
+    "e": 5.04
+   },
+   {
+    "w": "limusine",
+    "s": 5.12,
+    "e": 5.52
+   },
+   {
+    "w": "branca",
+    "s": 5.6,
+    "e": 5.92
+   },
+   {
+    "w": "de",
+    "s": 6.04,
+    "e": 6.16
+   },
+   {
+    "w": "nove",
+    "s": 6.24,
+    "e": 6.48
+   },
+   {
+    "w": "metros,",
+    "s": 6.64,
+    "e": 7.2
+   },
+   {
+    "w": "com",
+    "s": 7.24,
+    "e": 7.28
+   },
+   {
+    "w": "o",
+    "s": 7.36,
+    "e": 7.4
+   },
+   {
+    "w": "padeiro",
+    "s": 7.44,
+    "e": 7.84
+   },
+   {
+    "w": "de",
+    "s": 7.92,
+    "e": 8.0
+   },
+   {
+    "w": "motorista.",
+    "s": 8.16,
+    "e": 8.88
+   }
+  ]
+ },
+ "s9": {
+  "text": "O padeiro nunca mais vai embora. Isso é conhecido como fermentação social.",
+  "said": "O padeiro nunca mais vai embora. Isso é conhecido como fermentação social.",
+  "model": "eleven_v4",
+  "duration": 5.721,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "padeiro",
+    "s": 0.16,
+    "e": 0.72
+   },
+   {
+    "w": "nunca",
+    "s": 0.8,
+    "e": 1.2
+   },
+   {
+    "w": "mais",
+    "s": 1.28,
+    "e": 1.6
+   },
+   {
+    "w": "vai",
+    "s": 1.627,
+    "e": 1.68
+   },
+   {
+    "w": "embora.",
+    "s": 1.76,
+    "e": 2.56
+   },
+   {
+    "w": "Isso",
+    "s": 2.64,
+    "e": 2.88
+   },
+   {
+    "w": "é",
+    "s": 2.92,
+    "e": 2.96
+   },
+   {
+    "w": "conhecido",
+    "s": 3.04,
+    "e": 3.6
+   },
+   {
+    "w": "como",
+    "s": 3.72,
+    "e": 3.84
+   },
+   {
+    "w": "fermentação",
+    "s": 4.0,
+    "e": 4.88
+   },
+   {
+    "w": "social.",
+    "s": 4.96,
+    "e": 5.76
+   }
+  ]
+ },
+ "s10": {
+  "text": "Quinto: nunca coloque música baixa. Contrate uma orquestra de trinta e dois cavaquinhos, regida pelo Cleiton.",
+  "said": "Quinto: nunca coloque música baixa. Contrate uma orquestra de trinta e dois cavaquinhos, regida pelo Cleiton.",
+  "model": "eleven_v4",
+  "duration": 7.628,
+  "words": [
+   {
+    "w": "Quinto:",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": "nunca",
+    "s": 1.04,
+    "e": 1.36
+   },
+   {
+    "w": "coloque",
+    "s": 1.44,
+    "e": 1.92
+   },
+   {
+    "w": "música",
+    "s": 2.0,
+    "e": 2.32
+   },
+   {
+    "w": "baixa.",
+    "s": 2.48,
+    "e": 3.28
+   },
+   {
+    "w": "Contrate",
+    "s": 3.4,
+    "e": 3.68
+   },
+   {
+    "w": "uma",
+    "s": 3.76,
+    "e": 3.84
+   },
+   {
+    "w": "orquestra",
+    "s": 4.0,
+    "e": 4.4
+   },
+   {
+    "w": "de",
+    "s": 4.52,
+    "e": 4.64
+   },
+   {
+    "w": "trinta",
+    "s": 4.72,
+    "e": 4.96
+   },
+   {
+    "w": "e",
+    "s": 5.04,
+    "e": 5.12
+   },
+   {
+    "w": "dois",
+    "s": 5.16,
+    "e": 5.28
+   },
+   {
+    "w": "cavaquinhos,",
+    "s": 5.36,
+    "e": 6.24
+   },
+   {
+    "w": "regida",
+    "s": 6.36,
+    "e": 6.64
+   },
+   {
+    "w": "pelo",
+    "s": 6.72,
+    "e": 6.88
+   },
+   {
+    "w": "Cleiton.",
+    "s": 6.96,
+    "e": 7.68
+   }
+  ]
+ },
+ "s11": {
+  "text": "O Cleiton se empolga, solta fogo no ritmo, e a vizinhança inteira chega com farofa.",
+  "said": "O Cleiton se empolga, solta fogo no ritmo, e a vizinhança inteira chega com farofa.",
+  "model": "eleven_v4",
+  "duration": 6.269,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "Cleiton",
+    "s": 0.16,
+    "e": 0.56
+   },
+   {
+    "w": "se",
+    "s": 0.6,
+    "e": 0.64
+   },
+   {
+    "w": "empolga,",
+    "s": 0.72,
+    "e": 1.6
+   },
+   {
+    "w": "solta",
+    "s": 1.72,
+    "e": 2.08
+   },
+   {
+    "w": "fogo",
+    "s": 2.16,
+    "e": 2.48
+   },
+   {
+    "w": "no",
+    "s": 2.52,
+    "e": 2.56
+   },
+   {
+    "w": "ritmo,",
+    "s": 2.64,
+    "e": 3.28
+   },
+   {
+    "w": "e",
+    "s": 3.32,
+    "e": 3.36
+   },
+   {
+    "w": "a",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "vizinhança",
+    "s": 3.52,
+    "e": 4.08
+   },
+   {
+    "w": "inteira",
+    "s": 4.16,
+    "e": 4.88
+   },
+   {
+    "w": "chega",
+    "s": 5.04,
+    "e": 5.28
+   },
+   {
+    "w": "com",
+    "s": 5.36,
+    "e": 5.44
+   },
+   {
+    "w": "farofa.",
+    "s": 5.52,
+    "e": 6.32
+   }
+  ]
+ },
+ "s12": {
+  "text": "Seguindo tudo isso, no próximo domingo o Cleiton faz o churrasco sozinho. E o Valdemar traz a vinagrete.",
+  "said": "Seguindo tudo isso, no próximo domingo o Cleiton faz o churrasco sozinho. E o Valdemar traz a vinagrete.",
+  "model": "eleven_v4",
+  "duration": 7.393,
+  "words": [
+   {
+    "w": "Seguindo",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "tudo",
+    "s": 0.64,
+    "e": 0.88
+   },
+   {
+    "w": "isso,",
+    "s": 0.96,
+    "e": 1.52
+   },
+   {
+    "w": "no",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "próximo",
+    "s": 1.76,
+    "e": 2.08
+   },
+   {
+    "w": "domingo",
+    "s": 2.16,
+    "e": 2.64
+   },
+   {
+    "w": "o",
+    "s": 2.8,
+    "e": 2.88
+   },
+   {
+    "w": "Cleiton",
+    "s": 2.96,
+    "e": 3.36
+   },
+   {
+    "w": "faz",
+    "s": 3.44,
+    "e": 3.6
+   },
+   {
+    "w": "o",
+    "s": 3.64,
+    "e": 3.68
+   },
+   {
+    "w": "churrasco",
+    "s": 3.76,
+    "e": 4.24
+   },
+   {
+    "w": "sozinho.",
+    "s": 4.32,
+    "e": 5.08
+   },
+   {
+    "w": "E",
+    "s": 5.28,
+    "e": 5.36
+   },
+   {
+    "w": "o",
+    "s": 5.4,
+    "e": 5.44
+   },
+   {
+    "w": "Valdemar",
+    "s": 5.52,
+    "e": 6.0
+   },
+   {
+    "w": "traz",
+    "s": 6.16,
+    "e": 6.4
+   },
+   {
+    "w": "a",
+    "s": 6.44,
+    "e": 6.48
+   },
+   {
+    "w": "vinagrete.",
+    "s": 6.56,
+    "e": 7.44
+   }
+  ]
+ },
+ "s13": {
+  "text": "Se quiser saber mais dicas, segue o Professor. Até o Cleiton já segue.",
+  "said": "Se quiser saber mais dicas, segue o Professor. Até o Cleiton já segue.",
+  "model": "eleven_v4",
+  "duration": 4.598,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "quiser",
+    "s": 0.24,
+    "e": 0.4
+   },
+   {
+    "w": "saber",
+    "s": 0.48,
+    "e": 0.72
+   },
+   {
+    "w": "mais",
+    "s": 0.8,
+    "e": 0.96
+   },
+   {
+    "w": "dicas,",
+    "s": 1.04,
+    "e": 1.68
+   },
+   {
+    "w": "segue",
+    "s": 1.76,
+    "e": 2.0
+   },
+   {
+    "w": "o",
+    "s": 2.04,
+    "e": 2.08
+   },
+   {
+    "w": "Professor.",
+    "s": 2.32,
+    "e": 2.76
+   },
+   {
+    "w": "Até",
+    "s": 2.96,
+    "e": 3.2
+   },
+   {
+    "w": "o",
+    "s": 3.24,
+    "e": 3.28
+   },
+   {
+    "w": "Cleiton",
+    "s": 3.36,
+    "e": 3.76
+   },
+   {
+    "w": "já",
+    "s": 3.84,
+    "e": 3.92
+   },
+   {
+    "w": "segue.",
+    "s": 4.0,
+    "e": 4.64
+   }
+  ]
+ }
+}
