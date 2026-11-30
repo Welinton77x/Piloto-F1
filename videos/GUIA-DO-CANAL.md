@@ -32,6 +32,10 @@ Padrão dos vídeos, tirado das referências que o usuário enviou (vídeo do al
 - **Tetos e telhados sempre corretos**, em todo vídeo: construção vista de dentro tem **forro** (com luminárias) e a frente aberta tem viga; vista de fora tem **laje com mureta** (prédio comercial, academia) ou **telhado de duas águas** apoiado nas paredes, com oitão fechando a frente e beiral (casa, padaria). Nada de telhado flutuando, desalinhado da parede ou faltando.
 - Conferir nos quadros de teste se o teto aparece inteiro e encaixado antes de renderizar.
 
+## Personagens secundários (referência do usuário em 2026-11-30)
+- Molde em `amostras-estilo/personagens-referencia.png` (código: `videos/churrasco/src/three/people.js`, `makePerson`): cabeça grande e redonda, olhos pretos brilhantes, bochecha rosa, sorriso pequeno, camiseta ou moletom arredondado de manga curta, braços de pele, calça jeans azul, tênis branco com sola laranja; cabelos variados (franja tipo boné, espetado, cacheado, coque, maria-chiquinha, raspado, liso comprido).
+- Usar esse molde para vizinhos, plateia, músicos, parentes etc. O Professor continua com o modelo dele.
+
 ## Tela
 - **Nada cobrindo o rosto dos personagens** (pedido do usuário): os termos "pomposos" (ex.: "PÂNICO ACADÊMICO COLETIVO") aparecem como **o termo sozinho, grande, amarelo com contorno preto grosso, sem caixa e sem etiqueta "DEFINIÇÃO TÉCNICA"**, no alto da cena, acima da cabeça do personagem (modelo: o "PASTEL SOLAR" do exemplo do usuário); enquadrar a cena para o texto ficar no "céu" acima dele; pílulas, crachás e documentos também ficam no alto.
 - Legenda **uma palavra por vez**, branca, contorno escuro, no centro; palavra-chave em **amarelo**.
