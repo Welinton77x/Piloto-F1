@@ -1,4 +1,4 @@
-// Plano de cenas v1 — "Vai num casamento pela primeira vez? Então nunca faça essas 5 coisas" (AGUARDANDO APROVAÇÃO)
+// Plano de cenas v1 — "Vai num casamento pela primeira vez? Então nunca faça essas 5 coisas" (APROVADO 2026-11-30; sem fichas de especificação na tela)
 // Câmera, objetos e animações detalhados na tabela do roteiro; aqui ficam falas, tempos, selos, destaques e expressões.
 // Frames a 30 fps (voz normal), intervalos [início, fim); estimativas até existir a voz. Selos/efeitos com w = índice da palavra da fala (sincronia com a voz real).
 
@@ -40,7 +40,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "title", text: "Vai num|[casamento]?", f: 0, out: 95}, {kind: "counter", tone: "neutral", text: "5 COISAS", f: 0, w: 10, anchor: "prof.head"}],
     highlights: ["casamento", "cinco"], captions: "word-by-word",
-    audioCues: [{kind: "music", name: "trilha", f: 0, status: "made"}],
+    audioCues: [{kind: "music", name: "trilha", f: 0, status: "made"}, {kind: "sfx", name: "orgao", f: 0, w: 0, d: 0, status: "made", len: 100}, {kind: "sfx", name: "pop", f: 0, w: 10, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -48,9 +48,9 @@ export const scenes: ScenePlan[] = [
     narration: "Primeiro: eu sei que a fila do bolo é grande. Mas nunca chegue de paraquedas de nove cores, com um bolo de quatorze andares amarrado nas costas.",
     delivery: "Primeiro: eu sei que a fila do bolo é grande. Mas nunca chegue de paraquedas de nove cores, com um bolo de quatorze andares amarrado nas costas.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #1", f: 0}, {kind: "doc", text: "PARAQUEDAS|9 cores · 14 andares de bolo|Peso do bolo: 86 kg", f: 0, w: 16}],
+    badges: [{kind: "dica", text: "NUNCA #1", f: 0}],
     highlights: ["paraquedas", "bolo", "quatorze"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "vento", f: 0, w: 0, d: 0, status: "made"}, {kind: "sfx", name: "whoosh", f: 0, w: 14, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -58,9 +58,9 @@ export const scenes: ScenePlan[] = [
     narration: "O paraquedas entra pela porta da igreja, desce pelo corredor, e o bolo pousa bem no lugar do noivo. Isso é chamado de confeitaria matrimonial.",
     delivery: "O paraquedas entra pela porta da igreja, desce pelo corredor, e o bolo pousa bem no lugar do noivo. Isso é chamado de confeitaria matrimonial.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "board", text: "CONFEITARIA|MATRIMONIAL", f: 0, w: 20}],
+    badges: [{kind: "board", text: "CONFEITARIA|MATRIMONIAL", f: 0, w: 21}],
     highlights: ["porta", "noivo", "confeitaria", "matrimonial"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "whoosh", f: 0, w: 2, d: 0, status: "made"}, {kind: "sfx", name: "tum", f: 0, w: 13, d: 0, status: "made"}, {kind: "sfx", name: "aaah", f: 0, w: 21, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 22, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -68,9 +68,9 @@ export const scenes: ScenePlan[] = [
     narration: "Segundo: eu sei que você quer ver a noiva de perto. Mas nunca suba no lustre de cristal de trezentos quilos, com cento e oito lâmpadas, pra tirar foto.",
     delivery: "Segundo: eu sei que você quer ver a noiva de perto. Mas nunca suba no lustre de cristal de trezentos quilos, com cento e oito lâmpadas, pra tirar foto.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #2", f: 0}, {kind: "doc", text: "LUSTRE|Cristal · 300 kg|108 lâmpadas", f: 0, w: 16}],
+    badges: [{kind: "dica", text: "NUNCA #2", f: 0}],
     highlights: ["lustre", "cristal", "foto"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "clique", f: 0, w: 28, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -80,7 +80,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "pill", tone: "problem", text: "900 RPM", f: 0, w: 5, anchor: "prof.head"}],
     highlights: ["ventilador", "véu", "sino"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "vento", f: 0, w: 2, d: 0, status: "made"}, {kind: "sfx", name: "whoosh", f: 0, w: 11, d: 0, status: "made"}, {kind: "sfx", name: "sino", f: 0, w: 19, d: 0, status: "made", len: 100}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -88,9 +88,9 @@ export const scenes: ScenePlan[] = [
     narration: "Terceiro: eu sei que a cerimônia é longa. Mas nunca leve uma pipoqueira industrial de sessenta quilos, que estoura quatro mil pipocas por minuto.",
     delivery: "Terceiro: eu sei que a cerimônia é longa. Mas nunca leve uma pipoqueira industrial de sessenta quilos, que estoura quatro mil pipocas por minuto.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #3", f: 0}, {kind: "doc", text: "PIPOQUEIRA|60 kg · Industrial|4.000 pipocas por minuto", f: 0, w: 14}],
+    badges: [{kind: "dica", text: "NUNCA #3", f: 0}],
     highlights: ["pipoqueira", "sessenta", "pipocas"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "pipoca", f: 0, w: 12, d: 0, status: "made", len: 110}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -100,7 +100,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "board", text: "LITURGIA|CINEMATOGRÁFICA", f: 0, w: 20}],
     highlights: ["pipoca", "cinema", "liturgia", "cinematográfica"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "pipoca", f: 0, w: 2, d: 0, status: "made", len: 110}, {kind: "sfx", name: "pop", f: 0, w: 21, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -108,9 +108,9 @@ export const scenes: ScenePlan[] = [
     narration: "Quarto: eu sei que o buquê é disputado. Mas nunca pegue o buquê com uma rede de pesca de doze metros, lançada do alto do coro.",
     delivery: "Quarto: eu sei que o buquê é disputado. Mas nunca pegue o buquê com uma rede de pesca de doze metros, lançada do alto do coro.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #4", f: 0}, {kind: "doc", text: "REDE DE PESCA|12 metros · 80 furos|Lançamento: do coro", f: 0, w: 16}],
+    badges: [{kind: "dica", text: "NUNCA #4", f: 0}],
     highlights: ["buquê", "rede", "coro"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "whoosh", f: 0, w: 4, d: 0, status: "made"}, {kind: "sfx", name: "whoosh", f: 0, w: 15, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -120,7 +120,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "pill", tone: "attention", text: "CERIMÔNIA EM ANDAMENTO", f: 0, w: 7, anchor: "priest"}],
     highlights: ["buquê", "padre", "rede"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "pop", f: 0, w: 7, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -128,9 +128,9 @@ export const scenes: ScenePlan[] = [
     narration: "Quinto: eu sei que a saída dos noivos tem chuva de arroz. Mas nunca jogue o arroz com um canhão de confete de mil e duzentos quilos, carregado com vinte sacos de arroz agulhinha.",
     delivery: "Quinto: eu sei que a saída dos noivos tem chuva de arroz. Mas nunca jogue o arroz com um canhão de confete de mil e duzentos quilos, carregado com vinte sacos de arroz agulhinha.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "dica", text: "NUNCA #5", f: 0}, {kind: "doc", text: "CANHÃO DE CONFETE|1.200 kg|Munição: 20 sacos de arroz", f: 0, w: 16}],
+    badges: [{kind: "dica", text: "NUNCA #5", f: 0}],
     highlights: ["arroz", "canhão", "agulhinha"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "pop", f: 0, w: 19, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -140,7 +140,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "pill", tone: "solution", text: "LUA DE MEL ✓", f: 0, w: 9, anchor: "bride"}],
     highlights: ["voando", "lua", "mel"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "canhao", f: 0, w: 0, d: 2, status: "made"}, {kind: "sfx", name: "whoosh", f: 0, w: 3, d: 0, status: "made"}, {kind: "sfx", name: "aplausos", f: 0, w: 9, d: 0, status: "made"}, {kind: "sfx", name: "plim", f: 0, w: 10, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -150,7 +150,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "pill", tone: "neutral", text: "CONVITE: PADRINHO", f: 0, w: 7, anchor: "prof.head"}],
     highlights: ["padrinho", "paraquedas"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "plim", f: 0, w: 6, d: 0, status: "made"}, {kind: "sfx", name: "whoosh", f: 0, w: 13, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
   {
@@ -160,7 +160,7 @@ export const scenes: ScenePlan[] = [
     camera: [], objects: [], animations: [],
     badges: [{kind: "follow", text: "@professorpowerguido", f: 0, w: 5}],
     highlights: ["segue", "Professor", "padre"], captions: "word-by-word",
-    audioCues: [],
+    audioCues: [{kind: "sfx", name: "plim", f: 0, w: 5, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 10, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}]},
   },
 ];

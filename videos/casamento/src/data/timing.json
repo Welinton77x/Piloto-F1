@@ -1,0 +1,1521 @@
+{
+ "s1": {
+  "text": "Vai num casamento pela primeira vez? Então nunca faça essas cinco coisas.",
+  "said": "Vai num casamento pela primeira vez? Então nunca faça essas cinco coisas.",
+  "model": "eleven_v4",
+  "duration": 5.251,
+  "words": [
+   {
+    "w": "Vai",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "num",
+    "s": 0.24,
+    "e": 0.32
+   },
+   {
+    "w": "casamento",
+    "s": 0.4,
+    "e": 0.88
+   },
+   {
+    "w": "pela",
+    "s": 0.92,
+    "e": 1.04
+   },
+   {
+    "w": "primeira",
+    "s": 1.12,
+    "e": 1.44
+   },
+   {
+    "w": "vez?",
+    "s": 1.52,
+    "e": 2.08
+   },
+   {
+    "w": "Então",
+    "s": 2.24,
+    "e": 2.64
+   },
+   {
+    "w": "nunca",
+    "s": 2.8,
+    "e": 3.28
+   },
+   {
+    "w": "faça",
+    "s": 3.36,
+    "e": 3.68
+   },
+   {
+    "w": "essas",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "cinco",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": "coisas.",
+    "s": 4.48,
+    "e": 5.28
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: eu sei que a fila do bolo é grande. Mas nunca chegue de paraquedas de nove cores, com um bolo de quatorze andares amarrado nas costas.",
+  "said": "Primeiro: eu sei que a fila do bolo é grande. Mas nunca chegue de paraquedas de nove cores, com um bolo de quatorze andares amarrado nas costas.",
+  "model": "eleven_v4",
+  "duration": 9.953,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "que",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "a",
+    "s": 1.72,
+    "e": 1.76
+   },
+   {
+    "w": "fila",
+    "s": 1.84,
+    "e": 2.0
+   },
+   {
+    "w": "do",
+    "s": 2.08,
+    "e": 2.16
+   },
+   {
+    "w": "bolo",
+    "s": 2.24,
+    "e": 2.4
+   },
+   {
+    "w": "é",
+    "s": 2.48,
+    "e": 2.56
+   },
+   {
+    "w": "grande.",
+    "s": 2.6,
+    "e": 3.24
+   },
+   {
+    "w": "Mas",
+    "s": 3.44,
+    "e": 3.76
+   },
+   {
+    "w": "nunca",
+    "s": 3.92,
+    "e": 4.24
+   },
+   {
+    "w": "chegue",
+    "s": 4.4,
+    "e": 4.64
+   },
+   {
+    "w": "de",
+    "s": 4.68,
+    "e": 4.72
+   },
+   {
+    "w": "paraquedas",
+    "s": 4.8,
+    "e": 5.36
+   },
+   {
+    "w": "de",
+    "s": 5.44,
+    "e": 5.52
+   },
+   {
+    "w": "nove",
+    "s": 5.68,
+    "e": 5.92
+   },
+   {
+    "w": "cores,",
+    "s": 6.08,
+    "e": 6.56
+   },
+   {
+    "w": "com",
+    "s": 6.64,
+    "e": 6.72
+   },
+   {
+    "w": "um",
+    "s": 6.76,
+    "e": 6.8
+   },
+   {
+    "w": "bolo",
+    "s": 6.96,
+    "e": 7.12
+   },
+   {
+    "w": "de",
+    "s": 7.2,
+    "e": 7.28
+   },
+   {
+    "w": "quatorze",
+    "s": 7.32,
+    "e": 7.88
+   },
+   {
+    "w": "andares",
+    "s": 7.92,
+    "e": 8.4
+   },
+   {
+    "w": "amarrado",
+    "s": 8.48,
+    "e": 8.88
+   },
+   {
+    "w": "nas",
+    "s": 8.96,
+    "e": 9.12
+   },
+   {
+    "w": "costas.",
+    "s": 9.2,
+    "e": 10.0
+   }
+  ]
+ },
+ "s3": {
+  "text": "O paraquedas entra pela porta da igreja, desce pelo corredor, e o bolo pousa bem no lugar do noivo. Isso é chamado de confeitaria matrimonial.",
+  "said": "O paraquedas entra pela porta da igreja, desce pelo corredor, e o bolo pousa bem no lugar do noivo. Isso é chamado de confeitaria matrimonial.",
+  "model": "eleven_v4",
+  "duration": 10.371,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "paraquedas",
+    "s": 0.28,
+    "e": 0.88
+   },
+   {
+    "w": "entra",
+    "s": 0.96,
+    "e": 1.2
+   },
+   {
+    "w": "pela",
+    "s": 1.253,
+    "e": 1.36
+   },
+   {
+    "w": "porta",
+    "s": 1.52,
+    "e": 1.84
+   },
+   {
+    "w": "da",
+    "s": 1.88,
+    "e": 1.92
+   },
+   {
+    "w": "igreja,",
+    "s": 2.0,
+    "e": 2.72
+   },
+   {
+    "w": "desce",
+    "s": 2.8,
+    "e": 3.12
+   },
+   {
+    "w": "pelo",
+    "s": 3.16,
+    "e": 3.28
+   },
+   {
+    "w": "corredor,",
+    "s": 3.36,
+    "e": 4.16
+   },
+   {
+    "w": "e",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "o",
+    "s": 4.32,
+    "e": 4.4
+   },
+   {
+    "w": "bolo",
+    "s": 4.44,
+    "e": 4.8
+   },
+   {
+    "w": "pousa",
+    "s": 4.84,
+    "e": 5.36
+   },
+   {
+    "w": "bem",
+    "s": 5.44,
+    "e": 5.6
+   },
+   {
+    "w": "no",
+    "s": 5.68,
+    "e": 5.76
+   },
+   {
+    "w": "lugar",
+    "s": 5.8,
+    "e": 6.16
+   },
+   {
+    "w": "do",
+    "s": 6.24,
+    "e": 6.32
+   },
+   {
+    "w": "noivo.",
+    "s": 6.4,
+    "e": 7.12
+   },
+   {
+    "w": "Isso",
+    "s": 7.24,
+    "e": 7.44
+   },
+   {
+    "w": "é",
+    "s": 7.52,
+    "e": 7.6
+   },
+   {
+    "w": "chamado",
+    "s": 7.64,
+    "e": 8.08
+   },
+   {
+    "w": "de",
+    "s": 8.2,
+    "e": 8.32
+   },
+   {
+    "w": "confeitaria",
+    "s": 8.44,
+    "e": 9.2
+   },
+   {
+    "w": "matrimonial.",
+    "s": 9.36,
+    "e": 10.4
+   }
+  ]
+ },
+ "s4": {
+  "text": "Segundo: eu sei que você quer ver a noiva de perto. Mas nunca suba no lustre de cristal de trezentos quilos, com cento e oito lâmpadas, pra tirar foto.",
+  "said": "Segundo: eu sei que você quer ver a noiva de perto. Mas nunca suba no lustre de cristal de trezentos quilos, com cento e oito lâmpadas, pra tirar foto.",
+  "model": "eleven_v4",
+  "duration": 10.266,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 1.04,
+    "e": 1.2
+   },
+   {
+    "w": "sei",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "que",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "você",
+    "s": 1.76,
+    "e": 1.92
+   },
+   {
+    "w": "quer",
+    "s": 2.0,
+    "e": 2.08
+   },
+   {
+    "w": "ver",
+    "s": 2.16,
+    "e": 2.32
+   },
+   {
+    "w": "a",
+    "s": 2.36,
+    "e": 2.4
+   },
+   {
+    "w": "noiva",
+    "s": 2.48,
+    "e": 2.72
+   },
+   {
+    "w": "de",
+    "s": 2.8,
+    "e": 2.88
+   },
+   {
+    "w": "perto.",
+    "s": 2.92,
+    "e": 3.48
+   },
+   {
+    "w": "Mas",
+    "s": 3.68,
+    "e": 3.92
+   },
+   {
+    "w": "nunca",
+    "s": 4.08,
+    "e": 4.4
+   },
+   {
+    "w": "suba",
+    "s": 4.56,
+    "e": 4.88
+   },
+   {
+    "w": "no",
+    "s": 4.96,
+    "e": 5.04
+   },
+   {
+    "w": "lustre",
+    "s": 5.16,
+    "e": 5.44
+   },
+   {
+    "w": "de",
+    "s": 5.48,
+    "e": 5.52
+   },
+   {
+    "w": "cristal",
+    "s": 5.6,
+    "e": 6.0
+   },
+   {
+    "w": "de",
+    "s": 6.08,
+    "e": 6.16
+   },
+   {
+    "w": "trezentos",
+    "s": 6.24,
+    "e": 6.88
+   },
+   {
+    "w": "quilos,",
+    "s": 6.96,
+    "e": 7.48
+   },
+   {
+    "w": "com",
+    "s": 7.6,
+    "e": 7.68
+   },
+   {
+    "w": "cento",
+    "s": 7.92,
+    "e": 8.2
+   },
+   {
+    "w": "e",
+    "s": 8.24,
+    "e": 8.32
+   },
+   {
+    "w": "oito",
+    "s": 8.36,
+    "e": 8.48
+   },
+   {
+    "w": "lâmpadas,",
+    "s": 8.64,
+    "e": 9.16
+   },
+   {
+    "w": "pra",
+    "s": 9.2,
+    "e": 9.28
+   },
+   {
+    "w": "tirar",
+    "s": 9.36,
+    "e": 9.6
+   },
+   {
+    "w": "foto.",
+    "s": 9.68,
+    "e": 10.32
+   }
+  ]
+ },
+ "s5": {
+  "text": "O lustre gira, você vira um ventilador de teto, e o véu da noiva sai voando até a torre do sino.",
+  "said": "O lustre gira, você vira um ventilador de teto, e o véu da noiva sai voando até a torre do sino.",
+  "model": "eleven_v4",
+  "duration": 7.314,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "lustre",
+    "s": 0.16,
+    "e": 0.56
+   },
+   {
+    "w": "gira,",
+    "s": 0.64,
+    "e": 1.28
+   },
+   {
+    "w": "você",
+    "s": 1.36,
+    "e": 1.68
+   },
+   {
+    "w": "vira",
+    "s": 1.84,
+    "e": 2.0
+   },
+   {
+    "w": "um",
+    "s": 2.04,
+    "e": 2.08
+   },
+   {
+    "w": "ventilador",
+    "s": 2.2,
+    "e": 2.64
+   },
+   {
+    "w": "de",
+    "s": 2.72,
+    "e": 2.8
+   },
+   {
+    "w": "teto,",
+    "s": 2.96,
+    "e": 3.6
+   },
+   {
+    "w": "e",
+    "s": 3.64,
+    "e": 3.68
+   },
+   {
+    "w": "o",
+    "s": 3.76,
+    "e": 3.84
+   },
+   {
+    "w": "véu",
+    "s": 3.92,
+    "e": 4.16
+   },
+   {
+    "w": "da",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "noiva",
+    "s": 4.32,
+    "e": 4.72
+   },
+   {
+    "w": "sai",
+    "s": 4.8,
+    "e": 4.96
+   },
+   {
+    "w": "voando",
+    "s": 5.04,
+    "e": 5.6
+   },
+   {
+    "w": "até",
+    "s": 5.76,
+    "e": 6.0
+   },
+   {
+    "w": "a",
+    "s": 6.04,
+    "e": 6.08
+   },
+   {
+    "w": "torre",
+    "s": 6.24,
+    "e": 6.48
+   },
+   {
+    "w": "do",
+    "s": 6.52,
+    "e": 6.56
+   },
+   {
+    "w": "sino.",
+    "s": 6.72,
+    "e": 7.36
+   }
+  ]
+ },
+ "s6": {
+  "text": "Terceiro: eu sei que a cerimônia é longa. Mas nunca leve uma pipoqueira industrial de sessenta quilos, que estoura quatro mil pipocas por minuto.",
+  "said": "Terceiro: eu sei que a cerimônia é longa. Mas nunca leve uma pipoqueira industrial de sessenta quilos, que estoura quatro mil pipocas por minuto.",
+  "model": "eleven_v4",
+  "duration": 10.188,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.0,
+    "e": 1.04
+   },
+   {
+    "w": "eu",
+    "s": 1.16,
+    "e": 1.28
+   },
+   {
+    "w": "sei",
+    "s": 1.36,
+    "e": 1.6
+   },
+   {
+    "w": "que",
+    "s": 1.68,
+    "e": 1.72
+   },
+   {
+    "w": "a",
+    "s": 1.76,
+    "e": 1.8
+   },
+   {
+    "w": "cerimônia",
+    "s": 1.84,
+    "e": 2.32
+   },
+   {
+    "w": "é",
+    "s": 2.36,
+    "e": 2.4
+   },
+   {
+    "w": "longa.",
+    "s": 2.56,
+    "e": 3.2
+   },
+   {
+    "w": "Mas",
+    "s": 3.36,
+    "e": 3.52
+   },
+   {
+    "w": "nunca",
+    "s": 3.68,
+    "e": 4.0
+   },
+   {
+    "w": "leve",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": "uma",
+    "s": 4.48,
+    "e": 4.56
+   },
+   {
+    "w": "pipoqueira",
+    "s": 4.64,
+    "e": 5.04
+   },
+   {
+    "w": "industrial",
+    "s": 5.12,
+    "e": 5.68
+   },
+   {
+    "w": "de",
+    "s": 5.76,
+    "e": 5.92
+   },
+   {
+    "w": "sessenta",
+    "s": 6.08,
+    "e": 6.56
+   },
+   {
+    "w": "quilos,",
+    "s": 6.72,
+    "e": 7.28
+   },
+   {
+    "w": "que",
+    "s": 7.32,
+    "e": 7.36
+   },
+   {
+    "w": "estoura",
+    "s": 7.48,
+    "e": 7.92
+   },
+   {
+    "w": "quatro",
+    "s": 7.96,
+    "e": 8.32
+   },
+   {
+    "w": "mil",
+    "s": 8.48,
+    "e": 8.64
+   },
+   {
+    "w": "pipocas",
+    "s": 8.72,
+    "e": 9.28
+   },
+   {
+    "w": "por",
+    "s": 9.32,
+    "e": 9.36
+   },
+   {
+    "w": "minuto.",
+    "s": 9.44,
+    "e": 10.24
+   }
+  ]
+ },
+ "s7": {
+  "text": "A igreja enche de pipoca até o joelho, e os convidados assistem ao casamento como se fosse cinema. Isso é conhecido como liturgia cinematográfica.",
+  "said": "A igreja enche de pipoca até o joelho, e os convidados assistem ao casamento como se fosse cinema. Isso é conhecido como liturgia cinematográfica.",
+  "model": "eleven_v4",
+  "duration": 10.188,
+  "words": [
+   {
+    "w": "A",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "igreja",
+    "s": 0.16,
+    "e": 0.72
+   },
+   {
+    "w": "enche",
+    "s": 0.8,
+    "e": 1.12
+   },
+   {
+    "w": "de",
+    "s": 1.2,
+    "e": 1.28
+   },
+   {
+    "w": "pipoca",
+    "s": 1.4,
+    "e": 1.76
+   },
+   {
+    "w": "até",
+    "s": 1.92,
+    "e": 2.12
+   },
+   {
+    "w": "o",
+    "s": 2.16,
+    "e": 2.2
+   },
+   {
+    "w": "joelho,",
+    "s": 2.24,
+    "e": 2.96
+   },
+   {
+    "w": "e",
+    "s": 3.0,
+    "e": 3.04
+   },
+   {
+    "w": "os",
+    "s": 3.08,
+    "e": 3.12
+   },
+   {
+    "w": "convidados",
+    "s": 3.2,
+    "e": 3.84
+   },
+   {
+    "w": "assistem",
+    "s": 4.04,
+    "e": 4.32
+   },
+   {
+    "w": "ao",
+    "s": 4.4,
+    "e": 4.48
+   },
+   {
+    "w": "casamento",
+    "s": 4.56,
+    "e": 5.12
+   },
+   {
+    "w": "como",
+    "s": 5.2,
+    "e": 5.28
+   },
+   {
+    "w": "se",
+    "s": 5.36,
+    "e": 5.52
+   },
+   {
+    "w": "fosse",
+    "s": 5.6,
+    "e": 5.84
+   },
+   {
+    "w": "cinema.",
+    "s": 5.96,
+    "e": 6.8
+   },
+   {
+    "w": "Isso",
+    "s": 6.88,
+    "e": 7.04
+   },
+   {
+    "w": "é",
+    "s": 7.08,
+    "e": 7.12
+   },
+   {
+    "w": "conhecido",
+    "s": 7.2,
+    "e": 7.68
+   },
+   {
+    "w": "como",
+    "s": 7.76,
+    "e": 7.92
+   },
+   {
+    "w": "liturgia",
+    "s": 8.08,
+    "e": 8.8
+   },
+   {
+    "w": "cinematográfica.",
+    "s": 8.96,
+    "e": 10.24
+   }
+  ]
+ },
+ "s8": {
+  "text": "Quarto: eu sei que o buquê é disputado. Mas nunca pegue o buquê com uma rede de pesca de doze metros, lançada do alto do coro.",
+  "said": "Quarto: eu sei que o buquê é disputado. Mas nunca pegue o buquê com uma rede de pesca de doze metros, lançada do alto do coro.",
+  "model": "eleven_v4",
+  "duration": 8.908,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.0,
+    "e": 0.68
+   },
+   {
+    "w": "eu",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "sei",
+    "s": 1.2,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.48,
+    "e": 1.52
+   },
+   {
+    "w": "o",
+    "s": 1.6,
+    "e": 1.653
+   },
+   {
+    "w": "buquê",
+    "s": 1.707,
+    "e": 1.92
+   },
+   {
+    "w": "é",
+    "s": 1.96,
+    "e": 2.0
+   },
+   {
+    "w": "disputado.",
+    "s": 2.08,
+    "e": 2.88
+   },
+   {
+    "w": "Mas",
+    "s": 3.04,
+    "e": 3.36
+   },
+   {
+    "w": "nunca",
+    "s": 3.52,
+    "e": 3.92
+   },
+   {
+    "w": "pegue",
+    "s": 4.0,
+    "e": 4.24
+   },
+   {
+    "w": "o",
+    "s": 4.28,
+    "e": 4.32
+   },
+   {
+    "w": "buquê",
+    "s": 4.4,
+    "e": 4.72
+   },
+   {
+    "w": "com",
+    "s": 4.8,
+    "e": 4.88
+   },
+   {
+    "w": "uma",
+    "s": 4.96,
+    "e": 5.04
+   },
+   {
+    "w": "rede",
+    "s": 5.12,
+    "e": 5.36
+   },
+   {
+    "w": "de",
+    "s": 5.44,
+    "e": 5.6
+   },
+   {
+    "w": "pesca",
+    "s": 5.68,
+    "e": 5.92
+   },
+   {
+    "w": "de",
+    "s": 6.04,
+    "e": 6.16
+   },
+   {
+    "w": "doze",
+    "s": 6.28,
+    "e": 6.48
+   },
+   {
+    "w": "metros,",
+    "s": 6.64,
+    "e": 7.2
+   },
+   {
+    "w": "lançada",
+    "s": 7.32,
+    "e": 7.68
+   },
+   {
+    "w": "do",
+    "s": 7.76,
+    "e": 7.84
+   },
+   {
+    "w": "alto",
+    "s": 7.92,
+    "e": 8.16
+   },
+   {
+    "w": "do",
+    "s": 8.24,
+    "e": 8.32
+   },
+   {
+    "w": "coro.",
+    "s": 8.44,
+    "e": 8.96
+   }
+  ]
+ },
+ "s9": {
+  "text": "Você pega o buquê, os padrinhos e o padre. E a cerimônia continua dentro da rede.",
+  "said": "Você pega o buquê, os padrinhos e o padre. E a cerimônia continua dentro da rede.",
+  "model": "eleven_v4",
+  "duration": 5.878,
+  "words": [
+   {
+    "w": "Você",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "pega",
+    "s": 0.4,
+    "e": 0.56
+   },
+   {
+    "w": "o",
+    "s": 0.64,
+    "e": 0.68
+   },
+   {
+    "w": "buquê,",
+    "s": 0.72,
+    "e": 1.36
+   },
+   {
+    "w": "os",
+    "s": 1.44,
+    "e": 1.52
+   },
+   {
+    "w": "padrinhos",
+    "s": 1.6,
+    "e": 2.32
+   },
+   {
+    "w": "e",
+    "s": 2.36,
+    "e": 2.4
+   },
+   {
+    "w": "o",
+    "s": 2.44,
+    "e": 2.48
+   },
+   {
+    "w": "padre.",
+    "s": 2.56,
+    "e": 3.12
+   },
+   {
+    "w": "E",
+    "s": 3.28,
+    "e": 3.36
+   },
+   {
+    "w": "a",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "cerimônia",
+    "s": 3.52,
+    "e": 4.08
+   },
+   {
+    "w": "continua",
+    "s": 4.28,
+    "e": 4.8
+   },
+   {
+    "w": "dentro",
+    "s": 4.92,
+    "e": 5.12
+   },
+   {
+    "w": "da",
+    "s": 5.2,
+    "e": 5.28
+   },
+   {
+    "w": "rede.",
+    "s": 5.36,
+    "e": 5.92
+   }
+  ]
+ },
+ "s10": {
+  "text": "Quinto: eu sei que a saída dos noivos tem chuva de arroz. Mas nunca jogue o arroz com um canhão de confete de mil e duzentos quilos, carregado com vinte sacos de arroz agulhinha.",
+  "said": "Quinto: eu sei que a saída dos noivos tem chuva de arroz. Mas nunca jogue o arroz com um canhão de confete de mil e duzentos quilos, carregado com vinte sacos de arroz agulhinha.",
+  "model": "eleven_v4",
+  "duration": 12.121,
+  "words": [
+   {
+    "w": "Quinto:",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "eu",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.28,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.52,
+    "e": 1.56
+   },
+   {
+    "w": "a",
+    "s": 1.6,
+    "e": 1.64
+   },
+   {
+    "w": "saída",
+    "s": 1.68,
+    "e": 2.0
+   },
+   {
+    "w": "dos",
+    "s": 2.08,
+    "e": 2.24
+   },
+   {
+    "w": "noivos",
+    "s": 2.32,
+    "e": 2.72
+   },
+   {
+    "w": "tem",
+    "s": 2.84,
+    "e": 2.96
+   },
+   {
+    "w": "chuva",
+    "s": 3.04,
+    "e": 3.36
+   },
+   {
+    "w": "de",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "arroz.",
+    "s": 3.52,
+    "e": 4.12
+   },
+   {
+    "w": "Mas",
+    "s": 4.32,
+    "e": 4.56
+   },
+   {
+    "w": "nunca",
+    "s": 4.72,
+    "e": 5.12
+   },
+   {
+    "w": "jogue",
+    "s": 5.2,
+    "e": 5.52
+   },
+   {
+    "w": "o",
+    "s": 5.56,
+    "e": 5.6
+   },
+   {
+    "w": "arroz",
+    "s": 5.68,
+    "e": 6.0
+   },
+   {
+    "w": "com",
+    "s": 6.08,
+    "e": 6.16
+   },
+   {
+    "w": "um",
+    "s": 6.2,
+    "e": 6.24
+   },
+   {
+    "w": "canhão",
+    "s": 6.32,
+    "e": 6.72
+   },
+   {
+    "w": "de",
+    "s": 6.8,
+    "e": 6.88
+   },
+   {
+    "w": "confete",
+    "s": 7.04,
+    "e": 7.44
+   },
+   {
+    "w": "de",
+    "s": 7.56,
+    "e": 7.68
+   },
+   {
+    "w": "mil",
+    "s": 7.8,
+    "e": 7.92
+   },
+   {
+    "w": "e",
+    "s": 7.96,
+    "e": 8.0
+   },
+   {
+    "w": "duzentos",
+    "s": 8.08,
+    "e": 8.56
+   },
+   {
+    "w": "quilos,",
+    "s": 8.72,
+    "e": 9.36
+   },
+   {
+    "w": "carregado",
+    "s": 9.4,
+    "e": 9.76
+   },
+   {
+    "w": "com",
+    "s": 9.84,
+    "e": 10.0
+   },
+   {
+    "w": "vinte",
+    "s": 10.16,
+    "e": 10.48
+   },
+   {
+    "w": "sacos",
+    "s": 10.64,
+    "e": 10.96
+   },
+   {
+    "w": "de",
+    "s": 11.04,
+    "e": 11.08
+   },
+   {
+    "w": "arroz",
+    "s": 11.12,
+    "e": 11.36
+   },
+   {
+    "w": "agulhinha.",
+    "s": 11.44,
+    "e": 12.16
+   }
+  ]
+ },
+ "s11": {
+  "text": "Os noivos saem voando pela porta, e só param na lua de mel.",
+  "said": "Os noivos saem voando pela porta, e só param na lua de mel.",
+  "model": "eleven_v4",
+  "duration": 4.676,
+  "words": [
+   {
+    "w": "Os",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "noivos",
+    "s": 0.24,
+    "e": 0.64
+   },
+   {
+    "w": "saem",
+    "s": 0.72,
+    "e": 0.96
+   },
+   {
+    "w": "voando",
+    "s": 1.04,
+    "e": 1.6
+   },
+   {
+    "w": "pela",
+    "s": 1.68,
+    "e": 1.84
+   },
+   {
+    "w": "porta,",
+    "s": 1.92,
+    "e": 2.56
+   },
+   {
+    "w": "e",
+    "s": 2.64,
+    "e": 2.72
+   },
+   {
+    "w": "só",
+    "s": 2.88,
+    "e": 3.12
+   },
+   {
+    "w": "param",
+    "s": 3.32,
+    "e": 3.52
+   },
+   {
+    "w": "na",
+    "s": 3.68,
+    "e": 3.76
+   },
+   {
+    "w": "lua",
+    "s": 3.84,
+    "e": 4.0
+   },
+   {
+    "w": "de",
+    "s": 4.08,
+    "e": 4.16
+   },
+   {
+    "w": "mel.",
+    "s": 4.32,
+    "e": 4.72
+   }
+  ]
+ },
+ "s12": {
+  "text": "Seguindo tudo isso, o padre te convida pra ser padrinho do próximo casamento. Mas só se vier de paraquedas.",
+  "said": "Seguindo tudo isso, o padre te convida pra ser padrinho do próximo casamento. Mas só se vier de paraquedas.",
+  "model": "eleven_v4",
+  "duration": 7.393,
+  "words": [
+   {
+    "w": "Seguindo",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "tudo",
+    "s": 0.56,
+    "e": 0.8
+   },
+   {
+    "w": "isso,",
+    "s": 0.88,
+    "e": 1.44
+   },
+   {
+    "w": "o",
+    "s": 1.48,
+    "e": 1.52
+   },
+   {
+    "w": "padre",
+    "s": 1.68,
+    "e": 2.0
+   },
+   {
+    "w": "te",
+    "s": 2.04,
+    "e": 2.08
+   },
+   {
+    "w": "convida",
+    "s": 2.16,
+    "e": 2.56
+   },
+   {
+    "w": "pra",
+    "s": 2.64,
+    "e": 2.72
+   },
+   {
+    "w": "ser",
+    "s": 2.8,
+    "e": 2.88
+   },
+   {
+    "w": "padrinho",
+    "s": 2.96,
+    "e": 3.52
+   },
+   {
+    "w": "do",
+    "s": 3.64,
+    "e": 3.76
+   },
+   {
+    "w": "próximo",
+    "s": 3.8,
+    "e": 4.16
+   },
+   {
+    "w": "casamento.",
+    "s": 4.24,
+    "e": 5.12
+   },
+   {
+    "w": "Mas",
+    "s": 5.32,
+    "e": 5.52
+   },
+   {
+    "w": "só",
+    "s": 5.68,
+    "e": 5.84
+   },
+   {
+    "w": "se",
+    "s": 5.92,
+    "e": 6.08
+   },
+   {
+    "w": "vier",
+    "s": 6.2,
+    "e": 6.32
+   },
+   {
+    "w": "de",
+    "s": 6.4,
+    "e": 6.48
+   },
+   {
+    "w": "paraquedas.",
+    "s": 6.6,
+    "e": 7.44
+   }
+  ]
+ },
+ "s13": {
+  "text": "Se quiser saber mais dicas, segue o Professor. Até o padre já segue.",
+  "said": "Se quiser saber mais dicas, segue o Professor. Até o padre já segue.",
+  "model": "eleven_v4",
+  "duration": 4.911,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "quiser",
+    "s": 0.24,
+    "e": 0.4
+   },
+   {
+    "w": "saber",
+    "s": 0.48,
+    "e": 0.72
+   },
+   {
+    "w": "mais",
+    "s": 0.88,
+    "e": 1.12
+   },
+   {
+    "w": "dicas,",
+    "s": 1.2,
+    "e": 1.92
+   },
+   {
+    "w": "segue",
+    "s": 2.0,
+    "e": 2.24
+   },
+   {
+    "w": "o",
+    "s": 2.28,
+    "e": 2.32
+   },
+   {
+    "w": "Professor.",
+    "s": 2.6,
+    "e": 3.04
+   },
+   {
+    "w": "Até",
+    "s": 3.2,
+    "e": 3.52
+   },
+   {
+    "w": "o",
+    "s": 3.56,
+    "e": 3.6
+   },
+   {
+    "w": "padre",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "já",
+    "s": 4.16,
+    "e": 4.32
+   },
+   {
+    "w": "segue.",
+    "s": 4.48,
+    "e": 4.96
+   }
+  ]
+ }
+}

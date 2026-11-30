@@ -1,6 +1,6 @@
 # Roteiro v1 — "Vai num casamento pela primeira vez? Então nunca faça essas 5 coisas" (sem sentido)
 
-Origem: ideia 5 escolhida pelo usuário, com o vídeo do alistamento como referência de formato. Status: **AGUARDANDO APROVAÇÃO**.
+Origem: ideia 5 escolhida pelo usuário, com o vídeo do alistamento como referência de formato. Status: **APROVADO** ("pode fazer eu aprovo"), **sem as fichas de especificação na tela** (a coluna de badges abaixo ainda cita fichas; elas foram removidas do plano).
 
 **Estilo:**
 - Formato do churrasco v2: "eu sei que… mas nunca…" com detalhes bem específicos, seguido da consequência absurda.

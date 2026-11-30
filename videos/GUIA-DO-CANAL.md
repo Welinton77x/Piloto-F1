@@ -42,6 +42,7 @@ Padrão dos vídeos, tirado das referências que o usuário enviou (vídeo do al
 - Títulos/temas em amarelo com contorno; "DICA N" quando houver dicas (some em ~2,4 s).
 - Pílulas brancas com bolinha colorida (vermelho = problema/fala absurda, verde = "certo", azul = informação, laranja = "FATO REAL" / "CÂMERA LENTA").
 - Cartões falsos na tela quando a piada for burocrática (convite, carteira, planilha, definição técnica).
+- **Sem fichas de especificação na tela** (pedido do usuário em 2026-11-30): nada de cartão "GUINDASTE · 18 m · 12 t…". Os números e detalhes ficam só na narração.
 - Card final de seguir: **@professorpowerguido**.
 
 ## Áudio
