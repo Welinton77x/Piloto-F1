@@ -226,7 +226,7 @@ save("papel", (n - lowpass(n, 0.3)) * (0.3 + 0.7 * np.abs(np.sin(2 * np.pi * 6 *
 # trilha: dedilhado leve (C G Am F) a 104 bpm, baixo e chocalho — 100 s (cobre o vídeo inteiro)
 BPM = 104
 beat = 60 / BPM
-dur = 100
+dur = 140
 N = int(SR * dur)
 mix = np.zeros(N)
 def note(midi):
