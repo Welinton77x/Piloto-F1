@@ -260,10 +260,7 @@ export function buildWorld() {
   // personagens
   refs.prof = makeProfessor({pose: "idle", mood: "feliz"});
   const P = refs.prof.userData.parts;
-  const apron = new THREE.Group();
-  apron.add(at(rbox(1.0, 1.35, 0.06, 0.04, "#d62828"), 0, 1.75, 0.42));
-  apron.add(at(rbox(0.5, 0.3, 0.04, 0.03, "#ffffff"), 0, 1.55, 0.46));
-  P.body.add(apron);
+  // sem avental (pedido do usuário): o Professor fica de jaleco, como nos outros vídeos
   const soot = new THREE.Group();
   for (const [x, y] of [[-0.3, 0.2], [0.25, -0.25], [0.35, 0.3], [-0.2, -0.35], [0.0, 0.45]]) {
     const d = at(sphere(0.045, "#5a5a5a", {coat: 0}), x * 0.9, y * 0.9, 0.6);
