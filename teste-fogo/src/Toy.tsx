@@ -33,9 +33,20 @@ export type ToyLook = {
   socks?: string; // só de meia (cor da meia), sem tênis
   browColor?: string; // cor da sobrancelha (vó: branca)
   lowpoly?: boolean; // cabeça low-poly facetada (estilo da referência)
+  crocs?: string; // Crocs: cor do calçado (furinhos pretos em cima + alça no calcanhar)
   kit?: string; // uniforme de futebol: short (cor de pants), meião desta cor até o joelho e chuteira com travas (cor de shoe)
 };
 
+const crocsCache = new Map<string, THREE.MeshStandardMaterial>();
+const crocsMat = (c: string) => {
+  let m = crocsCache.get(c);
+  if (!m) {
+    m = new THREE.MeshStandardMaterial({color: c, roughness: 0.55, metalness: 0});
+    crocsCache.set(c, m);
+  }
+  return m;
+};
+const HOLE_MAT = new THREE.MeshStandardMaterial({color: "#0c0c10", roughness: 0.6});
 const sm = (color: string, rough = 0.55, extra: Partial<THREE.MeshStandardMaterialParameters> = {}) =>
   new THREE.MeshStandardMaterial({color, roughness: rough, metalness: 0, ...extra});
 
@@ -735,6 +746,19 @@ export const Toy: React.FC<{pose: Pose; palmRef?: React.Ref<THREE.Object3D>; lPa
                   <mesh position={[0, -0.085, 0.045]} scale={[0.86, 0.75, 0.93]} geometry={geo.shoe} material={sockMat(look.socks)} castShadow />
                 ) : look.flipflop && look.bareR && sd < 0 ? (
                   <mesh position={[0, -0.092, 0.05]} scale={[0.82, 0.62, 0.9]} geometry={geo.shoe} material={m.skin} castShadow />
+                ) : look.crocs ? (
+                  <>
+                    <mesh position={[0, -0.06, 0.06]} scale={[1.12, 1.12, 1.08]} geometry={geo.shoe} material={crocsMat(look.crocs)} castShadow />
+                    <mesh position={[0, -0.115, 0.06]} scale={[1.1, 1.2, 1.06]} geometry={geo.sole} material={crocsMat(look.crocs)} />
+                    {[[-0.05, 0.1], [0, 0.12], [0.05, 0.1], [-0.05, 0.17], [0, 0.19], [0.05, 0.17], [-0.03, 0.04], [0.03, 0.04]].map(([x, z], k) => (
+                      <mesh key={k} position={[x, 0.008, z]} material={HOLE_MAT}>
+                        <cylinderGeometry args={[0.014, 0.014, 0.012, 10]} />
+                      </mesh>
+                    ))}
+                    <mesh position={[0, -0.04, -0.1]} rotation={[0, Math.PI / 2, 0]} material={crocsMat(look.crocs)}>
+                      <torusGeometry args={[0.1, 0.012, 6, 16, Math.PI]} />
+                    </mesh>
+                  </>
                 ) : look.flipflop ? (
                   <>
                     <mesh position={[0, -0.07, 0.05]} scale={[0.82, 0.62, 0.9]} geometry={geo.shoe} material={m.skin} castShadow />

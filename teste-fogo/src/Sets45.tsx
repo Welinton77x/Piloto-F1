@@ -104,19 +104,19 @@ export const Abacaxi: React.FC<{p: V3; rotY?: number; s?: number; t?: number; bl
 };
 
 /* ---------- micro-ondas juiz ---------- */
-export const MicroOndas: React.FC<{p: V3; rotY?: number; s?: number; t?: number; beep?: number; blink?: number}> = ({p, rotY = 0, s = 1, t = 0, beep = 0, blink = 0}) => (
+export const MicroOndas: React.FC<{p: V3; rotY?: number; s?: number; t?: number; beep?: number; blink?: number; wig?: boolean; face?: boolean}> = ({p, rotY = 0, s = 1, t = 0, beep = 0, blink = 0, wig = true, face = true}) => (
   <group position={p} rotation={[0, rotY, 0]} scale={s}>
     <mesh position={[0, 0.25, 0]} geometry={rbox(0.8, 0.5, 0.5, 0.04)} material={sm("#e8eaee", 0.35)} castShadow />
     <mesh position={[-0.1, 0.25, 0.255]} geometry={rbox(0.5, 0.38, 0.01, 0.02)} material={sm("#1a1a22", 0.2, {emissive: beep > 0 ? "#ffcc33" : "#000000", emissiveIntensity: beep})} />
     {/* olhos na janela */}
-    {[-1, 1].map((sd) => (
+    {face && [-1, 1].map((sd) => (
       <mesh key={sd} position={[-0.1 + 0.09 * sd, 0.29, 0.265]} scale={[0.04, 0.05 * Math.max(0.1, 1 - blink), 0.01]} material={sm("#ffffff", 0.3, {emissive: "#ffffff", emissiveIntensity: 0.6})}>
         <sphereGeometry args={[1, 8, 6]} />
       </mesh>
     ))}
-    <mesh position={[-0.1, 0.17, 0.265]} scale={[0.07, 0.015 + 0.03 * beep, 0.01]} material={sm("#ffffff", 0.3, {emissive: "#ffffff", emissiveIntensity: 0.6})}>
+    {face && <mesh position={[-0.1, 0.17, 0.265]} scale={[0.07, 0.015 + 0.03 * beep, 0.01]} material={sm("#ffffff", 0.3, {emissive: "#ffffff", emissiveIntensity: 0.6})}>
       <sphereGeometry args={[1, 8, 6]} />
-    </mesh>
+    </mesh>}
     {/* painel */}
     <mesh position={[0.27, 0.36, 0.256]} geometry={rbox(0.16, 0.08, 0.01, 0.01)} material={sm("#0a2a0a", 0.2, {emissive: "#3aff6a", emissiveIntensity: 0.8})} />
     {[0, 1, 2].map((i) => (
@@ -125,7 +125,7 @@ export const MicroOndas: React.FC<{p: V3; rotY?: number; s?: number; t?: number;
       </mesh>
     ))}
     {/* peruca de juiz */}
-    {[-1, 1].map((sd) => (
+    {wig && [-1, 1].map((sd) => (
       <group key={"w" + sd}>
         {[0, 1, 2].map((i) => (
           <mesh key={i} position={[0.42 * sd, 0.42 - i * 0.12, 0]} material={sm("#f4f4f0", 0.9)}>
@@ -134,7 +134,7 @@ export const MicroOndas: React.FC<{p: V3; rotY?: number; s?: number; t?: number;
         ))}
       </group>
     ))}
-    <mesh position={[0, 0.53, 0]} geometry={rbox(0.84, 0.08, 0.52, 0.04)} material={sm("#f4f4f0", 0.9)} />
+    {wig && <mesh position={[0, 0.53, 0]} geometry={rbox(0.84, 0.08, 0.52, 0.04)} material={sm("#f4f4f0", 0.9)} />}
   </group>
 );
 
