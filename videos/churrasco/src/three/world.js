@@ -134,46 +134,91 @@ function buildYard(world, refs) {
   refs.garageDoor = gdoor;
   refs.garageMats = [...parts.map((p) => p.material), groof.userData.gm, groof.userData.rm, gdoor.material];
   refs.garageBase = refs.garageMats.map((m) => m.color.clone());
-  // churrasqueira de tijolo com coifa e chaminé
-  const brick = canvasTex(256, 128, (c) => {
-    c.fillStyle = "#b5543a";
-    c.fillRect(0, 0, 256, 128);
-    c.strokeStyle = "#e9d8c4";
-    c.lineWidth = 4;
-    for (let r = 0; r < 4; r++) {
-      c.beginPath(); c.moveTo(0, r * 32); c.lineTo(256, r * 32); c.stroke();
-      for (let k = 0; k < 5; k++) {
-        const x = k * 64 + (r % 2) * 32;
-        c.beginPath(); c.moveTo(x, r * 32); c.lineTo(x, r * 32 + 32); c.stroke();
+  // churrasqueira de alvenaria (frente para +z): base com portinhas do carvão + tampo de granito,
+  // caixa da grelha (fundo + laterais, aberta na frente) com braseiro e grelha, coifa em trapézio apoiada
+  // no topo das paredes e afunilando até a chaminé, chaminé reta com chapéu.
+  const brickTex = (rx, ry) => {
+    const t = canvasTex(256, 128, (c) => {
+      c.fillStyle = "#b5543a";
+      c.fillRect(0, 0, 256, 128);
+      c.strokeStyle = "#e9d8c4";
+      c.lineWidth = 4;
+      for (let r = 0; r < 4; r++) {
+        c.beginPath(); c.moveTo(0, r * 32); c.lineTo(256, r * 32); c.stroke();
+        for (let k = 0; k < 5; k++) {
+          const x = k * 64 + (r % 2) * 32;
+          c.beginPath(); c.moveTo(x, r * 32); c.lineTo(x, r * 32 + 32); c.stroke();
+        }
       }
-    }
-  });
-  const brickMat = new THREE.MeshStandardMaterial({map: brick, roughness: 0.9});
+    });
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.repeat.set(rx, ry);
+    return new THREE.MeshStandardMaterial({map: t, roughness: 0.9});
+  };
   const C = new THREE.Group();
   C.position.set(GRILL.x, 0, GRILL.z);
   Y.add(C);
-  const base = new THREE.Mesh(new THREE.BoxGeometry(2.8, 1.05, 1.3), brickMat);
-  base.position.y = 0.52;
-  base.castShadow = base.receiveShadow = true;
-  C.add(base);
-  refs.coals = at(box(2.2, 0.08, 0.9, "#3a2a20"), 0, 1.07, 0);
-  refs.coals.material = refs.coals.material.clone();
-  C.add(refs.coals);
-  for (let i = 0; i < 12; i++) C.add(at(box(0.04, 0.04, 1.0, "#c9ced6", {metal: 0.8}), -1.05 + i * 0.19, GRILL.top - 0.03, 0));
-  for (const s of [-1, 1]) {
-    const p = new THREE.Mesh(new THREE.BoxGeometry(0.3, 1.5, 1.3), brickMat);
-    p.position.set(s * 1.25, 1.8, -0.0);
-    C.add(p);
+  const bx = (w, h, d, m, x, y, z) => {
+    const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+    o.position.set(x, y, z);
+    o.castShadow = o.receiveShadow = true;
+    C.add(o);
+    return o;
+  };
+  const W = 3.0, D = 1.4, baseH = 0.95, topY = 1.03, boxTop = 2.45;
+  // base de tijolo + portinhas escuras do carvão
+  bx(W, baseH, D, brickTex(3, 1), 0, baseH / 2, 0);
+  for (const x of [-0.75, 0.75]) {
+    bx(1.0, 0.6, 0.04, mat("#3a3f47", {metal: 0.5, rough: 0.4}), x, 0.45, D / 2 + 0.02);
+    bx(0.25, 0.05, 0.06, mat("#c9ced6", {metal: 0.8}), x, 0.62, D / 2 + 0.05);
   }
-  const hood = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 1.6, 0.9, 4), brickMat);
-  hood.rotation.y = Math.PI / 4;
-  hood.scale.set(1, 1, 0.62);
-  hood.position.y = 3.0;
+  // tampo de granito (um pouco maior que a base)
+  bx(W + 0.2, topY - baseH, D + 0.15, mat("#3a3a40", {coat: 0.9, rough: 0.2}), 0, (baseH + topY) / 2, 0.03);
+  // caixa da grelha: fundo + duas laterais (tijolo), aberta na frente
+  const wallT = 0.22, inW = W - 2 * wallT;
+  bx(W, boxTop - topY, wallT, brickTex(3, 1.5), 0, (topY + boxTop) / 2, -D / 2 + wallT / 2);
+  for (const s of [-1, 1]) bx(wallT, boxTop - topY, D, brickTex(1.2, 1.5), s * (W / 2 - wallT / 2), (topY + boxTop) / 2, 0);
+  // braseiro (acende no s3) e grelha por cima
+  refs.coals = bx(inW - 0.1, 0.06, D - wallT - 0.15, mat("#3a2a20").clone(), 0, topY + 0.04, wallT / 2 - 0.05);
+  for (let i = 0; i < 14; i++) bx(0.035, 0.035, D - wallT - 0.1, mat("#c9ced6", {metal: 0.8}), -inW / 2 + 0.12 + i * ((inW - 0.24) / 13), GRILL.top - 0.03, wallT / 2 - 0.03);
+  for (const z of [-0.35, 0.35]) bx(inW - 0.1, 0.035, 0.035, mat("#c9ced6", {metal: 0.8}), 0, GRILL.top - 0.03, z);
+  // dois espetos de linguiça apoiados nas laterais
+  for (const z of [0.2, 0.42]) {
+    const sp = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, W - 0.1, 6), mat("#c9ced6", {metal: 0.8}));
+    sp.rotation.z = Math.PI / 2;
+    sp.position.set(0, GRILL.top + 0.45, z);
+    C.add(sp);
+    for (let k = 0; k < 4; k++) {
+      const lg = new THREE.Mesh(new THREE.CapsuleGeometry(0.08, 0.22, 4, 10), mat("#9c4a2a", {coat: 0.6}));
+      lg.rotation.z = Math.PI / 2;
+      lg.position.set(-0.75 + k * 0.5, GRILL.top + 0.45, z);
+      lg.castShadow = true;
+      C.add(lg);
+    }
+  }
+  // coifa: tronco de pirâmide (base do tamanho da caixa, topo do tamanho da chaminé) apoiado no topo das paredes
+  const chW = 0.75, chD = 0.65, hoodH = 1.15, chZ = -D / 2 + chD / 2 + 0.05;
+  const frustum = (bw, bd, tw, td, h, tz) => {
+    const v = [[-bw / 2, 0, -bd / 2], [bw / 2, 0, -bd / 2], [bw / 2, 0, bd / 2], [-bw / 2, 0, bd / 2], [-tw / 2, h, tz - td / 2], [tw / 2, h, tz - td / 2], [tw / 2, h, tz + td / 2], [-tw / 2, h, tz + td / 2]];
+    const f = [[0, 1, 2], [0, 2, 3], [4, 6, 5], [4, 7, 6], [0, 4, 5], [0, 5, 1], [1, 5, 6], [1, 6, 2], [2, 6, 7], [2, 7, 3], [3, 7, 4], [3, 4, 0]];
+    const pos = [];
+    for (const t of f) for (const k of t) pos.push(...v[k]);
+    const g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    g.computeVertexNormals();
+    return g;
+  };
+  const plaster = mat("#f1e4cf", {rough: 0.8});
+  const hood = new THREE.Mesh(frustum(W + 0.1, D + 0.1, chW, chD, hoodH, chZ), plaster);
+  hood.position.y = boxTop;
+  hood.castShadow = hood.receiveShadow = true;
   C.add(hood);
-  const chim = new THREE.Mesh(new THREE.BoxGeometry(0.6, 2.0, 0.6), brickMat);
-  chim.position.y = 4.4;
-  C.add(chim);
-  C.add(slab(-1.5, 1.5, 1.05, 1.12, -0.7, -0.6, "#8a5a3a"));
+  bx(W + 0.16, 0.14, D + 0.16, mat("#d9c9b0"), 0, boxTop + 0.02, 0); // friso na base da coifa
+  // chaminé reta + chapéu
+  const chH = 1.6;
+  bx(chW, chH, chD, plaster, 0, boxTop + hoodH + chH / 2, chZ);
+  bx(chW + 0.3, 0.1, chD + 0.3, mat("#5a5a5a"), 0, boxTop + hoodH + chH + 0.25, chZ);
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) bx(0.08, 0.2, 0.08, mat("#5a5a5a"), sx * (chW / 2 - 0.04), boxTop + hoodH + chH + 0.1, chZ + sz * (chD / 2 - 0.04));
   // mesa com toalha xadrez (até o chão) + comida
   const check = canvasTex(256, 256, (c) => {
     for (let i = 0; i < 8; i++) for (let j = 0; j < 8; j++) {
