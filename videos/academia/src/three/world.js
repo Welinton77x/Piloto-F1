@@ -222,7 +222,7 @@ function buildGym(refs) {
   const shirts = ["#e8412c", "#2f7df6", "#ffd21f", "#7be07b", "#ff7aa8", "#9b5de5", "#ff9f1c"];
   const spots = [[-2.7, 0.45, -2.5], [-1.4, 0.45, -2.5], [1.4, 0.45, -2.5], [2.7, 0.45, -2.5], [-2.0, 1.25, -3.75], [0, 1.25, -3.75], [2.0, 1.25, -3.75]];
   refs.singers = spots.map(([x, y, z], i) => {
-    const t = makeTrainer({shirt: shirts[i], shorts: "#1d1d1d", whistle: false, capOn: false, skin: ["#d9956b", "#f2b48f", "#a86b45", "#e9b08a", "#c98258", "#f2c29f", "#8d5a3b"][i]});
+    const t = makeTrainer({shirt: shirts[i], shorts: "#1d1d1d", whistle: false, capOn: false, hairStyle: i % 3, hair: ["#2a1a10", "#5a3218", "#1a1a1a", "#8a5a2a", "#2a1a10", "#c9a14a", "#1a1a1a"][i], skin: ["#d9956b", "#f2b48f", "#a86b45", "#e9b08a", "#c98258", "#f2c29f", "#8d5a3b"][i]});
     t.scale.setScalar(0.88);
     t.userData.home = new THREE.Vector3(x, y, z);
     choir.add(t);

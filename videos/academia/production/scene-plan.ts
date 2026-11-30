@@ -1,4 +1,4 @@
-// Plano de cenas v1 — "Primeiro dia na academia? Então nunca faça essas 5 coisas" (APROVADO 2026-11-29)
+// Plano de cenas v1 — "Primeiro dia na academia? Então nunca faça essas 5 coisas" (APROVADO 2026-11-29; s12 pedida pelo usuário em 2026-11-30)
 // Câmera, objetos e animações detalhados na tabela do roteiro; aqui ficam falas, tempos, selos, destaques e expressões.
 // Frames a 30 fps (voz normal), intervalos [início, fim); estimativas até existir a voz. Selos/efeitos com w = índice da palavra da fala (sincronia com a voz real).
 
@@ -28,7 +28,7 @@ export type ScenePlan = {
   moods: {prof: {f: number; mood: Mood}[]; trainer?: {f: number; mood: "feliz" | "surpreso" | "bravo"}[]};
 };
 
-export const videoConfig: VideoConfig = {width: 1080, height: 1920, fps: 30, durationInFrames: 2566, theme: "academia", language: "pt-BR"};
+export const videoConfig: VideoConfig = {width: 1080, height: 1920, fps: 30, durationInFrames: 2686, theme: "academia", language: "pt-BR"};
 export const tts = {provider: "elevenlabs", voiceName: "Will - Deep", voiceId: "CstacWqMhJQlnfLPxRG4", model: "eleven_v4", settings: {stability: 0.5, similarity_boost: 0.75}} as const;
 export const finalTargetSeconds = 90;
 export const captionReplace = {} as const;
@@ -139,10 +139,20 @@ export const scenes: ScenePlan[] = [
     narration: "Seguindo tudo isso, no segundo dia o personal chega primeiro. De armadura. E o Valdemar vem junto, de mochila.",
     delivery: "Seguindo tudo isso, no segundo dia o personal chega primeiro. De armadura. E o Valdemar vem junto, de mochila.",
     camera: [], objects: [], animations: [],
-    badges: [{kind: "pill", tone: "solution", text: "VALDEMAR, AGORA DE MOCHILA", f: 0, w: 17, anchor: "valdemar"}, {kind: "follow", text: "@professorpowerguido", f: 0, w: 18, d: 18}],
+    badges: [{kind: "pill", tone: "solution", text: "VALDEMAR, AGORA DE MOCHILA", f: 0, w: 17, anchor: "valdemar"}],
     highlights: ["armadura", "Valdemar", "mochila"], captions: "word-by-word",
     audioCues: [{kind: "sfx", name: "porta", f: 0, w: 6, d: 0, status: "made"}, {kind: "sfx", name: "tlec", f: 0, w: 8, d: 0, status: "made"}, {kind: "sfx", name: "tlec", f: 0, w: 10, d: 0, status: "made"}, {kind: "sfx", name: "tlec", f: 0, w: 12, d: 0, status: "made"}, {kind: "sfx", name: "rolando", f: 0, w: 14, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 17, d: 0, status: "made"}],
     moods: {prof: [{f: 0, mood: "feliz"}, {f: 200, mood: "surpreso"}], trainer: [{f: 0, mood: "bravo"}]},
+  },
+  {
+    id: "s12", startFrame: 2566, durationInFrames: 120, voKey: "s12", set: "academia",
+    narration: "Se quiser saber mais dicas, segue o Professor. Até o Valdemar já segue.",
+    delivery: "Se quiser saber mais dicas, segue o Professor. Até o Valdemar já segue.",
+    camera: [], objects: [], animations: [],
+    badges: [{kind: "follow", text: "@professorpowerguido", f: 0, w: 5}],
+    highlights: ["segue", "Professor", "Valdemar"], captions: "word-by-word",
+    audioCues: [{kind: "sfx", name: "plim", f: 0, w: 5, d: 0, status: "made"}, {kind: "sfx", name: "pop", f: 0, w: 10, d: 0, status: "made"}],
+    moods: {prof: [{f: 0, mood: "feliz"}]},
   },
 ];
 

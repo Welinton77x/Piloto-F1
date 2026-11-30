@@ -23,6 +23,9 @@ const W = (id: string, i: number) => wordLocal(id, i);
 const DOOR_X = (DOOR.x0 + DOOR.x1) / 2;
 const ARMORED = (id: string) => ["s2", "s3", "s4", "s5"].includes(id);
 const prog = (local: number, a: number, b: number) => clamp01((local - a) / Math.max(1, b - a));
+// s12 (chamada para seguir): o cenário fica como no último frame do s11; só a câmera, os gestos e o card mudam
+const END11 = () => cutById.s11.start + cutById.s11.dur - 1;
+const map12 = (frame: number) => (sceneAt(frame).id === "s12" ? END11() : frame);
 
 // ---------- academia inteira (desce no s5) ----------
 /** s5: a academia afunda (tomada A) e pousa no estacionamento G2 (tomada B, a partir da palavra "desce"). */
@@ -68,6 +71,7 @@ function flight(local: number) {
   };
 }
 export function profPose(frame: number): Pose {
+  frame = map12(frame);
   const {id, local} = sceneAt(frame);
   switch (id) {
     case "s1": {
@@ -95,6 +99,7 @@ export function profPose(frame: number): Pose {
   return {x: 0, y: 0, z: 0, rot: 0};
 }
 export function trainerPose(frame: number): Pose | null {
+  frame = map12(frame);
   const {id, local} = sceneAt(frame);
   if (id === "s1" || id === "s2") return {x: -1.0, y: 0, z: -0.8, rot: id === "s2" ? 0.75 : 0.35};
   if (id === "s3") return {x: -1.3, y: 0, z: -0.2, rot: 0.45};
@@ -106,6 +111,7 @@ export function trainerPose(frame: number): Pose | null {
   return null;
 }
 function valdemarPose(frame: number): (Pose & {roll: number}) | null {
+  frame = map12(frame);
   const {id, local} = sceneAt(frame);
   if (id === "s4" || id === "s5") return {x: VALD_POS.x, y: 0, z: VALD_POS.z, rot: VALD_POS.rot, roll: 0};
   if (id === "s11") {
@@ -195,6 +201,7 @@ function camKeys(id: string, local: number): Key[] {
     case "s9": return [[0, [0, 3.8, -1.4], 25.5, -2, 8], [d, [0, 3.8, -1.4], 27, 3, 8]];
     case "s10": return [[0, [0, 4.0, -1.4], 27.5, 3, 8], [d, [0, 4.2, -1.4], 30, 0, 9]];
     case "s11": return [[0, [2.0, 3.4, -1.8], 31, 4, 8], [d, [2.0, 3.4, -1.6], 30, 7, 8]];
+    case "s12": return [[0, [1.8, 3.5, -1.2], 28.5, 7, 8], [d, [1.8, 3.6, -1.2], 25, 11, 8]];
   }
   return [[0, [0, 2, 0], 20, 0, 10], [d, [0, 2, 0], 20, 0, 10]];
 }
@@ -253,7 +260,8 @@ function moodOf(id: string, who: "prof" | "trainer", local: number, fallback = "
   for (const k of list) if (local >= L(id, k.f)) m = k.mood;
   return m;
 }
-export function applyFrame(refs: any, frame: number) {
+export function applyFrame(refs: any, realFrame: number) {
+  const frame = map12(realFrame);
   const {id, local} = sceneAt(frame);
   const G = refs.gym;
   const [gx, gy, gz] = gymOffset(frame);
@@ -552,6 +560,24 @@ export function applyFrame(refs: any, frame: number) {
     m.scale.setScalar(1 + s * 1.5);
     m.material.opacity = 0.65 * Math.max(0, 1 - s / 1.4);
   });
+
+  // --- s12: "segue o Professor. Até o Valdemar já segue." ---
+  const real = sceneAt(realFrame);
+  if (real.id === "s12") {
+    const l = real.local;
+    setMood(P, "feliz");
+    const kp = spr(l, W("s12", 5) - 3);
+    setArm(P.arms[1], {raise: lerp(0.6, 2.0, kp), forward: lerp(0.9, 0.9, kp), bend: lerp(0.2, 0.1, kp), point: kp > 0.3}); // aponta para o card de seguir
+    setArm(P.arms[0], {raise: 0.08});
+    const V = refs.valdemar.userData;
+    const hop = l - (W("s12", 10) - 2);
+    refs.valdemar.position.y = hop > 0 ? Math.abs(Math.sin(hop * 0.28)) * 0.7 * Math.exp(-hop / 22) : 0;
+    V.face.userData.set("feliz");
+    const b = l - (W("s12", 12) + 2);
+    V.face.scale.y = b >= 0 && b < 6 ? 0.15 + Math.abs(b - 3) * 0.28 : 1;
+    T.face.userData.set("feliz");
+    if (l >= W("s12", 12)) setBigLimb(T.arms[0], {raise: lerp(0.3, 2.5, spr(l, W("s12", 12))), bend: 0.3});
+  }
 }
 
 // referências usadas só para conferir medidas

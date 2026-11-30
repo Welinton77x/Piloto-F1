@@ -17,20 +17,25 @@ const box = (w, h, d, c, o) => mesh(new THREE.BoxGeometry(w, h, d), c, o);
 const cyl = (rt, rb, h, c, o, seg = 24) => mesh(new THREE.CylinderGeometry(rt, rb, h, seg), c, o);
 const METAL = {metal: 0.85, rough: 0.28, coat: 0.6};
 
-// ---------- braço musculoso (ombro → cotovelo → mão) ----------
-function bigLimb(shirtC, skin, side) {
+// ---------- braço musculoso (ombro → cotovelo → mão), preso ao deltoide ----------
+function bigLimb(shirtC, skin, side, bandC) {
   const sh = new THREE.Group();
   const up = new THREE.Group();
   sh.add(up);
-  sh.add(at(sphere(0.3, shirtC), 0, 0, 0)); // ombro da regata
-  up.add(at(capsule(0.24, 0.32, skin), 0, -0.3, 0)); // bíceps
+  up.add(at(capsule(0.2, 0.34, skin), 0, -0.3, 0)); // braço
+  const bi = at(sphere(0.2, skin), 0, -0.3, 0.07); // bíceps
+  bi.scale.set(0.95, 1.15, 0.9);
+  up.add(bi);
   const el = new THREE.Group();
-  el.position.y = -0.62;
+  el.position.y = -0.6;
   up.add(el);
-  el.add(at(capsule(0.2, 0.3, skin), 0, -0.24, 0));
-  el.add(at(sphere(0.19, skin), 0, -0.56, 0.02));
+  el.add(at(capsule(0.17, 0.26, skin), 0, -0.2, 0));
+  el.add(at(mesh(new THREE.CylinderGeometry(0.185, 0.185, 0.12, 18), bandC), 0, -0.36, 0)); // munhequeira
+  const hand = at(sphere(0.17, skin), 0, -0.5, 0.02);
+  hand.scale.set(0.95, 1.05, 0.85);
+  el.add(hand);
   const grip = new THREE.Group();
-  grip.position.set(0, -0.62, 0.06);
+  grip.position.set(0, -0.58, 0.06);
   el.add(grip);
   sh.userData = {up, el, side, grip};
   return sh;
@@ -41,77 +46,92 @@ export function setBigLimb(a, {raise = 0.12, forward = 0, bend = 0} = {}) {
   a.userData.el.rotation.x = -bend;
 }
 
-// ---------- personal (e fisiculturistas do coral) ----------
-export function makeTrainer({shirt = "#e8412c", shorts = "#1f2a44", cap = "#e8412c", skin = "#d9956b", whistle = true, capOn = true} = {}) {
+// ---------- personal (e fisiculturistas do coral): mesmo molde de brinquedo do Professor ----------
+export function makeTrainer({shirt = "#e8412c", shorts = "#1f2a44", cap = "#e8412c", skin = "#d9956b", whistle = true, capOn = true, hair = "#2a1a10", hairStyle = 0} = {}) {
   const root = new THREE.Group();
   const body = new THREE.Group();
   root.add(body);
+  // pernas: coxa na bermuda, canela, tênis (como as pernas do Professor, mais grossas)
   const hips = [-1, 1].map((s) => {
     const h = new THREE.Group();
-    h.position.set(s * 0.27, 1.2, 0);
-    h.add(at(capsule(0.2, 0.62, skin), 0, -0.55, 0));
-    h.add(at(rbox(0.36, 0.22, 0.56, 0.08, "#ffffff", {coat: 0.6}), 0, -1.1, 0.08)); // tênis
-    h.add(at(rbox(0.38, 0.06, 0.58, 0.02, "#e8412c"), 0, -1.2, 0.08));
+    h.position.set(s * 0.27, 1.25, 0);
+    h.add(at(rbox(0.46, 0.5, 0.5, 0.14, shorts), 0, -0.2, 0));
+    h.add(at(rbox(0.38, 0.62, 0.42, 0.15, skin), 0, -0.72, 0));
+    h.add(at(rbox(0.46, 0.22, 0.66, 0.09, "#ffffff", {coat: 0.6}), 0, -1.13, 0.08));
+    h.add(at(rbox(0.48, 0.07, 0.68, 0.03, shirt), 0, -1.23, 0.08));
     body.add(h);
     return h;
   });
-  body.add(at(rbox(1.0, 0.5, 0.62, 0.18, shorts), 0, 1.25, 0)); // bermuda
-  // tronco em V (largo em cima) com regata
-  const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.78, 0.5, 1.15, 4, 1), mat(shirt));
-  torso.rotation.y = Math.PI / 4;
-  torso.scale.set(1, 1, 0.55);
-  torso.position.y = 2.0;
-  torso.castShadow = true;
-  body.add(torso);
-  body.add(at(rbox(1.5, 0.5, 0.78, 0.24, shirt), 0, 2.42, 0)); // peitoral
-  body.add(at(rbox(0.5, 0.28, 0.1, 0.06, skin), 0, 2.6, 0.33)); // decote
-  for (const s of [-1, 1]) body.add(at(sphere(0.22, skin), s * 0.62, 2.68, 0.02)); // trapézio
-  body.add(at(cyl(0.22, 0.26, 0.26, skin), 0, 2.78, 0));
-  // cabeça
+  body.add(at(rbox(1.08, 0.4, 0.62, 0.16, shorts), 0, 1.38, 0)); // cós da bermuda
+  // tronco de regata: cintura + peitoral largo (arredondados, sem pontas)
+  body.add(at(rbox(1.04, 0.62, 0.62, 0.24, shirt), 0, 1.82, 0));
+  body.add(at(rbox(1.42, 0.72, 0.74, 0.32, shirt), 0, 2.32, 0));
+  for (const s of [-1, 1]) {
+    const pec = at(sphere(0.3, shirt), s * 0.3, 2.34, 0.2); // peitoral
+    pec.scale.set(1.1, 0.75, 0.6);
+    body.add(pec);
+    const delt = at(sphere(0.29, skin), s * 0.7, 2.52, 0); // ombro (regata deixa à mostra)
+    delt.scale.set(1, 0.9, 1);
+    body.add(delt);
+    const trap = at(sphere(0.2, skin), s * 0.32, 2.66, -0.05);
+    trap.scale.set(1.2, 0.7, 1);
+    body.add(trap);
+  }
+  body.add(at(rbox(0.4, 0.18, 0.06, 0.05, skin), 0, 2.6, 0.36)); // decote
+  body.add(at(mesh(new THREE.CylinderGeometry(0.2, 0.23, 0.26, 18), skin), 0, 2.78, 0));
+  // cabeça (do tamanho da do padeiro)
   const head = new THREE.Group();
-  head.position.set(0, 3.3, 0.02);
+  head.position.set(0, 3.32, 0.02);
   body.add(head);
-  const skull = sphere(0.55, skin);
-  skull.scale.set(1.05, 0.97, 0.95);
+  const skull = sphere(0.58, skin);
+  skull.scale.set(1.02, 0.97, 0.93);
   head.add(skull);
   for (const s of [-1, 1]) {
-    const ear = at(sphere(0.11, skin), s * 0.56, -0.03, -0.02);
+    const ear = at(sphere(0.11, skin), s * 0.57, -0.03, -0.02);
     ear.scale.set(0.55, 1, 0.8);
     head.add(ear);
-    const ck = at(sphere(0.07, COLORS.cheek, {coat: 0}), s * 0.3, -0.14, 0.43);
+    const ck = at(sphere(0.075, COLORS.cheek, {coat: 0}), s * 0.31, -0.15, 0.45);
     ck.scale.set(1, 0.65, 0.35);
     head.add(ck);
   }
-  head.add(at(sphere(0.08, "#c98258"), 0, -0.04, 0.52));
-  const face = addFace(head, 1.05, 0.46, "#2a1a10");
+  head.add(at(sphere(0.09, "#c98258"), 0, -0.05, 0.54));
+  const face = addFace(head, 1.08, 0.48, hair);
+  // boné de aba (cobre o alto da cabeça, aba na testa, botão em cima)
   const capG = new THREE.Group();
   head.add(capG);
-  const dome = new THREE.Mesh(new THREE.SphereGeometry(0.58, 28, 16, 0, Math.PI * 2, 0, Math.PI / 2), mat(cap));
-  dome.position.y = 0.12;
-  dome.castShadow = true;
-  capG.add(dome);
-  const brim = at(rbox(0.75, 0.06, 0.45, 0.03, cap), 0, 0.15, 0.55);
-  brim.rotation.x = 0.12;
+  const crown = new THREE.Mesh(new THREE.SphereGeometry(0.6, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2.15), mat(cap));
+  crown.position.set(0, 0.1, -0.02);
+  crown.scale.set(1.02, 0.9, 1.02);
+  crown.castShadow = true;
+  capG.add(crown);
+  const brim = at(rbox(0.74, 0.06, 0.42, 0.03, cap), 0, 0.2, 0.62);
+  brim.rotation.x = 0.18;
   capG.add(brim);
+  capG.add(at(sphere(0.06, cap), 0, 0.64, -0.02));
   capG.visible = capOn;
-  if (!capOn) {
-    const hair = new THREE.Mesh(new THREE.SphereGeometry(0.57, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2.4), mat("#2a1a10"));
-    hair.position.y = 0.06;
-    head.add(hair);
-  }
+  // cabelo em tufos (fisiculturistas sem boné): três estilos
+  const hairG = new THREE.Group();
+  head.add(hairG);
+  const top = new THREE.Mesh(new THREE.SphereGeometry(0.61, 28, 14, 0, Math.PI * 2, 0, Math.PI / (hairStyle === 2 ? 3.2 : 2.5)), mat(hair, {coat: 0.15, rough: 0.8}));
+  top.position.set(0, 0.04, -0.03);
+  hairG.add(top);
+  if (hairStyle === 0) for (let i = 0; i < 6; i++) hairG.add(at(sphere(0.13, hair, {coat: 0.15, rough: 0.8}), -0.36 + i * 0.145, 0.38, 0.36 - Math.abs(i - 2.5) * 0.04)); // franja
+  if (hairStyle === 1) for (let i = 0; i < 5; i++) hairG.add(at(sphere(0.17, hair, {coat: 0.15, rough: 0.8}), -0.3 + i * 0.15, 0.55, 0.05 - (i % 2) * 0.1)); // topete
+  if (hairStyle === 2) hairG.add(at(rbox(0.9, 0.08, 0.12, 0.04, shirt), 0, 0.3, 0.46)); // faixa na testa
+  hairG.visible = !capOn;
   // apito no cordão
   const whistleG = new THREE.Group();
   if (whistle) {
-    const cord = new THREE.Mesh(new THREE.TorusGeometry(0.34, 0.02, 6, 24, Math.PI), mat("#2f7df6"));
+    const cord = new THREE.Mesh(new THREE.TorusGeometry(0.3, 0.02, 6, 24, Math.PI), mat("#2f7df6"));
     cord.rotation.z = Math.PI;
-    cord.position.set(0, 2.72, 0.35);
+    cord.position.set(0, 2.68, 0.4);
     whistleG.add(cord);
-    whistleG.add(at(rbox(0.16, 0.1, 0.12, 0.04, "#c9ced6", METAL), 0, 2.36, 0.42));
+    whistleG.add(at(rbox(0.16, 0.1, 0.12, 0.04, "#c9ced6", METAL), 0, 2.36, 0.46));
     body.add(whistleG);
   }
   const arms = [1, -1].map((sx) => {
-    const a = bigLimb(shirt, skin, sx > 0 ? -1 : 1);
-    a.position.set(sx * 0.86, 2.5, 0);
+    const a = bigLimb(shirt, skin, sx > 0 ? -1 : 1, sx > 0 ? "#ffffff" : shirt);
+    a.position.set(sx * 0.76, 2.5, 0);
     body.add(a);
     setBigLimb(a, {raise: 0.25});
     return a;
