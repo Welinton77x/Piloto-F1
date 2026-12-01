@@ -18,7 +18,7 @@ import {CrocsGrande, ET, NaveChinelo, Pave, Sinal, Oco} from "./Sets48";
 import {Captions, StageTitle, Confetti, Wd, clean} from "./Overlays";
 import {physics} from "./Physics";
 import {FPS, clamp, lerp, ramp, pop, easeInOut, easeOut, canvasTex, rng} from "./util";
-import W from "./timingCaimbra.json";
+import W from "./timingCaimbra2.json";
 
 const words = W as Wd[];
 const F = (sec: number) => Math.round(sec * FPS);
@@ -577,7 +577,7 @@ export const VideoCaimbra: React.FC = () => {
       <FollowCard from={FOLLOW_FROM} to={TOTAL_CAIMBRA - 1} tap={FOLLOW_TAP} />
 
       {/* ---------- áudio: som junto de cada onomatopeia ---------- */}
-      <Audio src={staticFile("vozcaimbra.mp3")} />
+      <Audio src={staticFile("vozcaimbra2.mp3")} />
       {cuts.map((c) => (
         <SND key={"w" + c} src="sfx7/whoosh.mp3" from={c - 3} dur={25} v={FXV * 0.12} />
       ))}
