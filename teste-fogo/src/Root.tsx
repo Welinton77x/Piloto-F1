@@ -54,6 +54,7 @@ import {VideoMae, TOTAL_MAE} from "./VideoMae";
 import {VideoAtraso, TOTAL_ATRASO} from "./VideoAtraso";
 import {VideoBuraco, TOTAL_BURACO} from "./VideoBuraco";
 import {VideoCaimbra, TOTAL_CAIMBRA} from "./VideoCaimbra";
+import {VideoMat, TOTAL_MAT} from "./VideoMat";
 import {VideoChule, TOTAL_CHULE} from "./VideoChule";
 import {VideoMec, TOTAL_MEC} from "./VideoMec";
 import {VideoBolo, TOTAL_BOLO} from "./VideoBolo";
@@ -102,6 +103,7 @@ export const Root: React.FC = () => (
     <Composition id="Atraso" component={VideoAtraso} durationInFrames={TOTAL_ATRASO} fps={30} width={1080} height={1920} />
     <Composition id="Buraco" component={VideoBuraco} durationInFrames={TOTAL_BURACO} fps={30} width={1080} height={1920} />
     <Composition id="Caimbra" component={VideoCaimbra} durationInFrames={TOTAL_CAIMBRA} fps={30} width={1080} height={1920} />
+    <Composition id="Mat" component={VideoMat} durationInFrames={TOTAL_MAT} fps={30} width={1080} height={1920} />
     <Composition id="BlockTest" component={BlockTest} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="ChulePreview" component={ChulePreview} durationInFrames={8} fps={30} width={1080} height={1920} />
     <Composition id="MecPreview" component={MecPreview} durationInFrames={6} fps={30} width={1080} height={1920} />
