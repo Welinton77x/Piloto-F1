@@ -1,0 +1,1226 @@
+{
+ "s1": {
+  "text": "Perdeu o controle remoto pela primeira vez? Então nunca faça essas cinco coisas.",
+  "said": "Perdeu o controle remoto pela primeira vez? Então nunca faça essas cinco coisas.",
+  "model": "eleven_v4",
+  "duration": 5.642,
+  "words": [
+   {
+    "w": "Perdeu",
+    "s": 0.0,
+    "e": 0.373
+   },
+   {
+    "w": "o",
+    "s": 0.427,
+    "e": 0.48
+   },
+   {
+    "w": "controle",
+    "s": 0.56,
+    "e": 0.88
+   },
+   {
+    "w": "remoto",
+    "s": 1.0,
+    "e": 1.28
+   },
+   {
+    "w": "pela",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "primeira",
+    "s": 1.68,
+    "e": 1.92
+   },
+   {
+    "w": "vez?",
+    "s": 2.0,
+    "e": 2.72
+   },
+   {
+    "w": "Então",
+    "s": 2.84,
+    "e": 3.2
+   },
+   {
+    "w": "nunca",
+    "s": 3.28,
+    "e": 3.76
+   },
+   {
+    "w": "faça",
+    "s": 3.84,
+    "e": 4.08
+   },
+   {
+    "w": "essas",
+    "s": 4.16,
+    "e": 4.48
+   },
+   {
+    "w": "cinco",
+    "s": 4.56,
+    "e": 4.8
+   },
+   {
+    "w": "coisas.",
+    "s": 4.88,
+    "e": 5.68
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: eu sei que ele sempre está no sofá. Mas nunca enfie o braço inteiro entre as almofadas.",
+  "said": "Primeiro: eu sei que ele sempre está no sofá. Mas nunca enfie o braço inteiro entre as almofadas.",
+  "model": "eleven_v4",
+  "duration": 6.922,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.28,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.52,
+    "e": 1.6
+   },
+   {
+    "w": "ele",
+    "s": 1.72,
+    "e": 1.84
+   },
+   {
+    "w": "sempre",
+    "s": 1.92,
+    "e": 2.32
+   },
+   {
+    "w": "está",
+    "s": 2.4,
+    "e": 2.56
+   },
+   {
+    "w": "no",
+    "s": 2.6,
+    "e": 2.64
+   },
+   {
+    "w": "sofá.",
+    "s": 2.72,
+    "e": 3.12
+   },
+   {
+    "w": "Mas",
+    "s": 3.52,
+    "e": 3.76
+   },
+   {
+    "w": "nunca",
+    "s": 3.92,
+    "e": 4.24
+   },
+   {
+    "w": "enfie",
+    "s": 4.36,
+    "e": 4.64
+   },
+   {
+    "w": "o",
+    "s": 4.68,
+    "e": 4.72
+   },
+   {
+    "w": "braço",
+    "s": 4.8,
+    "e": 5.04
+   },
+   {
+    "w": "inteiro",
+    "s": 5.24,
+    "e": 5.6
+   },
+   {
+    "w": "entre",
+    "s": 5.68,
+    "e": 5.76
+   },
+   {
+    "w": "as",
+    "s": 5.84,
+    "e": 5.92
+   },
+   {
+    "w": "almofadas.",
+    "s": 6.0,
+    "e": 6.96
+   }
+  ]
+ },
+ "s3": {
+  "text": "Lá embaixo existe um país chamado Almofadistão, e eles vão te cobrar pedágio em farelo de biscoito.",
+  "said": "Lá embaixo existe um país chamado Almofadistão, e eles vão te cobrar pedágio em farelo de biscoito.",
+  "model": "eleven_v4",
+  "duration": 6.844,
+  "words": [
+   {
+    "w": "Lá",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "embaixo",
+    "s": 0.24,
+    "e": 0.72
+   },
+   {
+    "w": "existe",
+    "s": 0.8,
+    "e": 1.12
+   },
+   {
+    "w": "um",
+    "s": 1.16,
+    "e": 1.2
+   },
+   {
+    "w": "país",
+    "s": 1.28,
+    "e": 1.52
+   },
+   {
+    "w": "chamado",
+    "s": 1.56,
+    "e": 2.0
+   },
+   {
+    "w": "Almofadistão,",
+    "s": 2.16,
+    "e": 3.6
+   },
+   {
+    "w": "e",
+    "s": 3.64,
+    "e": 3.68
+   },
+   {
+    "w": "eles",
+    "s": 3.72,
+    "e": 3.92
+   },
+   {
+    "w": "vão",
+    "s": 3.96,
+    "e": 4.08
+   },
+   {
+    "w": "te",
+    "s": 4.12,
+    "e": 4.16
+   },
+   {
+    "w": "cobrar",
+    "s": 4.24,
+    "e": 4.48
+   },
+   {
+    "w": "pedágio",
+    "s": 4.56,
+    "e": 5.2
+   },
+   {
+    "w": "em",
+    "s": 5.28,
+    "e": 5.36
+   },
+   {
+    "w": "farelo",
+    "s": 5.56,
+    "e": 5.84
+   },
+   {
+    "w": "de",
+    "s": 5.92,
+    "e": 6.0
+   },
+   {
+    "w": "biscoito.",
+    "s": 6.04,
+    "e": 6.88
+   }
+  ]
+ },
+ "s4": {
+  "text": "Segundo: eu sei que é mais rápido. Mas nunca chame o controle pelo nome.",
+  "said": "Segundo: eu sei que é mais rápido. Mas nunca chame o controle pelo nome.",
+  "model": "eleven_v4",
+  "duration": 5.251,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.28,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.52,
+    "e": 1.56
+   },
+   {
+    "w": "é",
+    "s": 1.6,
+    "e": 1.64
+   },
+   {
+    "w": "mais",
+    "s": 1.68,
+    "e": 1.84
+   },
+   {
+    "w": "rápido.",
+    "s": 1.92,
+    "e": 2.32
+   },
+   {
+    "w": "Mas",
+    "s": 2.64,
+    "e": 2.88
+   },
+   {
+    "w": "nunca",
+    "s": 3.04,
+    "e": 3.36
+   },
+   {
+    "w": "chame",
+    "s": 3.52,
+    "e": 3.76
+   },
+   {
+    "w": "o",
+    "s": 3.8,
+    "e": 3.84
+   },
+   {
+    "w": "controle",
+    "s": 3.96,
+    "e": 4.32
+   },
+   {
+    "w": "pelo",
+    "s": 4.36,
+    "e": 4.56
+   },
+   {
+    "w": "nome.",
+    "s": 4.64,
+    "e": 5.28
+   }
+  ]
+ },
+ "s5": {
+  "text": "Ele responde, liga a TV sozinho e muda o canal da sua vida pra novela das seis. Agora você mora numa fazenda e tem um irmão gêmeo malvado.",
+  "said": "Ele responde, liga a TV sozinho e muda o canal da sua vida pra novela das seis. Agora você mora numa fazenda e tem um irmão gêmeo malvado.",
+  "model": "eleven_v4",
+  "duration": 10.031,
+  "words": [
+   {
+    "w": "Ele",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "responde,",
+    "s": 0.28,
+    "e": 1.12
+   },
+   {
+    "w": "liga",
+    "s": 1.2,
+    "e": 1.36
+   },
+   {
+    "w": "a",
+    "s": 1.4,
+    "e": 1.44
+   },
+   {
+    "w": "TV",
+    "s": 1.52,
+    "e": 1.76
+   },
+   {
+    "w": "sozinho",
+    "s": 1.84,
+    "e": 2.48
+   },
+   {
+    "w": "e",
+    "s": 2.64,
+    "e": 2.72
+   },
+   {
+    "w": "muda",
+    "s": 2.88,
+    "e": 3.12
+   },
+   {
+    "w": "o",
+    "s": 3.16,
+    "e": 3.2
+   },
+   {
+    "w": "canal",
+    "s": 3.28,
+    "e": 3.52
+   },
+   {
+    "w": "da",
+    "s": 3.56,
+    "e": 3.6
+   },
+   {
+    "w": "sua",
+    "s": 3.68,
+    "e": 3.84
+   },
+   {
+    "w": "vida",
+    "s": 4.0,
+    "e": 4.24
+   },
+   {
+    "w": "pra",
+    "s": 4.32,
+    "e": 4.4
+   },
+   {
+    "w": "novela",
+    "s": 4.48,
+    "e": 4.88
+   },
+   {
+    "w": "das",
+    "s": 4.96,
+    "e": 5.12
+   },
+   {
+    "w": "seis.",
+    "s": 5.2,
+    "e": 5.84
+   },
+   {
+    "w": "Agora",
+    "s": 6.08,
+    "e": 6.4
+   },
+   {
+    "w": "você",
+    "s": 6.48,
+    "e": 6.64
+   },
+   {
+    "w": "mora",
+    "s": 6.72,
+    "e": 6.88
+   },
+   {
+    "w": "numa",
+    "s": 6.96,
+    "e": 7.12
+   },
+   {
+    "w": "fazenda",
+    "s": 7.2,
+    "e": 7.84
+   },
+   {
+    "w": "e",
+    "s": 7.92,
+    "e": 8.0
+   },
+   {
+    "w": "tem",
+    "s": 8.08,
+    "e": 8.24
+   },
+   {
+    "w": "um",
+    "s": 8.28,
+    "e": 8.32
+   },
+   {
+    "w": "irmão",
+    "s": 8.44,
+    "e": 8.64
+   },
+   {
+    "w": "gêmeo",
+    "s": 8.8,
+    "e": 9.12
+   },
+   {
+    "w": "malvado.",
+    "s": 9.28,
+    "e": 10.08
+   }
+  ]
+ },
+ "s6": {
+  "text": "Terceiro: eu sei que a pilha acabou. Mas nunca pegue as pilhas do relógio da cozinha.",
+  "said": "Terceiro: eu sei que a pilha acabou. Mas nunca pegue as pilhas do relógio da cozinha.",
+  "model": "eleven_v4",
+  "duration": 6.113,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.0,
+    "e": 1.04
+   },
+   {
+    "w": "eu",
+    "s": 1.16,
+    "e": 1.28
+   },
+   {
+    "w": "sei",
+    "s": 1.36,
+    "e": 1.6
+   },
+   {
+    "w": "que",
+    "s": 1.68,
+    "e": 1.72
+   },
+   {
+    "w": "a",
+    "s": 1.76,
+    "e": 1.84
+   },
+   {
+    "w": "pilha",
+    "s": 1.88,
+    "e": 2.08
+   },
+   {
+    "w": "acabou.",
+    "s": 2.16,
+    "e": 2.76
+   },
+   {
+    "w": "Mas",
+    "s": 2.96,
+    "e": 3.2
+   },
+   {
+    "w": "nunca",
+    "s": 3.36,
+    "e": 3.84
+   },
+   {
+    "w": "pegue",
+    "s": 3.92,
+    "e": 4.16
+   },
+   {
+    "w": "as",
+    "s": 4.24,
+    "e": 4.32
+   },
+   {
+    "w": "pilhas",
+    "s": 4.4,
+    "e": 4.64
+   },
+   {
+    "w": "do",
+    "s": 4.72,
+    "e": 4.8
+   },
+   {
+    "w": "relógio",
+    "s": 4.92,
+    "e": 5.2
+   },
+   {
+    "w": "da",
+    "s": 5.28,
+    "e": 5.36
+   },
+   {
+    "w": "cozinha.",
+    "s": 5.44,
+    "e": 6.16
+   }
+  ]
+ },
+ "s7": {
+  "text": "O tempo para, a sua casa fica presa nas três da tarde, e o café nunca mais esfria.",
+  "said": "O tempo para, a sua casa fica presa nas três da tarde, e o café nunca mais esfria.",
+  "model": "eleven_v4",
+  "duration": 6.609,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "tempo",
+    "s": 0.16,
+    "e": 0.56
+   },
+   {
+    "w": "para,",
+    "s": 0.72,
+    "e": 1.2
+   },
+   {
+    "w": "a",
+    "s": 1.24,
+    "e": 1.28
+   },
+   {
+    "w": "sua",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "casa",
+    "s": 1.6,
+    "e": 1.92
+   },
+   {
+    "w": "fica",
+    "s": 2.0,
+    "e": 2.24
+   },
+   {
+    "w": "presa",
+    "s": 2.32,
+    "e": 2.64
+   },
+   {
+    "w": "nas",
+    "s": 2.8,
+    "e": 2.96
+   },
+   {
+    "w": "três",
+    "s": 3.04,
+    "e": 3.2
+   },
+   {
+    "w": "da",
+    "s": 3.28,
+    "e": 3.44
+   },
+   {
+    "w": "tarde,",
+    "s": 3.56,
+    "e": 4.16
+   },
+   {
+    "w": "e",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "o",
+    "s": 4.28,
+    "e": 4.32
+   },
+   {
+    "w": "café",
+    "s": 4.44,
+    "e": 4.96
+   },
+   {
+    "w": "nunca",
+    "s": 5.2,
+    "e": 5.52
+   },
+   {
+    "w": "mais",
+    "s": 5.6,
+    "e": 5.84
+   },
+   {
+    "w": "esfria.",
+    "s": 5.92,
+    "e": 6.64
+   }
+  ]
+ },
+ "s8": {
+  "text": "Quarto: eu sei que o celular vira controle. Mas nunca aponte o celular pra geladeira.",
+  "said": "Quarto: eu sei que o celular vira controle. Mas nunca aponte o celular pra geladeira.",
+  "model": "eleven_v4",
+  "duration": 6.269,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.0,
+    "e": 0.68
+   },
+   {
+    "w": "eu",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "sei",
+    "s": 1.2,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.48,
+    "e": 1.52
+   },
+   {
+    "w": "o",
+    "s": 1.56,
+    "e": 1.6
+   },
+   {
+    "w": "celular",
+    "s": 1.68,
+    "e": 2.08
+   },
+   {
+    "w": "vira",
+    "s": 2.16,
+    "e": 2.32
+   },
+   {
+    "w": "controle.",
+    "s": 2.4,
+    "e": 3.2
+   },
+   {
+    "w": "Mas",
+    "s": 3.36,
+    "e": 3.6
+   },
+   {
+    "w": "nunca",
+    "s": 3.76,
+    "e": 4.16
+   },
+   {
+    "w": "aponte",
+    "s": 4.32,
+    "e": 4.64
+   },
+   {
+    "w": "o",
+    "s": 4.68,
+    "e": 4.72
+   },
+   {
+    "w": "celular",
+    "s": 4.8,
+    "e": 5.2
+   },
+   {
+    "w": "pra",
+    "s": 5.28,
+    "e": 5.36
+   },
+   {
+    "w": "geladeira.",
+    "s": 5.44,
+    "e": 6.32
+   }
+  ]
+ },
+ "s9": {
+  "text": "Ela muda de canal, vira freezer, e a pizza que você esqueceu em dois mil e vinte e um sai de lá com bigode e título de eleitor.",
+  "said": "Ela muda de canal, vira freezer, e a pizza que você esqueceu em dois mil e vinte e um sai de lá com bigode e título de eleitor.",
+  "model": "eleven_v4",
+  "duration": 8.202,
+  "words": [
+   {
+    "w": "Ela",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "muda",
+    "s": 0.24,
+    "e": 0.48
+   },
+   {
+    "w": "de",
+    "s": 0.52,
+    "e": 0.56
+   },
+   {
+    "w": "canal,",
+    "s": 0.64,
+    "e": 1.36
+   },
+   {
+    "w": "vira",
+    "s": 1.44,
+    "e": 1.6
+   },
+   {
+    "w": "freezer,",
+    "s": 1.76,
+    "e": 2.48
+   },
+   {
+    "w": "e",
+    "s": 2.52,
+    "e": 2.56
+   },
+   {
+    "w": "a",
+    "s": 2.6,
+    "e": 2.64
+   },
+   {
+    "w": "pizza",
+    "s": 2.8,
+    "e": 3.12
+   },
+   {
+    "w": "que",
+    "s": 3.16,
+    "e": 3.2
+   },
+   {
+    "w": "você",
+    "s": 3.28,
+    "e": 3.44
+   },
+   {
+    "w": "esqueceu",
+    "s": 3.52,
+    "e": 3.92
+   },
+   {
+    "w": "em",
+    "s": 4.0,
+    "e": 4.08
+   },
+   {
+    "w": "dois",
+    "s": 4.12,
+    "e": 4.24
+   },
+   {
+    "w": "mil",
+    "s": 4.4,
+    "e": 4.48
+   },
+   {
+    "w": "e",
+    "s": 4.52,
+    "e": 4.56
+   },
+   {
+    "w": "vinte",
+    "s": 4.6,
+    "e": 4.8
+   },
+   {
+    "w": "e",
+    "s": 4.84,
+    "e": 4.88
+   },
+   {
+    "w": "um",
+    "s": 4.96,
+    "e": 5.12
+   },
+   {
+    "w": "sai",
+    "s": 5.28,
+    "e": 5.44
+   },
+   {
+    "w": "de",
+    "s": 5.52,
+    "e": 5.6
+   },
+   {
+    "w": "lá",
+    "s": 5.68,
+    "e": 5.76
+   },
+   {
+    "w": "com",
+    "s": 5.84,
+    "e": 5.92
+   },
+   {
+    "w": "bigode",
+    "s": 6.0,
+    "e": 6.64
+   },
+   {
+    "w": "e",
+    "s": 6.72,
+    "e": 6.8
+   },
+   {
+    "w": "título",
+    "s": 6.96,
+    "e": 7.28
+   },
+   {
+    "w": "de",
+    "s": 7.36,
+    "e": 7.44
+   },
+   {
+    "w": "eleitor.",
+    "s": 7.52,
+    "e": 8.24
+   }
+  ]
+ },
+ "s10": {
+  "text": "Quinto: eu sei que você quer muito achar. Mas nunca pergunte pra meia sem par.",
+  "said": "Quinto: eu sei que você quer muito achar. Mas nunca pergunte pra meia sem par.",
+  "model": "eleven_v4",
+  "duration": 6.113,
+  "words": [
+   {
+    "w": "Quinto:",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": "eu",
+    "s": 1.0,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.2,
+    "e": 1.36
+   },
+   {
+    "w": "que",
+    "s": 1.44,
+    "e": 1.52
+   },
+   {
+    "w": "você",
+    "s": 1.6,
+    "e": 1.84
+   },
+   {
+    "w": "quer",
+    "s": 1.92,
+    "e": 2.16
+   },
+   {
+    "w": "muito",
+    "s": 2.24,
+    "e": 2.56
+   },
+   {
+    "w": "achar.",
+    "s": 2.68,
+    "e": 3.36
+   },
+   {
+    "w": "Mas",
+    "s": 3.48,
+    "e": 3.6
+   },
+   {
+    "w": "nunca",
+    "s": 3.84,
+    "e": 4.16
+   },
+   {
+    "w": "pergunte",
+    "s": 4.24,
+    "e": 4.72
+   },
+   {
+    "w": "pra",
+    "s": 4.8,
+    "e": 4.88
+   },
+   {
+    "w": "meia",
+    "s": 5.04,
+    "e": 5.28
+   },
+   {
+    "w": "sem",
+    "s": 5.36,
+    "e": 5.6
+   },
+   {
+    "w": "par.",
+    "s": 5.72,
+    "e": 6.16
+   }
+  ]
+ },
+ "s11": {
+  "text": "Ela sabe onde está tudo, mas cobra em dignidade. E dignidade não volta, nem apertando o voltar.",
+  "said": "Ela sabe onde está tudo, mas cobra em dignidade. E dignidade não volta, nem apertando o voltar.",
+  "model": "eleven_v4",
+  "duration": 7.549,
+  "words": [
+   {
+    "w": "Ela",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "sabe",
+    "s": 0.4,
+    "e": 0.64
+   },
+   {
+    "w": "onde",
+    "s": 0.72,
+    "e": 0.8
+   },
+   {
+    "w": "está",
+    "s": 0.92,
+    "e": 1.16
+   },
+   {
+    "w": "tudo,",
+    "s": 1.28,
+    "e": 1.92
+   },
+   {
+    "w": "mas",
+    "s": 2.08,
+    "e": 2.24
+   },
+   {
+    "w": "cobra",
+    "s": 2.32,
+    "e": 2.64
+   },
+   {
+    "w": "em",
+    "s": 2.72,
+    "e": 2.8
+   },
+   {
+    "w": "dignidade.",
+    "s": 2.88,
+    "e": 3.72
+   },
+   {
+    "w": "E",
+    "s": 3.92,
+    "e": 4.0
+   },
+   {
+    "w": "dignidade",
+    "s": 4.04,
+    "e": 4.72
+   },
+   {
+    "w": "não",
+    "s": 4.96,
+    "e": 5.12
+   },
+   {
+    "w": "volta,",
+    "s": 5.28,
+    "e": 6.0
+   },
+   {
+    "w": "nem",
+    "s": 6.08,
+    "e": 6.24
+   },
+   {
+    "w": "apertando",
+    "s": 6.32,
+    "e": 6.8
+   },
+   {
+    "w": "o",
+    "s": 6.827,
+    "e": 6.853
+   },
+   {
+    "w": "voltar.",
+    "s": 6.88,
+    "e": 7.6
+   }
+  ]
+ },
+ "s12": {
+  "text": "E o controle? Estava na sua mão o tempo todo.",
+  "said": "E o controle? Estava na sua mão o tempo todo.",
+  "model": "eleven_v4",
+  "duration": 3.553,
+  "words": [
+   {
+    "w": "E",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "o",
+    "s": 0.12,
+    "e": 0.16
+   },
+   {
+    "w": "controle?",
+    "s": 0.24,
+    "e": 0.8
+   },
+   {
+    "w": "Estava",
+    "s": 1.12,
+    "e": 1.44
+   },
+   {
+    "w": "na",
+    "s": 1.52,
+    "e": 1.6
+   },
+   {
+    "w": "sua",
+    "s": 1.68,
+    "e": 1.92
+   },
+   {
+    "w": "mão",
+    "s": 2.0,
+    "e": 2.24
+   },
+   {
+    "w": "o",
+    "s": 2.28,
+    "e": 2.32
+   },
+   {
+    "w": "tempo",
+    "s": 2.56,
+    "e": 2.96
+   },
+   {
+    "w": "todo.",
+    "s": 3.16,
+    "e": 3.6
+   }
+  ]
+ },
+ "s13": {
+  "text": "Se quiser saber mais dicas, segue o Professor. Até a meia sem par já segue.",
+  "said": "Se quiser saber mais dicas, segue o Professor. Até a meia sem par já segue.",
+  "model": "eleven_v4",
+  "duration": 5.251,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "quiser",
+    "s": 0.24,
+    "e": 0.4
+   },
+   {
+    "w": "saber",
+    "s": 0.48,
+    "e": 0.72
+   },
+   {
+    "w": "mais",
+    "s": 0.8,
+    "e": 1.12
+   },
+   {
+    "w": "dicas,",
+    "s": 1.16,
+    "e": 1.84
+   },
+   {
+    "w": "segue",
+    "s": 1.96,
+    "e": 2.08
+   },
+   {
+    "w": "o",
+    "s": 2.12,
+    "e": 2.16
+   },
+   {
+    "w": "Professor.",
+    "s": 2.44,
+    "e": 2.92
+   },
+   {
+    "w": "Até",
+    "s": 3.12,
+    "e": 3.36
+   },
+   {
+    "w": "a",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "meia",
+    "s": 3.52,
+    "e": 3.76
+   },
+   {
+    "w": "sem",
+    "s": 3.84,
+    "e": 4.08
+   },
+   {
+    "w": "par",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": "já",
+    "s": 4.44,
+    "e": 4.56
+   },
+   {
+    "w": "segue.",
+    "s": 4.64,
+    "e": 5.28
+   }
+  ]
+ }
+}
