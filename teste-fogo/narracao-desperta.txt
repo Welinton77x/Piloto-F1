@@ -1,12 +1,13 @@
-Se você quiser que o seu despertador pare de te odiar... você vai precisar pedir desculpas! Por todas as vezes que você apertou soneca. São quatro mil e duzentas vezes. Ele anotou tudo num caderninho.
-Você pede desculpas. Ele aceita... mas só depois de uma sessão de terapia! E o terapeuta dele é uma ampulheta... que vive atrasada.
-Esse é o tratamento cronológico!
-A ampulheta chega quarenta minutos atrasada, deita no divã... e começa a contar os problemas dela. A sessão vira sobre ela!
-O despertador fica tão irritado que toca! Toca alto. Toca às três da manhã. O vizinho acorda, o cachorro acorda... e o galo, confuso, canta achando que já é dia!
-Esse é o alarme coletivo!
-Pra acalmar o despertador, você vai precisar dar um presente pra ele! Ele só aceita uma pilha nova... que tá dentro do controle remoto. E o controle tá sumido no sofá desde o natal.
-Você enfia a mão no sofá... e encontra três moedas, um biscoito de dois mil e dezenove, a meia que sumiu... e o controle!
-Essa é a escavação estofada!
-Você entrega a pilha. O despertador chora de emoção... e promete nunca mais tocar cedo!
-Parabéns! O seu despertador parou de te odiar! Só que agora ele te ama tanto... que não toca nunca mais. E você perdeu a hora da escola.
-Agora segue o perfil... senão o despertador vai tocar no seu ouvido às três da manhã!
+[excited] Se você quiser que o seu despertador pare de te odiar, primeiro você precisa pedir desculpas!
+[mischievously] Por todas as vezes que você apertou soneca... | [laughing] quatro mil e duzentas vezes! Ele anotou tudo num caderninho!
+[amused] Ele aceita as desculpas... | [excited] mas só depois de uma sessão de terapia! E o terapeuta dele é uma ampulheta que vive atrasada!
+[proudly] Esse... é o tratamento cronológico!
+[amused] A ampulheta chega quarenta minutos atrasada, deita no divã... | [laughing] e começa a contar os problemas dela!
+[excited] O despertador fica tão irritado que toca às três da manhã! | [surprised] O vizinho acorda, o cachorro acorda... | [laughing] e o galo canta achando que já é dia!
+[proudly] Esse... é o alarme coletivo!
+[excited] Pra acalmar o despertador, você precisa dar uma pilha nova pra ele! | [amused] Só que a pilha tá dentro do controle remoto... | [laughing] que tá sumido no sofá desde o natal!
+[surprised] Você enfia a mão no sofá e encontra três moedas, um biscoito de dois mil e dezenove, a meia que sumiu... | [excited] e o controle!
+[proudly] Essa... é a escavação estofada!
+[amused] Você entrega a pilha. | [laughing] O despertador chora de emoção e promete nunca mais tocar cedo!
+[excited] Parabéns! | [amused] O seu despertador parou de te odiar! | [laughing] Só que agora ele te ama tanto que não toca nunca mais, e você perdeu a hora da escola!
+[angry] Agora segue o perfil! | [angry] Senão o despertador vai tocar no seu ouvido às três da manhã!
