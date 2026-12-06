@@ -1,0 +1,1022 @@
+{
+ "s1": {
+  "text": "O despertador não tocou? Então nunca faça essas quatro coisas.",
+  "said": "O despertador não tocou? Então nunca faça essas quatro coisas.",
+  "model": "eleven_v4",
+  "duration": 4.754,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "despertador",
+    "s": 0.16,
+    "e": 0.72
+   },
+   {
+    "w": "não",
+    "s": 0.8,
+    "e": 0.88
+   },
+   {
+    "w": "tocou?",
+    "s": 0.96,
+    "e": 1.56
+   },
+   {
+    "w": "Então",
+    "s": 1.76,
+    "e": 2.24
+   },
+   {
+    "w": "nunca",
+    "s": 2.32,
+    "e": 2.8
+   },
+   {
+    "w": "faça",
+    "s": 2.88,
+    "e": 3.12
+   },
+   {
+    "w": "essas",
+    "s": 3.2,
+    "e": 3.52
+   },
+   {
+    "w": "quatro",
+    "s": 3.6,
+    "e": 3.92
+   },
+   {
+    "w": "coisas.",
+    "s": 4.0,
+    "e": 4.8
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: eu sei que você está atrasado. Mas nunca escove os dentes com uma escova elétrica de nove mil rotações no modo turbo.",
+  "said": "Primeiro: eu sei que você está atrasado. Mas nunca escove os dentes com uma escova elétrica de nove mil rotações no modo turbo.",
+  "model": "eleven_v4",
+  "duration": 8.594,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "eu",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "sei",
+    "s": 1.2,
+    "e": 1.36
+   },
+   {
+    "w": "que",
+    "s": 1.44,
+    "e": 1.52
+   },
+   {
+    "w": "você",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "está",
+    "s": 1.88,
+    "e": 2.053
+   },
+   {
+    "w": "atrasado.",
+    "s": 2.107,
+    "e": 2.84
+   },
+   {
+    "w": "Mas",
+    "s": 3.04,
+    "e": 3.28
+   },
+   {
+    "w": "nunca",
+    "s": 3.44,
+    "e": 3.68
+   },
+   {
+    "w": "escove",
+    "s": 3.8,
+    "e": 4.08
+   },
+   {
+    "w": "os",
+    "s": 4.16,
+    "e": 4.24
+   },
+   {
+    "w": "dentes",
+    "s": 4.28,
+    "e": 4.64
+   },
+   {
+    "w": "com",
+    "s": 4.72,
+    "e": 4.8
+   },
+   {
+    "w": "uma",
+    "s": 4.88,
+    "e": 4.96
+   },
+   {
+    "w": "escova",
+    "s": 5.04,
+    "e": 5.28
+   },
+   {
+    "w": "elétrica",
+    "s": 5.36,
+    "e": 5.84
+   },
+   {
+    "w": "de",
+    "s": 5.92,
+    "e": 6.0
+   },
+   {
+    "w": "nove",
+    "s": 6.16,
+    "e": 6.4
+   },
+   {
+    "w": "mil",
+    "s": 6.56,
+    "e": 6.72
+   },
+   {
+    "w": "rotações",
+    "s": 6.8,
+    "e": 7.44
+   },
+   {
+    "w": "no",
+    "s": 7.48,
+    "e": 7.52
+   },
+   {
+    "w": "modo",
+    "s": 7.6,
+    "e": 7.84
+   },
+   {
+    "w": "turbo.",
+    "s": 7.92,
+    "e": 8.64
+   }
+  ]
+ },
+ "s3": {
+  "text": "Ela decola, atravessa o teto e te leva voando até o trabalho. Você chega na hora, mas de pijama e com espuma até a orelha.",
+  "said": "Ela decola, atravessa o teto e te leva voando até o trabalho. Você chega na hora, mas de pijama e com espuma até a orelha.",
+  "model": "eleven_v4",
+  "duration": 9.247,
+  "words": [
+   {
+    "w": "Ela",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "decola,",
+    "s": 0.24,
+    "e": 0.96
+   },
+   {
+    "w": "atravessa",
+    "s": 1.04,
+    "e": 1.52
+   },
+   {
+    "w": "o",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "teto",
+    "s": 1.72,
+    "e": 2.08
+   },
+   {
+    "w": "e",
+    "s": 2.24,
+    "e": 2.32
+   },
+   {
+    "w": "te",
+    "s": 2.4,
+    "e": 2.48
+   },
+   {
+    "w": "leva",
+    "s": 2.56,
+    "e": 2.72
+   },
+   {
+    "w": "voando",
+    "s": 2.88,
+    "e": 3.44
+   },
+   {
+    "w": "até",
+    "s": 3.56,
+    "e": 3.76
+   },
+   {
+    "w": "o",
+    "s": 3.8,
+    "e": 3.84
+   },
+   {
+    "w": "trabalho.",
+    "s": 3.92,
+    "e": 4.6
+   },
+   {
+    "w": "Você",
+    "s": 4.8,
+    "e": 5.04
+   },
+   {
+    "w": "chega",
+    "s": 5.08,
+    "e": 5.28
+   },
+   {
+    "w": "na",
+    "s": 5.36,
+    "e": 5.44
+   },
+   {
+    "w": "hora,",
+    "s": 5.52,
+    "e": 6.0
+   },
+   {
+    "w": "mas",
+    "s": 6.08,
+    "e": 6.32
+   },
+   {
+    "w": "de",
+    "s": 6.4,
+    "e": 6.48
+   },
+   {
+    "w": "pijama",
+    "s": 6.6,
+    "e": 7.12
+   },
+   {
+    "w": "e",
+    "s": 7.2,
+    "e": 7.28
+   },
+   {
+    "w": "com",
+    "s": 7.36,
+    "e": 7.44
+   },
+   {
+    "w": "espuma",
+    "s": 7.52,
+    "e": 8.08
+   },
+   {
+    "w": "até",
+    "s": 8.2,
+    "e": 8.4
+   },
+   {
+    "w": "a",
+    "s": 8.427,
+    "e": 8.453
+   },
+   {
+    "w": "orelha.",
+    "s": 8.48,
+    "e": 9.28
+   }
+  ]
+ },
+ "s4": {
+  "text": "Segundo: eu sei que o café demora. Mas nunca peça pra cafeteira acelerar.",
+  "said": "Segundo: eu sei que o café demora. Mas nunca peça pra cafeteira acelerar.",
+  "model": "eleven_v4",
+  "duration": 5.642,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.28,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.52,
+    "e": 1.56
+   },
+   {
+    "w": "o",
+    "s": 1.6,
+    "e": 1.64
+   },
+   {
+    "w": "café",
+    "s": 1.68,
+    "e": 1.92
+   },
+   {
+    "w": "demora.",
+    "s": 2.0,
+    "e": 2.72
+   },
+   {
+    "w": "Mas",
+    "s": 2.88,
+    "e": 3.12
+   },
+   {
+    "w": "nunca",
+    "s": 3.28,
+    "e": 3.6
+   },
+   {
+    "w": "peça",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "pra",
+    "s": 4.16,
+    "e": 4.24
+   },
+   {
+    "w": "cafeteira",
+    "s": 4.32,
+    "e": 4.72
+   },
+   {
+    "w": "acelerar.",
+    "s": 4.8,
+    "e": 5.68
+   }
+  ]
+ },
+ "s5": {
+  "text": "Ela entende errado, vira uma cafeteira de corrida de seiscentos cavalos e sai buzinando pela rua, com o seu café dentro.",
+  "said": "Ela entende errado, vira uma cafeteira de corrida de seiscentos cavalos e sai buzinando pela rua, com o seu café dentro.",
+  "model": "eleven_v4",
+  "duration": 7.889,
+  "words": [
+   {
+    "w": "Ela",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "entende",
+    "s": 0.24,
+    "e": 0.48
+   },
+   {
+    "w": "errado,",
+    "s": 0.64,
+    "e": 1.36
+   },
+   {
+    "w": "vira",
+    "s": 1.44,
+    "e": 1.6
+   },
+   {
+    "w": "uma",
+    "s": 1.68,
+    "e": 1.76
+   },
+   {
+    "w": "cafeteira",
+    "s": 1.88,
+    "e": 2.4
+   },
+   {
+    "w": "de",
+    "s": 2.48,
+    "e": 2.56
+   },
+   {
+    "w": "corrida",
+    "s": 2.64,
+    "e": 2.96
+   },
+   {
+    "w": "de",
+    "s": 3.04,
+    "e": 3.12
+   },
+   {
+    "w": "seiscentos",
+    "s": 3.16,
+    "e": 3.76
+   },
+   {
+    "w": "cavalos",
+    "s": 3.84,
+    "e": 4.32
+   },
+   {
+    "w": "e",
+    "s": 4.56,
+    "e": 4.72
+   },
+   {
+    "w": "sai",
+    "s": 4.8,
+    "e": 4.96
+   },
+   {
+    "w": "buzinando",
+    "s": 5.0,
+    "e": 5.68
+   },
+   {
+    "w": "pela",
+    "s": 5.72,
+    "e": 5.92
+   },
+   {
+    "w": "rua,",
+    "s": 6.0,
+    "e": 6.4
+   },
+   {
+    "w": "com",
+    "s": 6.48,
+    "e": 6.56
+   },
+   {
+    "w": "o",
+    "s": 6.6,
+    "e": 6.64
+   },
+   {
+    "w": "seu",
+    "s": 6.68,
+    "e": 6.8
+   },
+   {
+    "w": "café",
+    "s": 6.88,
+    "e": 7.2
+   },
+   {
+    "w": "dentro.",
+    "s": 7.28,
+    "e": 7.84
+   }
+  ]
+ },
+ "s6": {
+  "text": "Terceiro: eu sei que você não acha a outra meia. Mas nunca use uma fatia de pão de forma no lugar dela.",
+  "said": "Terceiro: eu sei que você não acha a outra meia. Mas nunca use uma fatia de pão de forma no lugar dela.",
+  "model": "eleven_v4",
+  "duration": 7.314,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.0,
+    "e": 1.04
+   },
+   {
+    "w": "eu",
+    "s": 1.16,
+    "e": 1.28
+   },
+   {
+    "w": "sei",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "que",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "você",
+    "s": 1.72,
+    "e": 1.92
+   },
+   {
+    "w": "não",
+    "s": 2.0,
+    "e": 2.16
+   },
+   {
+    "w": "acha",
+    "s": 2.32,
+    "e": 2.48
+   },
+   {
+    "w": "a",
+    "s": 2.52,
+    "e": 2.56
+   },
+   {
+    "w": "outra",
+    "s": 2.64,
+    "e": 2.8
+   },
+   {
+    "w": "meia.",
+    "s": 2.88,
+    "e": 3.6
+   },
+   {
+    "w": "Mas",
+    "s": 3.72,
+    "e": 3.84
+   },
+   {
+    "w": "nunca",
+    "s": 4.0,
+    "e": 4.4
+   },
+   {
+    "w": "use",
+    "s": 4.48,
+    "e": 4.72
+   },
+   {
+    "w": "uma",
+    "s": 4.8,
+    "e": 4.88
+   },
+   {
+    "w": "fatia",
+    "s": 5.0,
+    "e": 5.28
+   },
+   {
+    "w": "de",
+    "s": 5.36,
+    "e": 5.44
+   },
+   {
+    "w": "pão",
+    "s": 5.48,
+    "e": 5.68
+   },
+   {
+    "w": "de",
+    "s": 5.8,
+    "e": 5.92
+   },
+   {
+    "w": "forma",
+    "s": 6.12,
+    "e": 6.32
+   },
+   {
+    "w": "no",
+    "s": 6.36,
+    "e": 6.4
+   },
+   {
+    "w": "lugar",
+    "s": 6.44,
+    "e": 6.8
+   },
+   {
+    "w": "dela.",
+    "s": 6.907,
+    "e": 7.36
+   }
+  ]
+ },
+ "s7": {
+  "text": "Os pombos te seguem até o escritório, e na reunião o seu chefe é substituído por um pombo de gravata.",
+  "said": "Os pombos te seguem até o escritório, e na reunião o seu chefe é substituído por um pombo de gravata.",
+  "model": "eleven_v4",
+  "duration": 7.001,
+  "words": [
+   {
+    "w": "Os",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "pombos",
+    "s": 0.24,
+    "e": 0.56
+   },
+   {
+    "w": "te",
+    "s": 0.68,
+    "e": 0.8
+   },
+   {
+    "w": "seguem",
+    "s": 0.88,
+    "e": 1.2
+   },
+   {
+    "w": "até",
+    "s": 1.36,
+    "e": 1.547
+   },
+   {
+    "w": "o",
+    "s": 1.573,
+    "e": 1.6
+   },
+   {
+    "w": "escritório,",
+    "s": 1.68,
+    "e": 2.56
+   },
+   {
+    "w": "e",
+    "s": 2.6,
+    "e": 2.64
+   },
+   {
+    "w": "na",
+    "s": 2.72,
+    "e": 2.8
+   },
+   {
+    "w": "reunião",
+    "s": 2.84,
+    "e": 3.28
+   },
+   {
+    "w": "o",
+    "s": 3.52,
+    "e": 3.6
+   },
+   {
+    "w": "seu",
+    "s": 3.68,
+    "e": 3.84
+   },
+   {
+    "w": "chefe",
+    "s": 3.92,
+    "e": 4.24
+   },
+   {
+    "w": "é",
+    "s": 4.32,
+    "e": 4.4
+   },
+   {
+    "w": "substituído",
+    "s": 4.52,
+    "e": 5.2
+   },
+   {
+    "w": "por",
+    "s": 5.24,
+    "e": 5.28
+   },
+   {
+    "w": "um",
+    "s": 5.36,
+    "e": 5.6
+   },
+   {
+    "w": "pombo",
+    "s": 5.64,
+    "e": 6.0
+   },
+   {
+    "w": "de",
+    "s": 6.04,
+    "e": 6.08
+   },
+   {
+    "w": "gravata.",
+    "s": 6.16,
+    "e": 7.04
+   }
+  ]
+ },
+ "s8": {
+  "text": "Quarto: eu sei que a culpa é do despertador. Mas nunca brigue com ele.",
+  "said": "Quarto: eu sei que a culpa é do despertador. Mas nunca brigue com ele.",
+  "model": "eleven_v4",
+  "duration": 5.146,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "eu",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "sei",
+    "s": 1.2,
+    "e": 1.44
+   },
+   {
+    "w": "que",
+    "s": 1.48,
+    "e": 1.52
+   },
+   {
+    "w": "a",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "culpa",
+    "s": 1.76,
+    "e": 1.92
+   },
+   {
+    "w": "é",
+    "s": 1.96,
+    "e": 2.0
+   },
+   {
+    "w": "do",
+    "s": 2.04,
+    "e": 2.08
+   },
+   {
+    "w": "despertador.",
+    "s": 2.16,
+    "e": 3.08
+   },
+   {
+    "w": "Mas",
+    "s": 3.28,
+    "e": 3.52
+   },
+   {
+    "w": "nunca",
+    "s": 3.68,
+    "e": 4.0
+   },
+   {
+    "w": "brigue",
+    "s": 4.08,
+    "e": 4.32
+   },
+   {
+    "w": "com",
+    "s": 4.4,
+    "e": 4.56
+   },
+   {
+    "w": "ele.",
+    "s": 4.64,
+    "e": 5.2
+   }
+  ]
+ },
+ "s9": {
+  "text": "Ele fica magoado, faz as malas e vai morar com o galo do vizinho. Agora quem te acorda é o galo, às três da manhã, cantando sertanejo.",
+  "said": "Ele fica magoado, faz as malas e vai morar com o galo do vizinho. Agora quem te acorda é o galo, às três da manhã, cantando sertanejo.",
+  "model": "eleven_v4",
+  "duration": 9.796,
+  "words": [
+   {
+    "w": "Ele",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "fica",
+    "s": 0.32,
+    "e": 0.48
+   },
+   {
+    "w": "magoado,",
+    "s": 0.52,
+    "e": 1.44
+   },
+   {
+    "w": "faz",
+    "s": 1.52,
+    "e": 1.76
+   },
+   {
+    "w": "as",
+    "s": 1.84,
+    "e": 1.92
+   },
+   {
+    "w": "malas",
+    "s": 2.0,
+    "e": 2.48
+   },
+   {
+    "w": "e",
+    "s": 2.56,
+    "e": 2.64
+   },
+   {
+    "w": "vai",
+    "s": 2.72,
+    "e": 2.8
+   },
+   {
+    "w": "morar",
+    "s": 2.88,
+    "e": 3.12
+   },
+   {
+    "w": "com",
+    "s": 3.2,
+    "e": 3.28
+   },
+   {
+    "w": "o",
+    "s": 3.36,
+    "e": 3.44
+   },
+   {
+    "w": "galo",
+    "s": 3.52,
+    "e": 3.76
+   },
+   {
+    "w": "do",
+    "s": 3.84,
+    "e": 3.88
+   },
+   {
+    "w": "vizinho.",
+    "s": 3.92,
+    "e": 4.64
+   },
+   {
+    "w": "Agora",
+    "s": 4.88,
+    "e": 5.28
+   },
+   {
+    "w": "quem",
+    "s": 5.32,
+    "e": 5.44
+   },
+   {
+    "w": "te",
+    "s": 5.48,
+    "e": 5.52
+   },
+   {
+    "w": "acorda",
+    "s": 5.6,
+    "e": 6.0
+   },
+   {
+    "w": "é",
+    "s": 6.04,
+    "e": 6.08
+   },
+   {
+    "w": "o",
+    "s": 6.12,
+    "e": 6.16
+   },
+   {
+    "w": "galo,",
+    "s": 6.24,
+    "e": 6.72
+   },
+   {
+    "w": "às",
+    "s": 6.8,
+    "e": 7.04
+   },
+   {
+    "w": "três",
+    "s": 7.12,
+    "e": 7.36
+   },
+   {
+    "w": "da",
+    "s": 7.44,
+    "e": 7.52
+   },
+   {
+    "w": "manhã,",
+    "s": 7.6,
+    "e": 8.08
+   },
+   {
+    "w": "cantando",
+    "s": 8.24,
+    "e": 8.56
+   },
+   {
+    "w": "sertanejo.",
+    "s": 8.72,
+    "e": 9.84
+   }
+  ]
+ },
+ "s10": {
+  "text": "Se quiser saber mais dicas, segue o Professor. Até o galo já segue.",
+  "said": "Se quiser saber mais dicas, segue o Professor. Até o galo já segue.",
+  "model": "eleven_v4",
+  "duration": 4.833,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "quiser",
+    "s": 0.24,
+    "e": 0.4
+   },
+   {
+    "w": "saber",
+    "s": 0.48,
+    "e": 0.72
+   },
+   {
+    "w": "mais",
+    "s": 0.8,
+    "e": 1.12
+   },
+   {
+    "w": "dicas,",
+    "s": 1.16,
+    "e": 1.84
+   },
+   {
+    "w": "segue",
+    "s": 1.92,
+    "e": 2.16
+   },
+   {
+    "w": "o",
+    "s": 2.2,
+    "e": 2.24
+   },
+   {
+    "w": "Professor.",
+    "s": 2.52,
+    "e": 2.96
+   },
+   {
+    "w": "Até",
+    "s": 3.12,
+    "e": 3.44
+   },
+   {
+    "w": "o",
+    "s": 3.48,
+    "e": 3.52
+   },
+   {
+    "w": "galo",
+    "s": 3.68,
+    "e": 4.0
+   },
+   {
+    "w": "já",
+    "s": 4.04,
+    "e": 4.16
+   },
+   {
+    "w": "segue.",
+    "s": 4.24,
+    "e": 4.88
+   }
+  ]
+ }
+}
