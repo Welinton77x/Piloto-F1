@@ -324,6 +324,86 @@ function buildStreet() {
     const hb = makeHouse({x0: x - 4, x1: x + 4, z0: -10, z1: -4, h: 4.2, wall: c, roof: r, door: x - 1.5, win: x + 1.8});
     g.add(hb);
   }
+  // ---------- cidadezinha ao fundo ----------
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  g.add(at(box(260, 0.4, 70, "#78bd57"), 0, -0.22, -60));
+  const townGlass = new THREE.MeshStandardMaterial({color: "#9fd6ff", roughness: 0.3});
+  const tree = (x, z, k = 1) => {
+    g.add(at(cyl(0.22 * k, 0.3 * k, 2.2 * k, "#8a5a36"), x, 1.1 * k, z));
+    g.add(at(sphere(1.4 * k, rnd() > 0.5 ? "#4caf50" : "#3f9d48"), x, 3.0 * k, z));
+    g.add(at(sphere(1.0 * k, "#62c05f"), x + 0.6 * k, 3.8 * k, z + 0.3 * k));
+  };
+  const pine = (x, z, k = 1) => {
+    g.add(at(cyl(0.18 * k, 0.24 * k, 1.2 * k, "#7a4b2c"), x, 0.6 * k, z));
+    for (let i = 0; i < 3; i++) {
+      const c = new THREE.Mesh(new THREE.ConeGeometry((1.5 - i * 0.35) * k, 1.8 * k, 10), mat("#2f8a4a"));
+      c.position.set(x, (1.6 + i * 1.0) * k, z);
+      g.add(c);
+    }
+  };
+  const winRow = (x0, x1, y, z) => {
+    for (let x = x0 + 1; x <= x1 - 1; x += 1.8) {
+      const w = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 1.0), townGlass);
+      w.position.set(x, y, z + 0.02);
+      g.add(w);
+    }
+  };
+  // 2ª fileira: casinhas
+  const pal = [["#f7c9a8", "#b5473a"], ["#cfe3f7", "#3e6aa8"], ["#f8efb0", "#c8553d"], ["#e6d0f2", "#7b4f9e"], ["#c9eed6", "#2f7d5b"], ["#ffd9e0", "#a8433f"]];
+  for (let i = 0; i < 12; i++) {
+    const x = -60 + i * 10.5 + (rnd() - 0.5) * 1.5;
+    const [wall, roof] = pal[i % pal.length];
+    g.add(makeHouse({x0: x - 3.4, x1: x + 3.4, z0: -22, z1: -16.5, h: 3.6 + rnd() * 0.8, wall, roof, door: x - 1.4, win: x + 1.5}));
+    tree(x + 5.2, -15 + rnd(), 0.8 + rnd() * 0.25);
+  }
+  // 3ª fileira: prédios baixos, igreja e caixa d'água
+  for (let i = 0; i < 10; i++) {
+    const x = -58 + i * 13;
+    if (i === 4) {
+      // igrejinha
+      g.add(slab(x - 3, x + 3, 0, 6, -36, -29, "#fbf6ec"));
+      const rf = gableRoof(7, 6, 2.4, "#fbf6ec", "#c8553d");
+      rf.position.set(x, 6, -32.5);
+      g.add(rf);
+      g.add(slab(x - 1.2, x + 1.2, 0, 11, -31, -28.6, "#fbf6ec"));
+      const tip = new THREE.Mesh(new THREE.ConeGeometry(1.7, 3, 4), mat("#c8553d"));
+      tip.position.set(x, 12.5, -29.8);
+      tip.rotation.y = Math.PI / 4;
+      g.add(tip);
+      g.add(at(cyl(0.6, 0.6, 0.12, "#ffffff"), x, 9, -28.5).rotateX(Math.PI / 2));
+      g.add(slab(x - 0.7, x + 0.7, 0, 2.6, -28.6, -28.5, "#6b3b22"));
+      continue;
+    }
+    if (i === 7) {
+      // caixa d'água
+      for (const [dx, dz] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) g.add(at(cyl(0.12, 0.12, 7, "#9aa0a6"), x + dx, 3.5, -32 + dz));
+      g.add(at(cyl(2, 2, 2.6, "#e9edf0"), x, 8.2, -32));
+      g.add(at(new THREE.Mesh(new THREE.ConeGeometry(2.2, 1, 16), mat("#5b8fb8")), x, 10, -32));
+      continue;
+    }
+    const h = 6 + Math.floor(rnd() * 3) * 2.2;
+    const c = ["#e8b796", "#b9cfe0", "#f1e3c2", "#d8c4e6"][i % 4];
+    g.add(slab(x - 4, x + 4, 0, h, -36, -29, c));
+    g.add(slab(x - 4.2, x + 4.2, h, h + 0.3, -36.2, -28.8, "#8d8d8d"));
+    for (let y = 2.2; y < h - 0.5; y += 2.2) winRow(x - 4, x + 4, y, -29);
+  }
+  for (let i = 0; i < 16; i++) pine(-62 + i * 8.3 + rnd() * 2, -40 - rnd() * 3, 1.1 + rnd() * 0.5);
+  // morros ao longe
+  for (let i = 0; i < 7; i++) {
+    const hl = new THREE.Mesh(new THREE.SphereGeometry(16 + rnd() * 6, 24, 12), mat(i % 2 ? "#5aa548" : "#4c9440"));
+    hl.scale.set(1.6, 0.5, 0.8);
+    hl.position.set(-80 + i * 27, -2, -70 - rnd() * 6);
+    g.add(hl);
+  }
+  // árvores extras na frente das casas e postes na calçada
+  for (const [x, z] of [[-30, -3], [-38, -6], [32, -3], [40, -6], [-48, -5], [50, -4]]) tree(x, z, 1.05);
+  for (const [x, z, k] of [[2.3, -10.5, 1.7], [-11.2, -9.5, 1.45], [13, -9.5, 1.55], [-4.5, -12, 1.6], [7.5, -12.5, 1.5]]) tree(x, z, k);
+  for (const x of [-34, -18, 2.4, 17, 34, 50]) {
+    g.add(at(cyl(0.08, 0.1, 4.2, "#4a4f57"), x, 2.1, STREET_Z - 2.7));
+    g.add(at(box(0.9, 0.12, 0.25, "#4a4f57"), x + 0.4, 4.2, STREET_Z - 2.7));
+    g.add(at(sphere(0.2, "#fff4c8", {emissive: "#ffe9a0", ei: 0.6}), x + 0.8, 4.05, STREET_Z - 2.7));
+  }
   // lua (só à noite)
   const moon = at(mesh(new THREE.SphereGeometry(2.2, 32, 16), "#fff6d0", {emissive: "#fff3c0", ei: 1.2}), 14, 20, -45);
   g.add(moon);
@@ -334,7 +414,7 @@ function buildStreet() {
     }
   });
   g.position.x = STREET;
-  g.userData = {mine, nb, moon};
+  g.userData = {mine, nb, moon, townGlass};
   return g;
 }
 

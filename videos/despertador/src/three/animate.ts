@@ -150,7 +150,7 @@ function camKeys(id: string, local: number): Key[] {
       if (local < s5Out()) return [[0, [KIT - 0.9, 2.0, -4.6], 9.5, -2, 6], [s5Out(), [KIT - 0.9, 2.0, -4.6], 8.5, 2, 6]];
       const c = carPos(local);
       const t: V3 = [Math.max(MY_DOOR.x + 1.0, c.x - 2.2), 2.0, 2.0];
-      return [[local, t, 19, 0, 6], [local + 1, t, 19, 0, 6]];
+      return [[local, t, 19, 0, 9], [local + 1, t, 19, 0, 9]];
     }
     case "s6": return [[0, [BX + 0.4, 1.7, -1.0], 11, 12, 14], [d, [BX + 0.3, 1.5, -0.7], 8.5, 16, 18]];
     case "s7": {
@@ -437,4 +437,6 @@ export function applyFrame(refs: any, frame: number) {
   refs.street.moon.visible = isNight;
   refs.street.nb.userData.win.userData.glass.material.color.set(isNight ? "#ffd36b" : "#9fd6ff");
   refs.street.mine.userData.win.userData.glass.material.color.set(isNight ? "#ffd36b" : "#9fd6ff");
+  refs.street.townGlass.color.set(isNight ? "#ffd36b" : "#9fd6ff");
+  refs.street.townGlass.emissive.set(isNight ? "#a87a1e" : "#000000");
 }
