@@ -1,0 +1,34 @@
+name: Converter 120fps
+on:
+  workflow_dispatch:
+  push:
+    paths: ["120fps/entrada/**"]
+permissions:
+  contents: write
+jobs:
+  converter:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Converter vídeos novos
+        run: |
+          shopt -s nullglob nocaseglob
+          for f in 120fps/entrada/*.{mp4,mov,mkv,avi,webm,m4v}; do
+            nome="$(basename "${f%.*}")"
+            out="120fps/saida/${nome}_1080p120.mp4"
+            [ -f "$out" ] && { echo "Já convertido: $out"; continue; }
+            echo "Convertendo $f -> $out"
+            bash ci/120fps.sh "$f" "$out"
+          done
+      - uses: actions/upload-artifact@v4
+        with: {name: videos-120fps, path: 120fps/saida/*.mp4, if-no-files-found: ignore}
+      - name: Salvar no repositório
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add 120fps/saida/*.mp4 2>/dev/null || true
+          git commit -m "Vídeos convertidos para 1080p 120fps" || exit 0
+          git pull --rebase -q || true
+          git push
