@@ -1,0 +1,1209 @@
+{
+ "s1": {
+  "text": "Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas.",
+  "said": "Vai sair com a namorada pela primeira vez? Então nunca faça essas cinco coisas.",
+  "model": "eleven_v4",
+  "duration": 5.564,
+  "words": [
+   {
+    "w": "Vai",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "sair",
+    "s": 0.24,
+    "e": 0.48
+   },
+   {
+    "w": "com",
+    "s": 0.52,
+    "e": 0.56
+   },
+   {
+    "w": "a",
+    "s": 0.6,
+    "e": 0.64
+   },
+   {
+    "w": "namorada",
+    "s": 0.72,
+    "e": 1.12
+   },
+   {
+    "w": "pela",
+    "s": 1.16,
+    "e": 1.28
+   },
+   {
+    "w": "primeira",
+    "s": 1.36,
+    "e": 1.68
+   },
+   {
+    "w": "vez?",
+    "s": 1.84,
+    "e": 2.36
+   },
+   {
+    "w": "Então",
+    "s": 2.56,
+    "e": 2.88
+   },
+   {
+    "w": "nunca",
+    "s": 3.12,
+    "e": 3.52
+   },
+   {
+    "w": "faça",
+    "s": 3.6,
+    "e": 3.92
+   },
+   {
+    "w": "essas",
+    "s": 4.0,
+    "e": 4.32
+   },
+   {
+    "w": "cinco",
+    "s": 4.4,
+    "e": 4.64
+   },
+   {
+    "w": "coisas.",
+    "s": 4.8,
+    "e": 5.6
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: nunca chegue de escavadeira. Principalmente uma amarela, de trinta e duas toneladas, modelo Cavadora 3000, com buzina de navio.",
+  "said": "Primeiro: nunca chegue de escavadeira. Principalmente uma amarela, de trinta e duas toneladas, modelo Cavadora três mil, com buzina de navio.",
+  "model": "eleven_v4",
+  "duration": 9.718,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "nunca",
+    "s": 0.48,
+    "e": 1.36
+   },
+   {
+    "w": "chegue",
+    "s": 1.52,
+    "e": 1.84
+   },
+   {
+    "w": "de",
+    "s": 1.88,
+    "e": 1.92
+   },
+   {
+    "w": "escavadeira.",
+    "s": 2.0,
+    "e": 2.64
+   },
+   {
+    "w": "Principalmente",
+    "s": 3.04,
+    "e": 3.68
+   },
+   {
+    "w": "uma",
+    "s": 3.72,
+    "e": 3.76
+   },
+   {
+    "w": "amarela,",
+    "s": 3.84,
+    "e": 4.48
+   },
+   {
+    "w": "de",
+    "s": 4.52,
+    "e": 4.56
+   },
+   {
+    "w": "trinta",
+    "s": 4.72,
+    "e": 5.04
+   },
+   {
+    "w": "e",
+    "s": 5.12,
+    "e": 5.2
+   },
+   {
+    "w": "duas",
+    "s": 5.24,
+    "e": 5.44
+   },
+   {
+    "w": "toneladas,",
+    "s": 5.52,
+    "e": 6.4
+   },
+   {
+    "w": "modelo",
+    "s": 6.6,
+    "e": 6.8
+   },
+   {
+    "w": "Cavadora",
+    "s": 6.88,
+    "e": 7.36
+   },
+   {
+    "w": "3000,",
+    "s": 7.52,
+    "e": 8.24
+   },
+   {
+    "w": "com",
+    "s": 8.32,
+    "e": 8.4
+   },
+   {
+    "w": "buzina",
+    "s": 8.44,
+    "e": 8.88
+   },
+   {
+    "w": "de",
+    "s": 8.96,
+    "e": 9.0
+   },
+   {
+    "w": "navio.",
+    "s": 9.04,
+    "e": 9.76
+   }
+  ]
+ },
+ "s3": {
+  "text": "Ela vai achar que você veio cavar um relacionamento. Isso é chamado de terraplanagem afetiva.",
+  "said": "Ela vai achar que você veio cavar um relacionamento. Isso é chamado de terraplanagem afetiva.",
+  "model": "eleven_v4",
+  "duration": 6.113,
+  "words": [
+   {
+    "w": "Ela",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "vai",
+    "s": 0.2,
+    "e": 0.32
+   },
+   {
+    "w": "achar",
+    "s": 0.44,
+    "e": 0.64
+   },
+   {
+    "w": "que",
+    "s": 0.72,
+    "e": 0.8
+   },
+   {
+    "w": "você",
+    "s": 0.84,
+    "e": 1.04
+   },
+   {
+    "w": "veio",
+    "s": 1.12,
+    "e": 1.28
+   },
+   {
+    "w": "cavar",
+    "s": 1.36,
+    "e": 1.76
+   },
+   {
+    "w": "um",
+    "s": 1.8,
+    "e": 1.84
+   },
+   {
+    "w": "relacionamento.",
+    "s": 1.92,
+    "e": 2.92
+   },
+   {
+    "w": "Isso",
+    "s": 3.12,
+    "e": 3.36
+   },
+   {
+    "w": "é",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "chamado",
+    "s": 3.48,
+    "e": 3.92
+   },
+   {
+    "w": "de",
+    "s": 4.0,
+    "e": 4.08
+   },
+   {
+    "w": "terraplanagem",
+    "s": 4.24,
+    "e": 5.12
+   },
+   {
+    "w": "afetiva.",
+    "s": 5.2,
+    "e": 6.16
+   }
+  ]
+ },
+ "s4": {
+  "text": "Segundo: nunca leve flores. Leve cento e quarenta e sete rosas, entregues por um helicóptero, com três pilotos cantando sertanejo.",
+  "said": "Segundo: nunca leve flores. Leve cento e quarenta e sete rosas, entregues por um helicóptero, com três pilotos cantando sertanejo.",
+  "model": "eleven_v4",
+  "duration": 9.482,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.0,
+    "e": 0.64
+   },
+   {
+    "w": "nunca",
+    "s": 1.12,
+    "e": 1.52
+   },
+   {
+    "w": "leve",
+    "s": 1.6,
+    "e": 1.92
+   },
+   {
+    "w": "flores.",
+    "s": 2.0,
+    "e": 2.64
+   },
+   {
+    "w": "Leve",
+    "s": 3.04,
+    "e": 3.36
+   },
+   {
+    "w": "cento",
+    "s": 3.44,
+    "e": 3.787
+   },
+   {
+    "w": "e",
+    "s": 3.813,
+    "e": 3.84
+   },
+   {
+    "w": "quarenta",
+    "s": 3.88,
+    "e": 4.213
+   },
+   {
+    "w": "e",
+    "s": 4.267,
+    "e": 4.32
+   },
+   {
+    "w": "sete",
+    "s": 4.4,
+    "e": 4.56
+   },
+   {
+    "w": "rosas,",
+    "s": 4.64,
+    "e": 5.2
+   },
+   {
+    "w": "entregues",
+    "s": 5.28,
+    "e": 5.76
+   },
+   {
+    "w": "por",
+    "s": 5.84,
+    "e": 5.92
+   },
+   {
+    "w": "um",
+    "s": 5.96,
+    "e": 6.0
+   },
+   {
+    "w": "helicóptero,",
+    "s": 6.04,
+    "e": 6.88
+   },
+   {
+    "w": "com",
+    "s": 6.96,
+    "e": 7.04
+   },
+   {
+    "w": "três",
+    "s": 7.28,
+    "e": 7.52
+   },
+   {
+    "w": "pilotos",
+    "s": 7.6,
+    "e": 8.08
+   },
+   {
+    "w": "cantando",
+    "s": 8.2,
+    "e": 8.48
+   },
+   {
+    "w": "sertanejo.",
+    "s": 8.56,
+    "e": 9.52
+   }
+  ]
+ },
+ "s5": {
+  "text": "O vento leva embora três varais e a peruca do vizinho.",
+  "said": "O vento leva embora três varais e a peruca do vizinho.",
+  "model": "eleven_v4",
+  "duration": 3.866,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "vento",
+    "s": 0.16,
+    "e": 0.48
+   },
+   {
+    "w": "leva",
+    "s": 0.56,
+    "e": 0.72
+   },
+   {
+    "w": "embora",
+    "s": 0.8,
+    "e": 1.12
+   },
+   {
+    "w": "três",
+    "s": 1.28,
+    "e": 1.6
+   },
+   {
+    "w": "varais",
+    "s": 1.72,
+    "e": 2.24
+   },
+   {
+    "w": "e",
+    "s": 2.32,
+    "e": 2.4
+   },
+   {
+    "w": "a",
+    "s": 2.44,
+    "e": 2.48
+   },
+   {
+    "w": "peruca",
+    "s": 2.56,
+    "e": 2.96
+   },
+   {
+    "w": "do",
+    "s": 3.0,
+    "e": 3.04
+   },
+   {
+    "w": "vizinho.",
+    "s": 3.12,
+    "e": 3.92
+   }
+  ]
+ },
+ "s6": {
+  "text": "Terceiro: no restaurante, nunca peça lagosta. Muito menos uma de noventa quilos, chamada Roberto, viva e querendo conversar.",
+  "said": "Terceiro: no restaurante, nunca peça lagosta. Muito menos uma de noventa quilos, chamada Roberto, viva e querendo conversar.",
+  "model": "eleven_v4",
+  "duration": 10.031,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.0,
+    "e": 1.04
+   },
+   {
+    "w": "no",
+    "s": 1.08,
+    "e": 1.12
+   },
+   {
+    "w": "restaurante,",
+    "s": 1.2,
+    "e": 2.16
+   },
+   {
+    "w": "nunca",
+    "s": 2.32,
+    "e": 2.64
+   },
+   {
+    "w": "peça",
+    "s": 2.8,
+    "e": 3.12
+   },
+   {
+    "w": "lagosta.",
+    "s": 3.24,
+    "e": 3.96
+   },
+   {
+    "w": "Muito",
+    "s": 4.16,
+    "e": 4.56
+   },
+   {
+    "w": "menos",
+    "s": 4.64,
+    "e": 5.04
+   },
+   {
+    "w": "uma",
+    "s": 5.12,
+    "e": 5.2
+   },
+   {
+    "w": "de",
+    "s": 5.28,
+    "e": 5.36
+   },
+   {
+    "w": "noventa",
+    "s": 5.48,
+    "e": 5.92
+   },
+   {
+    "w": "quilos,",
+    "s": 6.08,
+    "e": 6.64
+   },
+   {
+    "w": "chamada",
+    "s": 6.68,
+    "e": 7.04
+   },
+   {
+    "w": "Roberto,",
+    "s": 7.16,
+    "e": 8.0
+   },
+   {
+    "w": "viva",
+    "s": 8.08,
+    "e": 8.48
+   },
+   {
+    "w": "e",
+    "s": 8.64,
+    "e": 8.72
+   },
+   {
+    "w": "querendo",
+    "s": 8.8,
+    "e": 9.12
+   },
+   {
+    "w": "conversar.",
+    "s": 9.2,
+    "e": 10.08
+   }
+  ]
+ },
+ "s7": {
+  "text": "O Roberto passa quarenta minutos mostrando fotos das férias no fundo do mar. Todas desfocadas.",
+  "said": "O Roberto passa quarenta minutos mostrando fotos das férias no fundo do mar. Todas desfocadas.",
+  "model": "eleven_v4",
+  "duration": 6.844,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "Roberto",
+    "s": 0.2,
+    "e": 0.56
+   },
+   {
+    "w": "passa",
+    "s": 0.64,
+    "e": 0.96
+   },
+   {
+    "w": "quarenta",
+    "s": 1.04,
+    "e": 1.56
+   },
+   {
+    "w": "minutos",
+    "s": 1.6,
+    "e": 2.16
+   },
+   {
+    "w": "mostrando",
+    "s": 2.2,
+    "e": 2.72
+   },
+   {
+    "w": "fotos",
+    "s": 2.8,
+    "e": 3.12
+   },
+   {
+    "w": "das",
+    "s": 3.2,
+    "e": 3.36
+   },
+   {
+    "w": "férias",
+    "s": 3.44,
+    "e": 3.76
+   },
+   {
+    "w": "no",
+    "s": 3.84,
+    "e": 4.0
+   },
+   {
+    "w": "fundo",
+    "s": 4.08,
+    "e": 4.32
+   },
+   {
+    "w": "do",
+    "s": 4.4,
+    "e": 4.48
+   },
+   {
+    "w": "mar.",
+    "s": 4.64,
+    "e": 5.04
+   },
+   {
+    "w": "Todas",
+    "s": 5.28,
+    "e": 5.68
+   },
+   {
+    "w": "desfocadas.",
+    "s": 5.8,
+    "e": 6.88
+   }
+  ]
+ },
+ "s8": {
+  "text": "Quarto: nunca pague com cartão. Pague com quatro mil moedas de cinco centavos, contadas uma por uma, em voz alta, pelo garçom.",
+  "said": "Quarto: nunca pague com cartão. Pague com quatro mil moedas de cinco centavos, contadas uma por uma, em voz alta, pelo garçom.",
+  "model": "eleven_v4",
+  "duration": 9.874,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.0,
+    "e": 0.96
+   },
+   {
+    "w": "nunca",
+    "s": 1.12,
+    "e": 1.68
+   },
+   {
+    "w": "pague",
+    "s": 1.72,
+    "e": 2.0
+   },
+   {
+    "w": "com",
+    "s": 2.08,
+    "e": 2.16
+   },
+   {
+    "w": "cartão.",
+    "s": 2.24,
+    "e": 3.12
+   },
+   {
+    "w": "Pague",
+    "s": 3.2,
+    "e": 3.36
+   },
+   {
+    "w": "com",
+    "s": 3.44,
+    "e": 3.6
+   },
+   {
+    "w": "quatro",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "mil",
+    "s": 4.24,
+    "e": 4.4
+   },
+   {
+    "w": "moedas",
+    "s": 4.48,
+    "e": 4.96
+   },
+   {
+    "w": "de",
+    "s": 5.08,
+    "e": 5.2
+   },
+   {
+    "w": "cinco",
+    "s": 5.28,
+    "e": 5.44
+   },
+   {
+    "w": "centavos,",
+    "s": 5.52,
+    "e": 6.32
+   },
+   {
+    "w": "contadas",
+    "s": 6.44,
+    "e": 6.96
+   },
+   {
+    "w": "uma",
+    "s": 7.04,
+    "e": 7.2
+   },
+   {
+    "w": "por",
+    "s": 7.28,
+    "e": 7.44
+   },
+   {
+    "w": "uma,",
+    "s": 7.52,
+    "e": 7.92
+   },
+   {
+    "w": "em",
+    "s": 8.04,
+    "e": 8.16
+   },
+   {
+    "w": "voz",
+    "s": 8.24,
+    "e": 8.48
+   },
+   {
+    "w": "alta,",
+    "s": 8.64,
+    "e": 9.04
+   },
+   {
+    "w": "pelo",
+    "s": 9.093,
+    "e": 9.2
+   },
+   {
+    "w": "garçom.",
+    "s": 9.28,
+    "e": 9.92
+   }
+  ]
+ },
+ "s9": {
+  "text": "A contagem dura três horas e meia. No final, faltam cinco centavos.",
+  "said": "A contagem dura três horas e meia. No final, faltam cinco centavos.",
+  "model": "eleven_v4",
+  "duration": 5.329,
+  "words": [
+   {
+    "w": "A",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "contagem",
+    "s": 0.16,
+    "e": 0.72
+   },
+   {
+    "w": "dura",
+    "s": 0.8,
+    "e": 1.04
+   },
+   {
+    "w": "três",
+    "s": 1.2,
+    "e": 1.52
+   },
+   {
+    "w": "horas",
+    "s": 1.6,
+    "e": 1.84
+   },
+   {
+    "w": "e",
+    "s": 1.92,
+    "e": 1.96
+   },
+   {
+    "w": "meia.",
+    "s": 2.0,
+    "e": 2.52
+   },
+   {
+    "w": "No",
+    "s": 2.72,
+    "e": 2.88
+   },
+   {
+    "w": "final,",
+    "s": 3.08,
+    "e": 3.44
+   },
+   {
+    "w": "faltam",
+    "s": 3.52,
+    "e": 4.0
+   },
+   {
+    "w": "cinco",
+    "s": 4.08,
+    "e": 4.32
+   },
+   {
+    "w": "centavos.",
+    "s": 4.4,
+    "e": 5.28
+   }
+  ]
+ },
+ "s10": {
+  "text": "Quinto: nunca se despeça com um beijo. Use um aperto de mão, um cartão de visita e um contrato de dezessete páginas.",
+  "said": "Quinto: nunca se despeça com um beijo. Use um aperto de mão, um cartão de visita e um contrato de dezessete páginas.",
+  "model": "eleven_v4",
+  "duration": 8.516,
+  "words": [
+   {
+    "w": "Quinto:",
+    "s": 0.0,
+    "e": 0.88
+   },
+   {
+    "w": "nunca",
+    "s": 1.04,
+    "e": 1.36
+   },
+   {
+    "w": "se",
+    "s": 1.44,
+    "e": 1.52
+   },
+   {
+    "w": "despeça",
+    "s": 1.64,
+    "e": 2.08
+   },
+   {
+    "w": "com",
+    "s": 2.16,
+    "e": 2.24
+   },
+   {
+    "w": "um",
+    "s": 2.32,
+    "e": 2.4
+   },
+   {
+    "w": "beijo.",
+    "s": 2.48,
+    "e": 3.08
+   },
+   {
+    "w": "Use",
+    "s": 3.28,
+    "e": 3.44
+   },
+   {
+    "w": "um",
+    "s": 3.52,
+    "e": 3.56
+   },
+   {
+    "w": "aperto",
+    "s": 3.6,
+    "e": 3.92
+   },
+   {
+    "w": "de",
+    "s": 4.0,
+    "e": 4.08
+   },
+   {
+    "w": "mão,",
+    "s": 4.16,
+    "e": 4.64
+   },
+   {
+    "w": "um",
+    "s": 4.68,
+    "e": 4.72
+   },
+   {
+    "w": "cartão",
+    "s": 4.8,
+    "e": 5.04
+   },
+   {
+    "w": "de",
+    "s": 5.12,
+    "e": 5.16
+   },
+   {
+    "w": "visita",
+    "s": 5.2,
+    "e": 5.76
+   },
+   {
+    "w": "e",
+    "s": 6.0,
+    "e": 6.04
+   },
+   {
+    "w": "um",
+    "s": 6.08,
+    "e": 6.16
+   },
+   {
+    "w": "contrato",
+    "s": 6.32,
+    "e": 6.72
+   },
+   {
+    "w": "de",
+    "s": 6.76,
+    "e": 6.8
+   },
+   {
+    "w": "dezessete",
+    "s": 6.96,
+    "e": 7.6
+   },
+   {
+    "w": "páginas.",
+    "s": 7.76,
+    "e": 8.56
+   }
+  ]
+ },
+ "s11": {
+  "text": "A cláusula sete exige ata, crachá e coffee break no segundo encontro.",
+  "said": "A cláusula sete exige ata, crachá e coffee break no segundo encontro.",
+  "model": "eleven_v4",
+  "duration": 5.146,
+  "words": [
+   {
+    "w": "A",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "cláusula",
+    "s": 0.16,
+    "e": 0.56
+   },
+   {
+    "w": "sete",
+    "s": 0.64,
+    "e": 1.04
+   },
+   {
+    "w": "exige",
+    "s": 1.2,
+    "e": 1.68
+   },
+   {
+    "w": "ata,",
+    "s": 1.88,
+    "e": 2.24
+   },
+   {
+    "w": "crachá",
+    "s": 2.28,
+    "e": 2.88
+   },
+   {
+    "w": "e",
+    "s": 2.92,
+    "e": 2.96
+   },
+   {
+    "w": "coffee",
+    "s": 3.12,
+    "e": 3.44
+   },
+   {
+    "w": "break",
+    "s": 3.52,
+    "e": 3.84
+   },
+   {
+    "w": "no",
+    "s": 3.92,
+    "e": 4.0
+   },
+   {
+    "w": "segundo",
+    "s": 4.12,
+    "e": 4.4
+   },
+   {
+    "w": "encontro.",
+    "s": 4.48,
+    "e": 5.2
+   }
+  ]
+ },
+ "s12": {
+  "text": "Isso é conhecido como encontro corporativo.",
+  "said": "Isso é conhecido como encontro corporativo.",
+  "model": "eleven_v4",
+  "duration": 3.318,
+  "words": [
+   {
+    "w": "Isso",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "é",
+    "s": 0.36,
+    "e": 0.4
+   },
+   {
+    "w": "conhecido",
+    "s": 0.48,
+    "e": 1.04
+   },
+   {
+    "w": "como",
+    "s": 1.12,
+    "e": 1.36
+   },
+   {
+    "w": "encontro",
+    "s": 1.52,
+    "e": 2.16
+   },
+   {
+    "w": "corporativo.",
+    "s": 2.24,
+    "e": 3.36
+   }
+  ]
+ },
+ "s13": {
+  "text": "Mas siga tudo isso, e no segundo encontro ela chega primeiro. De escavadeira rosa, de quarenta toneladas, modelo Cavadora 4000.",
+  "said": "Mas siga tudo isso, e no segundo encontro ela chega primeiro. De escavadeira rosa, de quarenta toneladas, modelo Cavadora quatro mil.",
+  "model": "eleven_v4",
+  "duration": 9.247,
+  "words": [
+   {
+    "w": "Mas",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "siga",
+    "s": 0.28,
+    "e": 0.48
+   },
+   {
+    "w": "tudo",
+    "s": 0.64,
+    "e": 0.88
+   },
+   {
+    "w": "isso,",
+    "s": 1.0,
+    "e": 1.44
+   },
+   {
+    "w": "e",
+    "s": 1.48,
+    "e": 1.52
+   },
+   {
+    "w": "no",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "segundo",
+    "s": 1.76,
+    "e": 2.0
+   },
+   {
+    "w": "encontro",
+    "s": 2.08,
+    "e": 2.56
+   },
+   {
+    "w": "ela",
+    "s": 2.72,
+    "e": 2.88
+   },
+   {
+    "w": "chega",
+    "s": 3.04,
+    "e": 3.28
+   },
+   {
+    "w": "primeiro.",
+    "s": 3.44,
+    "e": 3.96
+   },
+   {
+    "w": "De",
+    "s": 4.16,
+    "e": 4.24
+   },
+   {
+    "w": "escavadeira",
+    "s": 4.32,
+    "e": 4.88
+   },
+   {
+    "w": "rosa,",
+    "s": 4.96,
+    "e": 5.52
+   },
+   {
+    "w": "de",
+    "s": 5.6,
+    "e": 5.68
+   },
+   {
+    "w": "quarenta",
+    "s": 5.76,
+    "e": 6.28
+   },
+   {
+    "w": "toneladas,",
+    "s": 6.32,
+    "e": 7.2
+   },
+   {
+    "w": "modelo",
+    "s": 7.4,
+    "e": 7.6
+   },
+   {
+    "w": "Cavadora",
+    "s": 7.76,
+    "e": 8.32
+   },
+   {
+    "w": "4000.",
+    "s": 8.48,
+    "e": 9.28
+   }
+  ]
+ },
+ "s14": {
+  "text": "E no banco do passageiro, de smoking e gravata-borboleta, está o Roberto.",
+  "said": "E no banco do passageiro, de smoking e gravata-borboleta, está o Roberto.",
+  "model": "eleven_v4",
+  "duration": 4.989,
+  "words": [
+   {
+    "w": "E",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "no",
+    "s": 0.16,
+    "e": 0.24
+   },
+   {
+    "w": "banco",
+    "s": 0.32,
+    "e": 0.48
+   },
+   {
+    "w": "do",
+    "s": 0.52,
+    "e": 0.56
+   },
+   {
+    "w": "passageiro,",
+    "s": 0.64,
+    "e": 1.44
+   },
+   {
+    "w": "de",
+    "s": 1.52,
+    "e": 1.6
+   },
+   {
+    "w": "smoking",
+    "s": 1.68,
+    "e": 2.32
+   },
+   {
+    "w": "e",
+    "s": 2.36,
+    "e": 2.4
+   },
+   {
+    "w": "gravata-borboleta,",
+    "s": 2.48,
+    "e": 3.76
+   },
+   {
+    "w": "está",
+    "s": 3.84,
+    "e": 4.16
+   },
+   {
+    "w": "o",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "Roberto.",
+    "s": 4.36,
+    "e": 5.04
+   }
+  ]
+ }
+}

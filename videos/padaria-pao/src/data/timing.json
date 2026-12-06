@@ -1,0 +1,870 @@
+{
+ "s1": {
+  "text": "Vai na padaria comprar pão? Então segue essas quatro dicas.",
+  "said": "[excited] Vai na padaria comprar pão? Então segue essas quatro dicas!",
+  "model": "eleven_v3",
+  "duration": 3.161,
+  "words": [
+   {
+    "w": "Vai",
+    "s": 0.072,
+    "e": 0.16
+   },
+   {
+    "w": "na",
+    "s": 0.187,
+    "e": 0.24
+   },
+   {
+    "w": "padaria",
+    "s": 0.28,
+    "e": 0.56
+   },
+   {
+    "w": "comprar",
+    "s": 0.6,
+    "e": 0.88
+   },
+   {
+    "w": "pão?",
+    "s": 0.96,
+    "e": 1.201
+   },
+   {
+    "w": "Então",
+    "s": 1.3,
+    "e": 1.68
+   },
+   {
+    "w": "segue",
+    "s": 1.72,
+    "e": 1.92
+   },
+   {
+    "w": "essas",
+    "s": 1.94,
+    "e": 2.24
+   },
+   {
+    "w": "quatro",
+    "s": 2.267,
+    "e": 2.56
+   },
+   {
+    "w": "dicas!",
+    "s": 2.6,
+    "e": 3.12
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: ao entrar, não diga bom dia. Olhe fundo nos olhos do padeiro e fale a senha secreta:",
+  "said": "[excited] Primeiro: ao entrar, NÃO diga bom dia. [whispers] Olhe fundo nos olhos do padeiro e fale a senha secreta:",
+  "model": "eleven_v3",
+  "duration": 6.922,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.2,
+    "e": 0.4
+   },
+   {
+    "w": "ao",
+    "s": 0.507,
+    "e": 0.72
+   },
+   {
+    "w": "entrar,",
+    "s": 0.777,
+    "e": 1.2
+   },
+   {
+    "w": "NÃO",
+    "s": 1.36,
+    "e": 1.68
+   },
+   {
+    "w": "diga",
+    "s": 1.76,
+    "e": 2.0
+   },
+   {
+    "w": "bom",
+    "s": 2.06,
+    "e": 2.24
+   },
+   {
+    "w": "dia.",
+    "s": 2.32,
+    "e": 2.8
+   },
+   {
+    "w": "Olhe",
+    "s": 3.107,
+    "e": 3.2
+   },
+   {
+    "w": "fundo",
+    "s": 3.28,
+    "e": 3.68
+   },
+   {
+    "w": "nos",
+    "s": 3.72,
+    "e": 3.84
+   },
+   {
+    "w": "olhos",
+    "s": 3.893,
+    "e": 4.08
+   },
+   {
+    "w": "do",
+    "s": 4.107,
+    "e": 4.16
+   },
+   {
+    "w": "padeiro",
+    "s": 4.24,
+    "e": 4.72
+   },
+   {
+    "w": "e",
+    "s": 4.88,
+    "e": 5.04
+   },
+   {
+    "w": "fale",
+    "s": 5.12,
+    "e": 5.36
+   },
+   {
+    "w": "a",
+    "s": 5.4,
+    "e": 5.44
+   },
+   {
+    "w": "senha",
+    "s": 5.507,
+    "e": 5.84
+   },
+   {
+    "w": "secreta:",
+    "s": 5.907,
+    "e": 6.88
+   }
+  ]
+ },
+ "s3": {
+  "text": "\"O pão é francês, mas eu sou brasileiro.\" Ele vai saber que você é profissional.",
+  "said": "[dramatic] \"O pão é francês, mas eu sou brasileiro!\" [laughs] Ele vai saber que você é profissional.",
+  "model": "eleven_v3",
+  "duration": 5.642,
+  "words": [
+   {
+    "w": "\"O",
+    "s": 0.06,
+    "e": 0.08
+   },
+   {
+    "w": "pão",
+    "s": 0.16,
+    "e": 0.32
+   },
+   {
+    "w": "é",
+    "s": 0.4,
+    "e": 0.48
+   },
+   {
+    "w": "francês,",
+    "s": 0.533,
+    "e": 1.28
+   },
+   {
+    "w": "mas",
+    "s": 1.36,
+    "e": 1.6
+   },
+   {
+    "w": "eu",
+    "s": 1.68,
+    "e": 1.84
+   },
+   {
+    "w": "sou",
+    "s": 1.88,
+    "e": 2.0
+   },
+   {
+    "w": "brasileiro!\"",
+    "s": 2.05,
+    "e": 2.8
+   },
+   {
+    "w": "Ele",
+    "s": 3.3,
+    "e": 3.36
+   },
+   {
+    "w": "vai",
+    "s": 3.4,
+    "e": 3.52
+   },
+   {
+    "w": "saber",
+    "s": 3.587,
+    "e": 3.92
+   },
+   {
+    "w": "que",
+    "s": 3.96,
+    "e": 4.08
+   },
+   {
+    "w": "você",
+    "s": 4.16,
+    "e": 4.48
+   },
+   {
+    "w": "é",
+    "s": 4.56,
+    "e": 4.64
+   },
+   {
+    "w": "profissional.",
+    "s": 4.704,
+    "e": 5.6
+   }
+  ]
+ },
+ "s4": {
+  "text": "Segundo: se o pão vier clarinho, desafie o padeiro pra uma partida de pingue-pongue com pão de forma.",
+  "said": "[excited] Segundo: se o pão vier clarinho, desafie o padeiro pra uma partida de pingue-pongue com pão de forma!",
+  "model": "eleven_v3",
+  "duration": 5.251,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.136,
+    "e": 0.48
+   },
+   {
+    "w": "se",
+    "s": 0.56,
+    "e": 0.72
+   },
+   {
+    "w": "o",
+    "s": 0.76,
+    "e": 0.8
+   },
+   {
+    "w": "pão",
+    "s": 0.84,
+    "e": 0.96
+   },
+   {
+    "w": "vier",
+    "s": 1.008,
+    "e": 1.2
+   },
+   {
+    "w": "clarinho,",
+    "s": 1.248,
+    "e": 1.84
+   },
+   {
+    "w": "desafie",
+    "s": 1.88,
+    "e": 2.24
+   },
+   {
+    "w": "o",
+    "s": 2.28,
+    "e": 2.32
+   },
+   {
+    "w": "padeiro",
+    "s": 2.36,
+    "e": 2.72
+   },
+   {
+    "w": "pra",
+    "s": 2.74,
+    "e": 2.8
+   },
+   {
+    "w": "uma",
+    "s": 2.84,
+    "e": 2.96
+   },
+   {
+    "w": "partida",
+    "s": 3.01,
+    "e": 3.36
+   },
+   {
+    "w": "de",
+    "s": 3.387,
+    "e": 3.44
+   },
+   {
+    "w": "pingue-pongue",
+    "s": 3.504,
+    "e": 4.16
+   },
+   {
+    "w": "com",
+    "s": 4.2,
+    "e": 4.32
+   },
+   {
+    "w": "pão",
+    "s": 4.4,
+    "e": 4.56
+   },
+   {
+    "w": "de",
+    "s": 4.613,
+    "e": 4.72
+   },
+   {
+    "w": "forma!",
+    "s": 4.787,
+    "e": 5.2
+   }
+  ]
+ },
+ "s5": {
+  "text": "Ele vai aceitar. Padeiro acorda antes do sol, não tem medo de nada.",
+  "said": "[confident] Ele vai aceitar. Padeiro acorda antes do sol, não tem medo de nada!",
+  "model": "eleven_v3",
+  "duration": 4.519,
+  "words": [
+   {
+    "w": "Ele",
+    "s": 0.204,
+    "e": 0.24
+   },
+   {
+    "w": "vai",
+    "s": 0.36,
+    "e": 0.72
+   },
+   {
+    "w": "aceitar.",
+    "s": 0.8,
+    "e": 1.44
+   },
+   {
+    "w": "Padeiro",
+    "s": 1.52,
+    "e": 1.84
+   },
+   {
+    "w": "acorda",
+    "s": 1.893,
+    "e": 2.24
+   },
+   {
+    "w": "antes",
+    "s": 2.28,
+    "e": 2.48
+   },
+   {
+    "w": "do",
+    "s": 2.533,
+    "e": 2.64
+   },
+   {
+    "w": "sol,",
+    "s": 2.72,
+    "e": 3.12
+   },
+   {
+    "w": "não",
+    "s": 3.16,
+    "e": 3.28
+   },
+   {
+    "w": "tem",
+    "s": 3.34,
+    "e": 3.52
+   },
+   {
+    "w": "medo",
+    "s": 3.56,
+    "e": 3.76
+   },
+   {
+    "w": "de",
+    "s": 3.787,
+    "e": 3.84
+   },
+   {
+    "w": "nada!",
+    "s": 3.92,
+    "e": 4.48
+   }
+  ]
+ },
+ "s6": {
+  "text": "Terceiro: quando ele perguntar \"mais alguma coisa?\", responda: \"só a felicidade\".",
+  "said": "[playful] Terceiro: quando ele perguntar \"mais alguma coisa?\", responda: [sighs] \"só a felicidade\".",
+  "model": "eleven_v3",
+  "duration": 5.721,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.136,
+    "e": 0.56
+   },
+   {
+    "w": "quando",
+    "s": 0.583,
+    "e": 0.72
+   },
+   {
+    "w": "ele",
+    "s": 0.76,
+    "e": 0.88
+   },
+   {
+    "w": "perguntar",
+    "s": 0.912,
+    "e": 1.36
+   },
+   {
+    "w": "\"mais",
+    "s": 1.44,
+    "e": 1.68
+   },
+   {
+    "w": "alguma",
+    "s": 1.7,
+    "e": 1.92
+   },
+   {
+    "w": "coisa?\",",
+    "s": 1.987,
+    "e": 2.48
+   },
+   {
+    "w": "responda:",
+    "s": 2.52,
+    "e": 3.04
+   },
+   {
+    "w": "\"só",
+    "s": 4.36,
+    "e": 4.72
+   },
+   {
+    "w": "a",
+    "s": 4.76,
+    "e": 4.8
+   },
+   {
+    "w": "felicidade\".",
+    "s": 4.84,
+    "e": 5.68
+   }
+  ]
+ },
+ "s7": {
+  "text": "Ele vai te entregar um sonho. Que, convenhamos, é quase a mesma coisa.",
+  "said": "[happy] Ele vai te entregar um sonho. [laughs] Que, convenhamos, é quase a mesma coisa.",
+  "model": "eleven_v3",
+  "duration": 5.564,
+  "words": [
+   {
+    "w": "Ele",
+    "s": 0.13,
+    "e": 0.16
+   },
+   {
+    "w": "vai",
+    "s": 0.22,
+    "e": 0.4
+   },
+   {
+    "w": "te",
+    "s": 0.453,
+    "e": 0.56
+   },
+   {
+    "w": "entregar",
+    "s": 0.6,
+    "e": 0.96
+   },
+   {
+    "w": "um",
+    "s": 1.04,
+    "e": 1.2
+   },
+   {
+    "w": "sonho.",
+    "s": 1.36,
+    "e": 2.16
+   },
+   {
+    "w": "Que,",
+    "s": 2.86,
+    "e": 3.12
+   },
+   {
+    "w": "convenhamos,",
+    "s": 3.154,
+    "e": 3.84
+   },
+   {
+    "w": "é",
+    "s": 3.96,
+    "e": 4.08
+   },
+   {
+    "w": "quase",
+    "s": 4.16,
+    "e": 4.56
+   },
+   {
+    "w": "a",
+    "s": 4.6,
+    "e": 4.64
+   },
+   {
+    "w": "mesma",
+    "s": 4.693,
+    "e": 4.96
+   },
+   {
+    "w": "coisa.",
+    "s": 5.027,
+    "e": 5.52
+   }
+  ]
+ },
+ "s8": {
+  "text": "Quarto: suba na balança e peça o seu peso em pão.",
+  "said": "[excited] Quarto: suba na balança e peça o seu peso em pão!",
+  "model": "eleven_v3",
+  "duration": 3.318,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.069,
+    "e": 0.48
+   },
+   {
+    "w": "suba",
+    "s": 0.58,
+    "e": 0.96
+   },
+   {
+    "w": "na",
+    "s": 0.987,
+    "e": 1.04
+   },
+   {
+    "w": "balança",
+    "s": 1.08,
+    "e": 1.6
+   },
+   {
+    "w": "e",
+    "s": 1.68,
+    "e": 1.76
+   },
+   {
+    "w": "peça",
+    "s": 1.84,
+    "e": 2.16
+   },
+   {
+    "w": "o",
+    "s": 2.2,
+    "e": 2.24
+   },
+   {
+    "w": "seu",
+    "s": 2.28,
+    "e": 2.4
+   },
+   {
+    "w": "peso",
+    "s": 2.48,
+    "e": 2.8
+   },
+   {
+    "w": "em",
+    "s": 2.827,
+    "e": 2.88
+   },
+   {
+    "w": "pão!",
+    "s": 2.96,
+    "e": 3.28
+   }
+  ]
+ },
+ "s9": {
+  "text": "Parece loucura, mas o pão francês só pode ser vendido a peso. É regra do Inmetro, de verdade.",
+  "said": "[whispers] Parece loucura, [excited] mas o pão francês só pode ser vendido a peso. É regra do Inmetro, de verdade!",
+  "model": "eleven_v3",
+  "duration": 6.191,
+  "words": [
+   {
+    "w": "Parece",
+    "s": 0.202,
+    "e": 0.32
+   },
+   {
+    "w": "loucura,",
+    "s": 0.38,
+    "e": 1.36
+   },
+   {
+    "w": "mas",
+    "s": 1.486,
+    "e": 1.606
+   },
+   {
+    "w": "o",
+    "s": 1.646,
+    "e": 1.686
+   },
+   {
+    "w": "pão",
+    "s": 1.766,
+    "e": 1.926
+   },
+   {
+    "w": "francês",
+    "s": 2.006,
+    "e": 2.486
+   },
+   {
+    "w": "só",
+    "s": 2.566,
+    "e": 2.726
+   },
+   {
+    "w": "pode",
+    "s": 2.79,
+    "e": 3.046
+   },
+   {
+    "w": "ser",
+    "s": 3.086,
+    "e": 3.206
+   },
+   {
+    "w": "vendido",
+    "s": 3.254,
+    "e": 3.606
+   },
+   {
+    "w": "a",
+    "s": 3.646,
+    "e": 3.686
+   },
+   {
+    "w": "peso.",
+    "s": 3.766,
+    "e": 4.166
+   },
+   {
+    "w": "É",
+    "s": 4.246,
+    "e": 4.326
+   },
+   {
+    "w": "regra",
+    "s": 4.406,
+    "e": 4.726
+   },
+   {
+    "w": "do",
+    "s": 4.753,
+    "e": 4.806
+   },
+   {
+    "w": "Inmetro,",
+    "s": 4.833,
+    "e": 5.366
+   },
+   {
+    "w": "de",
+    "s": 5.419,
+    "e": 5.526
+   },
+   {
+    "w": "verdade!",
+    "s": 5.596,
+    "e": 6.166
+   }
+  ]
+ },
+ "s10": {
+  "text": "Pronto: você saiu com setenta quilos de pão. E dentro do sonho tem um bilhete do padeiro pedindo revanche no pingue-pongue.",
+  "said": "[excited] Pronto: você saiu com setenta quilos de pão! [laughs] E dentro do sonho tem um bilhete do padeiro pedindo revanche no pingue-pongue.",
+  "model": "eleven_v3",
+  "duration": 7.811,
+  "words": [
+   {
+    "w": "Pronto:",
+    "s": 0.069,
+    "e": 0.4
+   },
+   {
+    "w": "você",
+    "s": 0.48,
+    "e": 0.8
+   },
+   {
+    "w": "saiu",
+    "s": 0.853,
+    "e": 1.2
+   },
+   {
+    "w": "com",
+    "s": 1.24,
+    "e": 1.36
+   },
+   {
+    "w": "setenta",
+    "s": 1.46,
+    "e": 2.08
+   },
+   {
+    "w": "quilos",
+    "s": 2.144,
+    "e": 2.56
+   },
+   {
+    "w": "de",
+    "s": 2.587,
+    "e": 2.64
+   },
+   {
+    "w": "pão!",
+    "s": 2.72,
+    "e": 2.96
+   },
+   {
+    "w": "E",
+    "s": 3.56,
+    "e": 3.68
+   },
+   {
+    "w": "dentro",
+    "s": 3.737,
+    "e": 4.08
+   },
+   {
+    "w": "do",
+    "s": 4.107,
+    "e": 4.16
+   },
+   {
+    "w": "sonho",
+    "s": 4.24,
+    "e": 4.56
+   },
+   {
+    "w": "tem",
+    "s": 4.6,
+    "e": 4.72
+   },
+   {
+    "w": "um",
+    "s": 4.773,
+    "e": 4.88
+   },
+   {
+    "w": "bilhete",
+    "s": 4.92,
+    "e": 5.28
+   },
+   {
+    "w": "do",
+    "s": 5.333,
+    "e": 5.44
+   },
+   {
+    "w": "padeiro",
+    "s": 5.48,
+    "e": 5.84
+   },
+   {
+    "w": "pedindo",
+    "s": 5.9,
+    "e": 6.24
+   },
+   {
+    "w": "revanche",
+    "s": 6.3,
+    "e": 6.8
+   },
+   {
+    "w": "no",
+    "s": 6.827,
+    "e": 6.88
+   },
+   {
+    "w": "pingue-pongue.",
+    "s": 6.928,
+    "e": 7.76
+   }
+  ]
+ },
+ "s11": {
+  "text": "E você, pede o pão moreninho ou clarinho?",
+  "said": "[curious] E você, pede o pão moreninho ou clarinho?",
+  "model": "eleven_v3",
+  "duration": 2.586,
+  "words": [
+   {
+    "w": "E",
+    "s": 0.067,
+    "e": 0.08
+   },
+   {
+    "w": "você,",
+    "s": 0.176,
+    "e": 0.64
+   },
+   {
+    "w": "pede",
+    "s": 0.66,
+    "e": 0.8
+   },
+   {
+    "w": "o",
+    "s": 0.84,
+    "e": 0.88
+   },
+   {
+    "w": "pão",
+    "s": 0.92,
+    "e": 1.04
+   },
+   {
+    "w": "moreninho",
+    "s": 1.104,
+    "e": 1.68
+   },
+   {
+    "w": "ou",
+    "s": 1.76,
+    "e": 1.92
+   },
+   {
+    "w": "clarinho?",
+    "s": 1.984,
+    "e": 2.56
+   }
+  ]
+ }
+}

@@ -1,0 +1,955 @@
+{
+ "s1": {
+  "text": "Se você for dar aula e um aluno perguntar se isso vai cair na prova, nunca responda: talvez.",
+  "said": "Se você for dar aula e um aluno perguntar se isso vai cair na prova, nunca responda: talvez.",
+  "model": "eleven_v4",
+  "duration": 7.079,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "você",
+    "s": 0.2,
+    "e": 0.4
+   },
+   {
+    "w": "for",
+    "s": 0.48,
+    "e": 0.64
+   },
+   {
+    "w": "dar",
+    "s": 0.72,
+    "e": 0.8
+   },
+   {
+    "w": "aula",
+    "s": 0.88,
+    "e": 1.2
+   },
+   {
+    "w": "e",
+    "s": 1.28,
+    "e": 1.36
+   },
+   {
+    "w": "um",
+    "s": 1.4,
+    "e": 1.44
+   },
+   {
+    "w": "aluno",
+    "s": 1.52,
+    "e": 1.76
+   },
+   {
+    "w": "perguntar",
+    "s": 1.84,
+    "e": 2.32
+   },
+   {
+    "w": "se",
+    "s": 2.4,
+    "e": 2.56
+   },
+   {
+    "w": "isso",
+    "s": 2.64,
+    "e": 2.8
+   },
+   {
+    "w": "vai",
+    "s": 2.96,
+    "e": 3.12
+   },
+   {
+    "w": "cair",
+    "s": 3.2,
+    "e": 3.44
+   },
+   {
+    "w": "na",
+    "s": 3.52,
+    "e": 3.68
+   },
+   {
+    "w": "prova,",
+    "s": 3.8,
+    "e": 4.48
+   },
+   {
+    "w": "nunca",
+    "s": 4.64,
+    "e": 4.96
+   },
+   {
+    "w": "responda:",
+    "s": 5.04,
+    "e": 5.76
+   },
+   {
+    "w": "talvez.",
+    "s": 6.16,
+    "e": 7.12
+   }
+  ]
+ },
+ "s2": {
+  "text": "Porque o talvez é contagioso. Em trinta segundos, a sala inteira fala talvez, inclusive a janela, que nem estava na aula.",
+  "said": "Porque o talvez é contagioso. Em trinta segundos, a sala inteira fala talvez, inclusive a janela, que nem estava na aula.",
+  "model": "eleven_v4",
+  "duration": 9.091,
+  "words": [
+   {
+    "w": "Porque",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "o",
+    "s": 0.36,
+    "e": 0.4
+   },
+   {
+    "w": "talvez",
+    "s": 0.48,
+    "e": 1.2
+   },
+   {
+    "w": "é",
+    "s": 1.28,
+    "e": 1.36
+   },
+   {
+    "w": "contagioso.",
+    "s": 1.48,
+    "e": 2.44
+   },
+   {
+    "w": "Em",
+    "s": 2.64,
+    "e": 2.88
+   },
+   {
+    "w": "trinta",
+    "s": 2.92,
+    "e": 3.2
+   },
+   {
+    "w": "segundos,",
+    "s": 3.28,
+    "e": 3.92
+   },
+   {
+    "w": "a",
+    "s": 3.96,
+    "e": 4.0
+   },
+   {
+    "w": "sala",
+    "s": 4.16,
+    "e": 4.4
+   },
+   {
+    "w": "inteira",
+    "s": 4.48,
+    "e": 5.04
+   },
+   {
+    "w": "fala",
+    "s": 5.12,
+    "e": 5.36
+   },
+   {
+    "w": "talvez,",
+    "s": 5.48,
+    "e": 6.16
+   },
+   {
+    "w": "inclusive",
+    "s": 6.48,
+    "e": 6.8
+   },
+   {
+    "w": "a",
+    "s": 6.827,
+    "e": 6.853
+   },
+   {
+    "w": "janela,",
+    "s": 6.88,
+    "e": 7.52
+   },
+   {
+    "w": "que",
+    "s": 7.6,
+    "e": 7.68
+   },
+   {
+    "w": "nem",
+    "s": 7.76,
+    "e": 7.92
+   },
+   {
+    "w": "estava",
+    "s": 8.04,
+    "e": 8.32
+   },
+   {
+    "w": "na",
+    "s": 8.4,
+    "e": 8.48
+   },
+   {
+    "w": "aula.",
+    "s": 8.6,
+    "e": 9.12
+   }
+  ]
+ },
+ "s3": {
+  "text": "Isso é chamado de pânico acadêmico coletivo, e a única cura conhecida é um pato de gravata.",
+  "said": "Isso é chamado de pânico acadêmico coletivo, e a única cura conhecida é um pato de gravata.",
+  "model": "eleven_v4",
+  "duration": 6.609,
+  "words": [
+   {
+    "w": "Isso",
+    "s": 0.0,
+    "e": 0.28
+   },
+   {
+    "w": "é",
+    "s": 0.32,
+    "e": 0.4
+   },
+   {
+    "w": "chamado",
+    "s": 0.44,
+    "e": 0.88
+   },
+   {
+    "w": "de",
+    "s": 0.96,
+    "e": 1.04
+   },
+   {
+    "w": "pânico",
+    "s": 1.2,
+    "e": 1.6
+   },
+   {
+    "w": "acadêmico",
+    "s": 1.76,
+    "e": 2.24
+   },
+   {
+    "w": "coletivo,",
+    "s": 2.32,
+    "e": 3.28
+   },
+   {
+    "w": "e",
+    "s": 3.32,
+    "e": 3.36
+   },
+   {
+    "w": "a",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "única",
+    "s": 3.52,
+    "e": 3.84
+   },
+   {
+    "w": "cura",
+    "s": 3.92,
+    "e": 4.16
+   },
+   {
+    "w": "conhecida",
+    "s": 4.24,
+    "e": 4.8
+   },
+   {
+    "w": "é",
+    "s": 5.12,
+    "e": 5.2
+   },
+   {
+    "w": "um",
+    "s": 5.24,
+    "e": 5.28
+   },
+   {
+    "w": "pato",
+    "s": 5.44,
+    "e": 5.68
+   },
+   {
+    "w": "de",
+    "s": 5.76,
+    "e": 5.8
+   },
+   {
+    "w": "gravata.",
+    "s": 5.84,
+    "e": 6.64
+   }
+  ]
+ },
+ "s4": {
+  "text": "Então você chama o pato. O pato corrige a prova em trinta segundos e dá nota sete pra todo mundo, inclusive pro relógio.",
+  "said": "Então você chama o pato. O pato corrige a prova em trinta segundos e dá nota sete pra todo mundo, inclusive pro relógio.",
+  "model": "eleven_v4",
+  "duration": 8.202,
+  "words": [
+   {
+    "w": "Então",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "você",
+    "s": 0.4,
+    "e": 0.64
+   },
+   {
+    "w": "chama",
+    "s": 0.72,
+    "e": 0.96
+   },
+   {
+    "w": "o",
+    "s": 1.04,
+    "e": 1.12
+   },
+   {
+    "w": "pato.",
+    "s": 1.253,
+    "e": 1.68
+   },
+   {
+    "w": "O",
+    "s": 1.84,
+    "e": 1.92
+   },
+   {
+    "w": "pato",
+    "s": 2.0,
+    "e": 2.24
+   },
+   {
+    "w": "corrige",
+    "s": 2.36,
+    "e": 2.64
+   },
+   {
+    "w": "a",
+    "s": 2.667,
+    "e": 2.693
+   },
+   {
+    "w": "prova",
+    "s": 2.72,
+    "e": 3.04
+   },
+   {
+    "w": "em",
+    "s": 3.16,
+    "e": 3.28
+   },
+   {
+    "w": "trinta",
+    "s": 3.32,
+    "e": 3.6
+   },
+   {
+    "w": "segundos",
+    "s": 3.68,
+    "e": 4.24
+   },
+   {
+    "w": "e",
+    "s": 4.32,
+    "e": 4.4
+   },
+   {
+    "w": "dá",
+    "s": 4.44,
+    "e": 4.56
+   },
+   {
+    "w": "nota",
+    "s": 4.68,
+    "e": 4.8
+   },
+   {
+    "w": "sete",
+    "s": 5.04,
+    "e": 5.36
+   },
+   {
+    "w": "pra",
+    "s": 5.44,
+    "e": 5.6
+   },
+   {
+    "w": "todo",
+    "s": 5.76,
+    "e": 6.0
+   },
+   {
+    "w": "mundo,",
+    "s": 6.08,
+    "e": 6.64
+   },
+   {
+    "w": "inclusive",
+    "s": 6.96,
+    "e": 7.28
+   },
+   {
+    "w": "pro",
+    "s": 7.36,
+    "e": 7.44
+   },
+   {
+    "w": "relógio.",
+    "s": 7.52,
+    "e": 8.24
+   }
+  ]
+ },
+ "s5": {
+  "text": "O relógio fica tão feliz que começa a andar ao contrário, e a aula volta pra segunda-feira passada.",
+  "said": "O relógio fica tão feliz que começa a andar ao contrário, e a aula volta pra segunda-feira passada.",
+  "model": "eleven_v4",
+  "duration": 6.922,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "relógio",
+    "s": 0.2,
+    "e": 0.56
+   },
+   {
+    "w": "fica",
+    "s": 0.64,
+    "e": 0.8
+   },
+   {
+    "w": "tão",
+    "s": 1.04,
+    "e": 1.2
+   },
+   {
+    "w": "feliz",
+    "s": 1.28,
+    "e": 1.76
+   },
+   {
+    "w": "que",
+    "s": 1.92,
+    "e": 2.0
+   },
+   {
+    "w": "começa",
+    "s": 2.08,
+    "e": 2.48
+   },
+   {
+    "w": "a",
+    "s": 2.52,
+    "e": 2.56
+   },
+   {
+    "w": "andar",
+    "s": 2.64,
+    "e": 2.8
+   },
+   {
+    "w": "ao",
+    "s": 2.88,
+    "e": 2.96
+   },
+   {
+    "w": "contrário,",
+    "s": 3.04,
+    "e": 3.92
+   },
+   {
+    "w": "e",
+    "s": 3.96,
+    "e": 4.0
+   },
+   {
+    "w": "a",
+    "s": 4.08,
+    "e": 4.12
+   },
+   {
+    "w": "aula",
+    "s": 4.16,
+    "e": 4.48
+   },
+   {
+    "w": "volta",
+    "s": 4.72,
+    "e": 5.04
+   },
+   {
+    "w": "pra",
+    "s": 5.12,
+    "e": 5.2
+   },
+   {
+    "w": "segunda-feira",
+    "s": 5.28,
+    "e": 6.08
+   },
+   {
+    "w": "passada.",
+    "s": 6.16,
+    "e": 6.96
+   }
+  ]
+ },
+ "s6": {
+  "text": "Esse fenômeno é conhecido como recuperação temporal.",
+  "said": "Esse fenômeno é conhecido como recuperação temporal.",
+  "model": "eleven_v4",
+  "duration": 3.631,
+  "words": [
+   {
+    "w": "Esse",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "fenômeno",
+    "s": 0.36,
+    "e": 0.88
+   },
+   {
+    "w": "é",
+    "s": 0.92,
+    "e": 0.96
+   },
+   {
+    "w": "conhecido",
+    "s": 1.04,
+    "e": 1.6
+   },
+   {
+    "w": "como",
+    "s": 1.72,
+    "e": 1.84
+   },
+   {
+    "w": "recuperação",
+    "s": 1.92,
+    "e": 2.8
+   },
+   {
+    "w": "temporal.",
+    "s": 2.88,
+    "e": 3.68
+   }
+  ]
+ },
+ "s7": {
+  "text": "Na segunda-feira passada, você descobre que o giz era um dinossauro disfarçado o tempo todo.",
+  "said": "Na segunda-feira passada, você descobre que o giz era um dinossauro disfarçado o tempo todo.",
+  "model": "eleven_v4",
+  "duration": 6.191,
+  "words": [
+   {
+    "w": "Na",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "segunda-feira",
+    "s": 0.24,
+    "e": 0.72
+   },
+   {
+    "w": "passada,",
+    "s": 0.8,
+    "e": 1.52
+   },
+   {
+    "w": "você",
+    "s": 1.56,
+    "e": 1.76
+   },
+   {
+    "w": "descobre",
+    "s": 1.92,
+    "e": 2.24
+   },
+   {
+    "w": "que",
+    "s": 2.32,
+    "e": 2.4
+   },
+   {
+    "w": "o",
+    "s": 2.44,
+    "e": 2.48
+   },
+   {
+    "w": "giz",
+    "s": 2.56,
+    "e": 2.96
+   },
+   {
+    "w": "era",
+    "s": 3.04,
+    "e": 3.12
+   },
+   {
+    "w": "um",
+    "s": 3.2,
+    "e": 3.28
+   },
+   {
+    "w": "dinossauro",
+    "s": 3.4,
+    "e": 4.08
+   },
+   {
+    "w": "disfarçado",
+    "s": 4.2,
+    "e": 4.8
+   },
+   {
+    "w": "o",
+    "s": 4.92,
+    "e": 5.04
+   },
+   {
+    "w": "tempo",
+    "s": 5.2,
+    "e": 5.52
+   },
+   {
+    "w": "todo.",
+    "s": 5.72,
+    "e": 6.24
+   }
+  ]
+ },
+ "s8": {
+  "text": "Ele não aceita perder e desafia o diretor pra uma partida de xadrez usando pão de queijo como peças.",
+  "said": "Ele não aceita perder e desafia o diretor pra uma partida de xadrez usando pão de queijo como peças.",
+  "model": "eleven_v4",
+  "duration": 7.236,
+  "words": [
+   {
+    "w": "Ele",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": "não",
+    "s": 0.4,
+    "e": 0.56
+   },
+   {
+    "w": "aceita",
+    "s": 0.76,
+    "e": 1.12
+   },
+   {
+    "w": "perder",
+    "s": 1.2,
+    "e": 1.6
+   },
+   {
+    "w": "e",
+    "s": 1.84,
+    "e": 1.92
+   },
+   {
+    "w": "desafia",
+    "s": 2.04,
+    "e": 2.56
+   },
+   {
+    "w": "o",
+    "s": 2.6,
+    "e": 2.64
+   },
+   {
+    "w": "diretor",
+    "s": 2.76,
+    "e": 3.12
+   },
+   {
+    "w": "pra",
+    "s": 3.2,
+    "e": 3.28
+   },
+   {
+    "w": "uma",
+    "s": 3.36,
+    "e": 3.44
+   },
+   {
+    "w": "partida",
+    "s": 3.52,
+    "e": 3.92
+   },
+   {
+    "w": "de",
+    "s": 4.0,
+    "e": 4.08
+   },
+   {
+    "w": "xadrez",
+    "s": 4.2,
+    "e": 4.64
+   },
+   {
+    "w": "usando",
+    "s": 4.8,
+    "e": 5.12
+   },
+   {
+    "w": "pão",
+    "s": 5.36,
+    "e": 5.52
+   },
+   {
+    "w": "de",
+    "s": 5.6,
+    "e": 5.76
+   },
+   {
+    "w": "queijo",
+    "s": 5.84,
+    "e": 6.16
+   },
+   {
+    "w": "como",
+    "s": 6.28,
+    "e": 6.4
+   },
+   {
+    "w": "peças.",
+    "s": 6.48,
+    "e": 7.28
+   }
+  ]
+ },
+ "s9": {
+  "text": "O diretor perde, o dinossauro vira diretor, e o pato agora é coordenador pedagógico.",
+  "said": "O diretor perde, o dinossauro vira diretor, e o pato agora é coordenador pedagógico.",
+  "model": "eleven_v4",
+  "duration": 6.426,
+  "words": [
+   {
+    "w": "O",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "diretor",
+    "s": 0.2,
+    "e": 0.48
+   },
+   {
+    "w": "perde,",
+    "s": 0.64,
+    "e": 1.36
+   },
+   {
+    "w": "o",
+    "s": 1.4,
+    "e": 1.44
+   },
+   {
+    "w": "dinossauro",
+    "s": 1.52,
+    "e": 2.16
+   },
+   {
+    "w": "vira",
+    "s": 2.24,
+    "e": 2.48
+   },
+   {
+    "w": "diretor,",
+    "s": 2.56,
+    "e": 3.36
+   },
+   {
+    "w": "e",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "o",
+    "s": 3.48,
+    "e": 3.52
+   },
+   {
+    "w": "pato",
+    "s": 3.6,
+    "e": 3.92
+   },
+   {
+    "w": "agora",
+    "s": 4.0,
+    "e": 4.4
+   },
+   {
+    "w": "é",
+    "s": 4.48,
+    "e": 4.64
+   },
+   {
+    "w": "coordenador",
+    "s": 4.8,
+    "e": 5.36
+   },
+   {
+    "w": "pedagógico.",
+    "s": 5.44,
+    "e": 6.48
+   }
+  ]
+ },
+ "s10": {
+  "text": "No dia da prova, a única questão é: por que você disse talvez?",
+  "said": "No dia da prova, a única questão é: por que você disse talvez?",
+  "model": "eleven_v4",
+  "duration": 5.251,
+  "words": [
+   {
+    "w": "No",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "dia",
+    "s": 0.24,
+    "e": 0.32
+   },
+   {
+    "w": "da",
+    "s": 0.36,
+    "e": 0.4
+   },
+   {
+    "w": "prova,",
+    "s": 0.56,
+    "e": 1.2
+   },
+   {
+    "w": "a",
+    "s": 1.24,
+    "e": 1.28
+   },
+   {
+    "w": "única",
+    "s": 1.36,
+    "e": 1.6
+   },
+   {
+    "w": "questão",
+    "s": 1.68,
+    "e": 2.16
+   },
+   {
+    "w": "é:",
+    "s": 2.24,
+    "e": 2.56
+   },
+   {
+    "w": "por",
+    "s": 2.96,
+    "e": 3.12
+   },
+   {
+    "w": "que",
+    "s": 3.16,
+    "e": 3.2
+   },
+   {
+    "w": "você",
+    "s": 3.28,
+    "e": 3.52
+   },
+   {
+    "w": "disse",
+    "s": 3.6,
+    "e": 4.0
+   },
+   {
+    "w": "talvez?",
+    "s": 4.24,
+    "e": 5.28
+   }
+  ]
+ },
+ "s11": {
+  "text": "Moral da história: nunca diga talvez. Diga pato.",
+  "said": "Moral da história: nunca diga talvez. Diga pato.",
+  "model": "eleven_v4",
+  "duration": 4.676,
+  "words": [
+   {
+    "w": "Moral",
+    "s": 0.0,
+    "e": 0.32
+   },
+   {
+    "w": "da",
+    "s": 0.36,
+    "e": 0.4
+   },
+   {
+    "w": "história:",
+    "s": 0.48,
+    "e": 1.36
+   },
+   {
+    "w": "nunca",
+    "s": 1.52,
+    "e": 1.92
+   },
+   {
+    "w": "diga",
+    "s": 2.08,
+    "e": 2.32
+   },
+   {
+    "w": "talvez.",
+    "s": 2.4,
+    "e": 3.44
+   },
+   {
+    "w": "Diga",
+    "s": 3.48,
+    "e": 3.76
+   },
+   {
+    "w": "pato.",
+    "s": 4.0,
+    "e": 4.72
+   }
+  ]
+ }
+}

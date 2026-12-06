@@ -1,0 +1,1170 @@
+{
+ "s1": {
+  "text": "Vai ter prova surpresa amanhã, e você não estudou nada? Então nunca faça essas quatro coisas.",
+  "said": "Vai ter prova surpresa amanhã, e você não estudou nada? Então nunca faça essas quatro coisas.",
+  "model": "eleven_v4",
+  "duration": 6.766,
+  "words": [
+   {
+    "w": "Vai",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "ter",
+    "s": 0.24,
+    "e": 0.32
+   },
+   {
+    "w": "prova",
+    "s": 0.4,
+    "e": 0.64
+   },
+   {
+    "w": "surpresa",
+    "s": 0.72,
+    "e": 1.28
+   },
+   {
+    "w": "amanhã,",
+    "s": 1.4,
+    "e": 1.92
+   },
+   {
+    "w": "e",
+    "s": 1.96,
+    "e": 2.0
+   },
+   {
+    "w": "você",
+    "s": 2.08,
+    "e": 2.24
+   },
+   {
+    "w": "não",
+    "s": 2.32,
+    "e": 2.4
+   },
+   {
+    "w": "estudou",
+    "s": 2.48,
+    "e": 2.8
+   },
+   {
+    "w": "nada?",
+    "s": 2.96,
+    "e": 3.56
+   },
+   {
+    "w": "Então",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "nunca",
+    "s": 4.32,
+    "e": 4.72
+   },
+   {
+    "w": "faça",
+    "s": 4.8,
+    "e": 5.12
+   },
+   {
+    "w": "essas",
+    "s": 5.2,
+    "e": 5.52
+   },
+   {
+    "w": "quatro",
+    "s": 5.6,
+    "e": 5.92
+   },
+   {
+    "w": "coisas.",
+    "s": 6.0,
+    "e": 6.8
+   }
+  ]
+ },
+ "s2": {
+  "text": "Primeiro: eu sei que você quer colar. Mas nunca use um binóculos de teatro, modelo Vigia Dourado de dois metros, para ver a prova do amigo da frente. Isso tem nome: espionagem óptica. O binóculos acha que é um telescópio, aponta para a lua, e a professora vê você cumprimentando a lua. O resto é com você.",
+  "said": "Primeiro: eu sei que você quer colar. Mas nunca use um binóculos de teatro, modelo Vigia Dourado de dois metros, para ver a prova do amigo da frente. Isso tem nome: espionagem óptica. O binóculos acha que é um telescópio, aponta para a lua, e a professora vê você cumprimentando a lua. O resto é com você.",
+  "model": "eleven_v4",
+  "duration": 21.708,
+  "words": [
+   {
+    "w": "Primeiro:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 0.96,
+    "e": 1.12
+   },
+   {
+    "w": "sei",
+    "s": 1.28,
+    "e": 1.52
+   },
+   {
+    "w": "que",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "você",
+    "s": 1.72,
+    "e": 1.92
+   },
+   {
+    "w": "quer",
+    "s": 2.0,
+    "e": 2.16
+   },
+   {
+    "w": "colar.",
+    "s": 2.28,
+    "e": 2.64
+   },
+   {
+    "w": "Mas",
+    "s": 3.04,
+    "e": 3.28
+   },
+   {
+    "w": "nunca",
+    "s": 3.44,
+    "e": 3.84
+   },
+   {
+    "w": "use",
+    "s": 3.92,
+    "e": 4.16
+   },
+   {
+    "w": "um",
+    "s": 4.2,
+    "e": 4.24
+   },
+   {
+    "w": "binóculos",
+    "s": 4.32,
+    "e": 4.88
+   },
+   {
+    "w": "de",
+    "s": 4.92,
+    "e": 4.96
+   },
+   {
+    "w": "teatro,",
+    "s": 5.12,
+    "e": 5.68
+   },
+   {
+    "w": "modelo",
+    "s": 5.88,
+    "e": 6.08
+   },
+   {
+    "w": "Vigia",
+    "s": 6.16,
+    "e": 6.56
+   },
+   {
+    "w": "Dourado",
+    "s": 6.64,
+    "e": 7.12
+   },
+   {
+    "w": "de",
+    "s": 7.16,
+    "e": 7.2
+   },
+   {
+    "w": "dois",
+    "s": 7.36,
+    "e": 7.6
+   },
+   {
+    "w": "metros,",
+    "s": 7.68,
+    "e": 8.32
+   },
+   {
+    "w": "para",
+    "s": 8.4,
+    "e": 8.48
+   },
+   {
+    "w": "ver",
+    "s": 8.56,
+    "e": 8.64
+   },
+   {
+    "w": "a",
+    "s": 8.72,
+    "e": 8.8
+   },
+   {
+    "w": "prova",
+    "s": 8.88,
+    "e": 9.12
+   },
+   {
+    "w": "do",
+    "s": 9.16,
+    "e": 9.2
+   },
+   {
+    "w": "amigo",
+    "s": 9.28,
+    "e": 9.52
+   },
+   {
+    "w": "da",
+    "s": 9.56,
+    "e": 9.6
+   },
+   {
+    "w": "frente.",
+    "s": 9.76,
+    "e": 10.36
+   },
+   {
+    "w": "Isso",
+    "s": 10.56,
+    "e": 10.72
+   },
+   {
+    "w": "tem",
+    "s": 10.8,
+    "e": 10.96
+   },
+   {
+    "w": "nome:",
+    "s": 11.12,
+    "e": 11.6
+   },
+   {
+    "w": "espionagem",
+    "s": 11.76,
+    "e": 12.56
+   },
+   {
+    "w": "óptica.",
+    "s": 12.64,
+    "e": 13.32
+   },
+   {
+    "w": "O",
+    "s": 13.52,
+    "e": 13.6
+   },
+   {
+    "w": "binóculos",
+    "s": 13.68,
+    "e": 14.24
+   },
+   {
+    "w": "acha",
+    "s": 14.32,
+    "e": 14.56
+   },
+   {
+    "w": "que",
+    "s": 14.6,
+    "e": 14.64
+   },
+   {
+    "w": "é",
+    "s": 14.72,
+    "e": 14.747
+   },
+   {
+    "w": "um",
+    "s": 14.773,
+    "e": 14.8
+   },
+   {
+    "w": "telescópio,",
+    "s": 14.88,
+    "e": 15.76
+   },
+   {
+    "w": "aponta",
+    "s": 15.88,
+    "e": 16.24
+   },
+   {
+    "w": "para",
+    "s": 16.32,
+    "e": 16.4
+   },
+   {
+    "w": "a",
+    "s": 16.427,
+    "e": 16.453
+   },
+   {
+    "w": "lua,",
+    "s": 16.48,
+    "e": 17.04
+   },
+   {
+    "w": "e",
+    "s": 17.08,
+    "e": 17.12
+   },
+   {
+    "w": "a",
+    "s": 17.16,
+    "e": 17.2
+   },
+   {
+    "w": "professora",
+    "s": 17.32,
+    "e": 17.84
+   },
+   {
+    "w": "vê",
+    "s": 17.92,
+    "e": 18.0
+   },
+   {
+    "w": "você",
+    "s": 18.04,
+    "e": 18.4
+   },
+   {
+    "w": "cumprimentando",
+    "s": 18.48,
+    "e": 19.28
+   },
+   {
+    "w": "a",
+    "s": 19.32,
+    "e": 19.36
+   },
+   {
+    "w": "lua.",
+    "s": 19.48,
+    "e": 20.08
+   },
+   {
+    "w": "O",
+    "s": 20.12,
+    "e": 20.16
+   },
+   {
+    "w": "resto",
+    "s": 20.24,
+    "e": 20.64
+   },
+   {
+    "w": "é",
+    "s": 20.88,
+    "e": 20.96
+   },
+   {
+    "w": "com",
+    "s": 21.04,
+    "e": 21.12
+   },
+   {
+    "w": "você.",
+    "s": 21.16,
+    "e": 21.76
+   }
+  ]
+ },
+ "s3": {
+  "text": "Segundo: eu sei que a calculadora quebrou. Mas nunca use um formigueiro como calculadora, com cinco mil formigas enfileiradas em cada conta. Isso tem nome: matemática de fila. A conta de três mais quatro demora uma semana, e a formiga da raiz quadrada pede aumento.",
+  "said": "Segundo: eu sei que a calculadora quebrou. Mas nunca use um formigueiro como calculadora, com cinco mil formigas enfileiradas em cada conta. Isso tem nome: matemática de fila. A conta de três mais quatro demora uma semana, e a formiga da raiz quadrada pede aumento.",
+  "model": "eleven_v4",
+  "duration": 18.834,
+  "words": [
+   {
+    "w": "Segundo:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 0.8,
+    "e": 1.2
+   },
+   {
+    "w": "sei",
+    "s": 1.36,
+    "e": 1.52
+   },
+   {
+    "w": "que",
+    "s": 1.6,
+    "e": 1.68
+   },
+   {
+    "w": "a",
+    "s": 1.707,
+    "e": 1.733
+   },
+   {
+    "w": "calculadora",
+    "s": 1.76,
+    "e": 2.32
+   },
+   {
+    "w": "quebrou.",
+    "s": 2.4,
+    "e": 2.8
+   },
+   {
+    "w": "Mas",
+    "s": 3.2,
+    "e": 3.44
+   },
+   {
+    "w": "nunca",
+    "s": 3.6,
+    "e": 4.0
+   },
+   {
+    "w": "use",
+    "s": 4.12,
+    "e": 4.24
+   },
+   {
+    "w": "um",
+    "s": 4.28,
+    "e": 4.32
+   },
+   {
+    "w": "formigueiro",
+    "s": 4.4,
+    "e": 5.04
+   },
+   {
+    "w": "como",
+    "s": 5.12,
+    "e": 5.2
+   },
+   {
+    "w": "calculadora,",
+    "s": 5.28,
+    "e": 6.24
+   },
+   {
+    "w": "com",
+    "s": 6.36,
+    "e": 6.48
+   },
+   {
+    "w": "cinco",
+    "s": 6.64,
+    "e": 6.96
+   },
+   {
+    "w": "mil",
+    "s": 7.12,
+    "e": 7.28
+   },
+   {
+    "w": "formigas",
+    "s": 7.36,
+    "e": 7.84
+   },
+   {
+    "w": "enfileiradas",
+    "s": 7.92,
+    "e": 8.64
+   },
+   {
+    "w": "em",
+    "s": 8.72,
+    "e": 8.88
+   },
+   {
+    "w": "cada",
+    "s": 8.92,
+    "e": 9.12
+   },
+   {
+    "w": "conta.",
+    "s": 9.28,
+    "e": 9.68
+   },
+   {
+    "w": "Isso",
+    "s": 10.08,
+    "e": 10.24
+   },
+   {
+    "w": "tem",
+    "s": 10.32,
+    "e": 10.48
+   },
+   {
+    "w": "nome:",
+    "s": 10.64,
+    "e": 11.12
+   },
+   {
+    "w": "matemática",
+    "s": 11.2,
+    "e": 12.0
+   },
+   {
+    "w": "de",
+    "s": 12.08,
+    "e": 12.16
+   },
+   {
+    "w": "fila.",
+    "s": 12.32,
+    "e": 12.84
+   },
+   {
+    "w": "A",
+    "s": 13.04,
+    "e": 13.12
+   },
+   {
+    "w": "conta",
+    "s": 13.2,
+    "e": 13.44
+   },
+   {
+    "w": "de",
+    "s": 13.56,
+    "e": 13.68
+   },
+   {
+    "w": "três",
+    "s": 13.76,
+    "e": 13.92
+   },
+   {
+    "w": "mais",
+    "s": 14.0,
+    "e": 14.24
+   },
+   {
+    "w": "quatro",
+    "s": 14.28,
+    "e": 14.64
+   },
+   {
+    "w": "demora",
+    "s": 14.72,
+    "e": 15.12
+   },
+   {
+    "w": "uma",
+    "s": 15.2,
+    "e": 15.36
+   },
+   {
+    "w": "semana,",
+    "s": 15.44,
+    "e": 16.16
+   },
+   {
+    "w": "e",
+    "s": 16.2,
+    "e": 16.24
+   },
+   {
+    "w": "a",
+    "s": 16.28,
+    "e": 16.32
+   },
+   {
+    "w": "formiga",
+    "s": 16.4,
+    "e": 16.8
+   },
+   {
+    "w": "da",
+    "s": 16.88,
+    "e": 16.92
+   },
+   {
+    "w": "raiz",
+    "s": 16.96,
+    "e": 17.2
+   },
+   {
+    "w": "quadrada",
+    "s": 17.28,
+    "e": 17.76
+   },
+   {
+    "w": "pede",
+    "s": 17.92,
+    "e": 18.12
+   },
+   {
+    "w": "aumento.",
+    "s": 18.16,
+    "e": 18.88
+   }
+  ]
+ },
+ "s4": {
+  "text": "Terceiro: eu sei que a cola acabou. Mas nunca use gelatina de morango de sessenta gramas para grudar a folha na carteira. Isso tem nome: colagem comestível. A gelatina atrai o cachorro da escola, que chega, lambe a prova e entrega a sua letra para o diretor.",
+  "said": "Terceiro: eu sei que a cola acabou. Mas nunca use gelatina de morango de sessenta gramas para grudar a folha na carteira. Isso tem nome: colagem comestível. A gelatina atrai o cachorro da escola, que chega, lambe a prova e entrega a sua letra para o diretor.",
+  "model": "eleven_v4",
+  "duration": 18.051,
+  "words": [
+   {
+    "w": "Terceiro:",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "eu",
+    "s": 1.04,
+    "e": 1.22
+   },
+   {
+    "w": "sei",
+    "s": 1.28,
+    "e": 1.547
+   },
+   {
+    "w": "que",
+    "s": 1.6,
+    "e": 1.707
+   },
+   {
+    "w": "a",
+    "s": 1.72,
+    "e": 1.76
+   },
+   {
+    "w": "cola",
+    "s": 1.8,
+    "e": 2.02
+   },
+   {
+    "w": "acabou.",
+    "s": 2.08,
+    "e": 2.56
+   },
+   {
+    "w": "Mas",
+    "s": 2.96,
+    "e": 3.2
+   },
+   {
+    "w": "nunca",
+    "s": 3.36,
+    "e": 3.76
+   },
+   {
+    "w": "use",
+    "s": 3.84,
+    "e": 4.08
+   },
+   {
+    "w": "gelatina",
+    "s": 4.16,
+    "e": 4.56
+   },
+   {
+    "w": "de",
+    "s": 4.64,
+    "e": 4.68
+   },
+   {
+    "w": "morango",
+    "s": 4.72,
+    "e": 5.12
+   },
+   {
+    "w": "de",
+    "s": 5.2,
+    "e": 5.28
+   },
+   {
+    "w": "sessenta",
+    "s": 5.36,
+    "e": 5.84
+   },
+   {
+    "w": "gramas",
+    "s": 6.0,
+    "e": 6.32
+   },
+   {
+    "w": "para",
+    "s": 6.4,
+    "e": 6.56
+   },
+   {
+    "w": "grudar",
+    "s": 6.64,
+    "e": 6.96
+   },
+   {
+    "w": "a",
+    "s": 7.0,
+    "e": 7.04
+   },
+   {
+    "w": "folha",
+    "s": 7.2,
+    "e": 7.4
+   },
+   {
+    "w": "na",
+    "s": 7.44,
+    "e": 7.52
+   },
+   {
+    "w": "carteira.",
+    "s": 7.68,
+    "e": 8.28
+   },
+   {
+    "w": "Isso",
+    "s": 8.48,
+    "e": 8.64
+   },
+   {
+    "w": "tem",
+    "s": 8.72,
+    "e": 8.8
+   },
+   {
+    "w": "nome:",
+    "s": 8.88,
+    "e": 9.52
+   },
+   {
+    "w": "colagem",
+    "s": 9.68,
+    "e": 10.16
+   },
+   {
+    "w": "comestível.",
+    "s": 10.24,
+    "e": 11.24
+   },
+   {
+    "w": "A",
+    "s": 11.44,
+    "e": 11.52
+   },
+   {
+    "w": "gelatina",
+    "s": 11.6,
+    "e": 12.16
+   },
+   {
+    "w": "atrai",
+    "s": 12.36,
+    "e": 12.64
+   },
+   {
+    "w": "o",
+    "s": 12.68,
+    "e": 12.72
+   },
+   {
+    "w": "cachorro",
+    "s": 12.76,
+    "e": 13.12
+   },
+   {
+    "w": "da",
+    "s": 13.2,
+    "e": 13.24
+   },
+   {
+    "w": "escola,",
+    "s": 13.28,
+    "e": 13.92
+   },
+   {
+    "w": "que",
+    "s": 14.0,
+    "e": 14.08
+   },
+   {
+    "w": "chega,",
+    "s": 14.16,
+    "e": 14.8
+   },
+   {
+    "w": "lambe",
+    "s": 14.88,
+    "e": 15.2
+   },
+   {
+    "w": "a",
+    "s": 15.253,
+    "e": 15.307
+   },
+   {
+    "w": "prova",
+    "s": 15.36,
+    "e": 15.68
+   },
+   {
+    "w": "e",
+    "s": 15.92,
+    "e": 16.0
+   },
+   {
+    "w": "entrega",
+    "s": 16.12,
+    "e": 16.48
+   },
+   {
+    "w": "a",
+    "s": 16.507,
+    "e": 16.533
+   },
+   {
+    "w": "sua",
+    "s": 16.56,
+    "e": 16.72
+   },
+   {
+    "w": "letra",
+    "s": 16.8,
+    "e": 17.04
+   },
+   {
+    "w": "para",
+    "s": 17.12,
+    "e": 17.2
+   },
+   {
+    "w": "o",
+    "s": 17.24,
+    "e": 17.28
+   },
+   {
+    "w": "diretor.",
+    "s": 17.4,
+    "e": 18.08
+   }
+  ]
+ },
+ "s5": {
+  "text": "Quarto: eu sei que você está cansado. Mas nunca use o relógio da parede como despertador da prova. Isso tem nome: tempo emprestado. O relógio ganha pernas de pato, sai da parede, sobe no quadro e começa a dar aula de horário para a turma inteira.",
+  "said": "Quarto: eu sei que você está cansado. Mas nunca use o relógio da parede como despertador da prova. Isso tem nome: tempo emprestado. O relógio ganha pernas de pato, sai da parede, sobe no quadro e começa a dar aula de horário para a turma inteira.",
+  "model": "eleven_v4",
+  "duration": 17.084,
+  "words": [
+   {
+    "w": "Quarto:",
+    "s": 0.0,
+    "e": 0.8
+   },
+   {
+    "w": "eu",
+    "s": 0.92,
+    "e": 1.04
+   },
+   {
+    "w": "sei",
+    "s": 1.2,
+    "e": 1.36
+   },
+   {
+    "w": "que",
+    "s": 1.44,
+    "e": 1.52
+   },
+   {
+    "w": "você",
+    "s": 1.6,
+    "e": 1.76
+   },
+   {
+    "w": "está",
+    "s": 1.84,
+    "e": 2.0
+   },
+   {
+    "w": "cansado.",
+    "s": 2.04,
+    "e": 2.8
+   },
+   {
+    "w": "Mas",
+    "s": 2.96,
+    "e": 3.2
+   },
+   {
+    "w": "nunca",
+    "s": 3.36,
+    "e": 3.76
+   },
+   {
+    "w": "use",
+    "s": 3.84,
+    "e": 4.08
+   },
+   {
+    "w": "o",
+    "s": 4.107,
+    "e": 4.133
+   },
+   {
+    "w": "relógio",
+    "s": 4.16,
+    "e": 4.56
+   },
+   {
+    "w": "da",
+    "s": 4.6,
+    "e": 4.64
+   },
+   {
+    "w": "parede",
+    "s": 4.72,
+    "e": 5.12
+   },
+   {
+    "w": "como",
+    "s": 5.2,
+    "e": 5.28
+   },
+   {
+    "w": "despertador",
+    "s": 5.36,
+    "e": 6.08
+   },
+   {
+    "w": "da",
+    "s": 6.12,
+    "e": 6.16
+   },
+   {
+    "w": "prova.",
+    "s": 6.32,
+    "e": 6.72
+   },
+   {
+    "w": "Isso",
+    "s": 7.04,
+    "e": 7.2
+   },
+   {
+    "w": "tem",
+    "s": 7.28,
+    "e": 7.44
+   },
+   {
+    "w": "nome:",
+    "s": 7.6,
+    "e": 8.16
+   },
+   {
+    "w": "tempo",
+    "s": 8.32,
+    "e": 8.52
+   },
+   {
+    "w": "emprestado.",
+    "s": 8.56,
+    "e": 9.56
+   },
+   {
+    "w": "O",
+    "s": 9.76,
+    "e": 9.8
+   },
+   {
+    "w": "relógio",
+    "s": 9.84,
+    "e": 10.32
+   },
+   {
+    "w": "ganha",
+    "s": 10.4,
+    "e": 10.64
+   },
+   {
+    "w": "pernas",
+    "s": 10.72,
+    "e": 11.04
+   },
+   {
+    "w": "de",
+    "s": 11.08,
+    "e": 11.12
+   },
+   {
+    "w": "pato,",
+    "s": 11.28,
+    "e": 11.84
+   },
+   {
+    "w": "sai",
+    "s": 12.0,
+    "e": 12.16
+   },
+   {
+    "w": "da",
+    "s": 12.24,
+    "e": 12.32
+   },
+   {
+    "w": "parede,",
+    "s": 12.4,
+    "e": 13.04
+   },
+   {
+    "w": "sobe",
+    "s": 13.12,
+    "e": 13.36
+   },
+   {
+    "w": "no",
+    "s": 13.44,
+    "e": 13.52
+   },
+   {
+    "w": "quadro",
+    "s": 13.6,
+    "e": 13.92
+   },
+   {
+    "w": "e",
+    "s": 14.08,
+    "e": 14.16
+   },
+   {
+    "w": "começa",
+    "s": 14.24,
+    "e": 14.56
+   },
+   {
+    "w": "a",
+    "s": 14.6,
+    "e": 14.64
+   },
+   {
+    "w": "dar",
+    "s": 14.76,
+    "e": 14.88
+   },
+   {
+    "w": "aula",
+    "s": 14.96,
+    "e": 15.12
+   },
+   {
+    "w": "de",
+    "s": 15.2,
+    "e": 15.24
+   },
+   {
+    "w": "horário",
+    "s": 15.28,
+    "e": 15.6
+   },
+   {
+    "w": "para",
+    "s": 15.68,
+    "e": 15.76
+   },
+   {
+    "w": "a",
+    "s": 15.8,
+    "e": 15.84
+   },
+   {
+    "w": "turma",
+    "s": 16.0,
+    "e": 16.24
+   },
+   {
+    "w": "inteira.",
+    "s": 16.32,
+    "e": 17.12
+   }
+  ]
+ },
+ "s6": {
+  "text": "Se quiser saber mais dicas, segue o Professor. Até o formigueiro já segue.",
+  "said": "Se quiser saber mais dicas, segue o Professor. Até o formigueiro já segue.",
+  "model": "eleven_v4",
+  "duration": 4.989,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "quiser",
+    "s": 0.24,
+    "e": 0.4
+   },
+   {
+    "w": "saber",
+    "s": 0.48,
+    "e": 0.72
+   },
+   {
+    "w": "mais",
+    "s": 0.8,
+    "e": 1.12
+   },
+   {
+    "w": "dicas,",
+    "s": 1.16,
+    "e": 1.84
+   },
+   {
+    "w": "segue",
+    "s": 1.92,
+    "e": 2.16
+   },
+   {
+    "w": "o",
+    "s": 2.2,
+    "e": 2.24
+   },
+   {
+    "w": "Professor.",
+    "s": 2.52,
+    "e": 2.96
+   },
+   {
+    "w": "Até",
+    "s": 3.12,
+    "e": 3.44
+   },
+   {
+    "w": "o",
+    "s": 3.467,
+    "e": 3.493
+   },
+   {
+    "w": "formigueiro",
+    "s": 3.52,
+    "e": 4.24
+   },
+   {
+    "w": "já",
+    "s": 4.28,
+    "e": 4.4
+   },
+   {
+    "w": "segue.",
+    "s": 4.48,
+    "e": 5.04
+   }
+  ]
+ }
+}
