@@ -88,22 +88,23 @@ export type CamPose = {pos: THREE.Vector3; target: THREE.Vector3; fov: number};
 type Key = [number, V3, number, number, number];
 function camKeys(id: string, local: number): Key[] {
   const d = cutById[id].dur;
+  // enquadramentos centrados (az 0): o alvo fica no meio dos personagens da cena
   switch (id) {
-    case "s1": return [[0, [0, 2.4, 0], 20, 2, 3], [d, [0, 2.4, 0], 19, 0, 3]];
-    case "s2": return [[0, [0, 2.4, 0], 20, 0, 3], [d, [0, 2.4, 0], 19, -2, 3]];
+    case "s1": return [[0, [0.1, 2.4, 0], 25, 0, 3], [d, [0.1, 2.4, 0], 25, 0, 3]];
+    case "s2": return [[0, [0.1, 2.4, 0], 24, 0, 3], [d, [0.1, 2.4, 0], 24, 0, 3]];
     case "s3": {
       const p = profPose(cutById.s3.start + local)!;
-      const t: V3 = [p.x + 2.5, 2.2, p.z];
-      return [[local, t, 19, 0, 4], [local + 1, t, 19, 0, 4]];
+      const t: V3 = [p.x + 1.5, 2.2, p.z];
+      return [[local, t, 22, 0, 4], [local + 1, t, 22, 0, 4]];
     }
-    case "s4": return [[0, [STREET + 4.6, 2.2, 3.8], 30, -6, 8], [d, [STREET + 4.6, 2.2, 3.8], 29, -4, 8]];
+    case "s4": return [[0, [STREET + 5.2, 2.2, 3.8], 32, 0, 8], [d, [STREET + 5.2, 2.2, 3.8], 32, 0, 8]];
     case "s5": {
       const p = profPose(cutById.s5.start + local)!;
       const t: V3 = [p.x + 0.5, 2.4, p.z];
       return [[local, t, 15, 0, 4], [local + 1, t, 15, 0, 4]];
     }
-    case "s6": return [[0, [KIT + 1.0, 2.2, -2.0], 20, 6, 5], [d, [KIT + 1.0, 2.2, -2.0], 19, 2, 5]];
-    case "s7": return [[0, [STREET + 2.0, 2.4, 1.6], 20, 0, 4], [d, [STREET + 2.0, 2.4, 1.6], 19, 0, 4]];
+    case "s6": return [[0, [KIT + 1.0, 2.2, -2.0], 27, 0, 5], [d, [KIT + 1.0, 2.2, -2.0], 27, 0, 5]];
+    case "s7": return [[0, [STREET + 2.05, 2.4, 1.6], 18, 0, 4], [d, [STREET + 2.05, 2.4, 1.6], 18, 0, 4]];
   }
   return [[0, [0, 2, 0], 20, 0, 10], [d, [0, 2, 0], 20, 0, 10]];
 }

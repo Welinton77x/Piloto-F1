@@ -368,10 +368,20 @@ function makeSogra() {
 // ---------- carro estacionado com canteiro de flores no capô ----------
 function makeCar() {
   const g = new THREE.Group();
-  g.add(at(rbox(3.2, 0.9, 1.6, 0.12, "#2e86de"), 0, 0.85, 0));
-  g.add(at(rbox(1.9, 0.8, 1.45, 0.2, "#2e86de"), -0.25, 1.6, 0));
-  g.add(at(box(1.75, 0.5, 1.5, "#bfe6ff"), -0.25, 1.62, 0));
-  for (const [x, z] of [[-1.05, -0.85], [1.05, -0.85], [-1.05, 0.85], [1.05, 0.85]]) g.add(rot(at(cyl(0.42, 0.42, 0.34, "#222222"), x, 0.42, z), "z", Math.PI / 2));
+  // carroceria baixa (cor, capô e porta-malas) e cabine com para-brisa e vidros
+  g.add(at(rbox(3.2, 0.75, 1.7, 0.14, "#2e86de"), 0, 0.8, 0));
+  g.add(at(rbox(1.8, 0.7, 1.5, 0.18, "#2e86de"), -0.2, 1.5, 0));
+  g.add(at(box(1.62, 0.42, 1.56, "#bfe6ff"), -0.2, 1.52, 0));
+  g.add(at(box(0.08, 0.5, 1.2, "#ffffff"), 0.72, 1.45, 0));
+  g.add(at(box(0.08, 0.36, 1.1, "#ffdd55"), 1.62, 0.9, 0));
+  for (const [x, z] of [[-1.05, -0.92], [1.05, -0.92], [-1.05, 0.92], [1.05, 0.92]]) {
+    const wheel = at(cyl(0.4, 0.4, 0.3, "#1d1d1d"), x, 0.4, z);
+    wheel.rotation.x = Math.PI / 2;
+    g.add(wheel);
+    const hub = at(cyl(0.18, 0.18, 0.32, "#c9ced6"), x, 0.4, z);
+    hub.rotation.x = Math.PI / 2;
+    g.add(hub);
+  }
   return g;
 }
 function makeFlowers() {
@@ -406,6 +416,24 @@ function makeMower() {
   return g;
 }
 
+// roupa social do Professor: blazer azul-marinho, camisa branca, gravata bordô, calça cinza
+function dressSocial(prof) {
+  const hex = (c) => new THREE.Color(c).getHex();
+  const map = {
+    [hex("#f4f5f2")]: new THREE.MeshStandardMaterial({color: "#2c3e66", roughness: 0.7}), // blazer
+    [hex("#dfe2de")]: new THREE.MeshStandardMaterial({color: "#22304f", roughness: 0.7}), // blazer (sombra)
+    [hex("#4a4f58")]: new THREE.MeshStandardMaterial({color: "#2c3e66", roughness: 0.7}), // colete
+    [hex("#3a3d45")]: new THREE.MeshStandardMaterial({color: "#5a5f69", roughness: 0.8}), // calça
+    [hex("#7a5a3c")]: new THREE.MeshStandardMaterial({color: "#8b1e2d", roughness: 0.5}), // gravata
+  };
+  prof.traverse((m) => {
+    if (m.isMesh && m.material?.color) {
+      const r = map[m.material.color.getHex()];
+      if (r) m.material = r;
+    }
+  });
+}
+
 export function buildWorld() {
   const world = new THREE.Group();
   const refs = {};
@@ -425,6 +453,7 @@ export function buildWorld() {
   refs.street = st.userData;
 
   refs.prof = makeProfessor({mood: "feliz"});
+  dressSocial(refs.prof);
   refs.prof.traverse((m) => (m.castShadow = true));
   world.add(refs.prof);
 
