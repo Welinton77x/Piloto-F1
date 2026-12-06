@@ -1,0 +1,783 @@
+{
+ "s1": {
+  "text": "Vai conhecer o sogro pela primeira vez, então nunca faça essas cinco coisas.",
+  "said": "Vai conhecer o sogro pela primeira vez, então nunca faça essas cinco coisas.",
+  "model": "eleven_v4",
+  "duration": 5.642,
+  "words": [
+   {
+    "w": "Vai",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "conhecer",
+    "s": 0.24,
+    "e": 0.64
+   },
+   {
+    "w": "o",
+    "s": 0.68,
+    "e": 0.72
+   },
+   {
+    "w": "sogro",
+    "s": 0.8,
+    "e": 1.2
+   },
+   {
+    "w": "pela",
+    "s": 1.253,
+    "e": 1.36
+   },
+   {
+    "w": "primeira",
+    "s": 1.52,
+    "e": 2.0
+   },
+   {
+    "w": "vez,",
+    "s": 2.08,
+    "e": 2.64
+   },
+   {
+    "w": "então",
+    "s": 2.76,
+    "e": 3.04
+   },
+   {
+    "w": "nunca",
+    "s": 3.28,
+    "e": 3.6
+   },
+   {
+    "w": "faça",
+    "s": 3.76,
+    "e": 4.08
+   },
+   {
+    "w": "essas",
+    "s": 4.16,
+    "e": 4.48
+   },
+   {
+    "w": "cinco",
+    "s": 4.56,
+    "e": 4.8
+   },
+   {
+    "w": "coisas.",
+    "s": 4.88,
+    "e": 5.68
+   }
+  ]
+ },
+ "s2": {
+  "text": "Nunca aperte a mão dele com força: o sogro vira um saco de batata que ainda não abriu, e o seu braço sai de férias para o interior.",
+  "said": "Nunca aperte a mão dele com força: o sogro vira um saco de batata que ainda não abriu, e o seu braço sai de férias para o interior.",
+  "model": "eleven_v4",
+  "duration": 8.516,
+  "words": [
+   {
+    "w": "Nunca",
+    "s": 0.0,
+    "e": 0.48
+   },
+   {
+    "w": "aperte",
+    "s": 0.6,
+    "e": 0.88
+   },
+   {
+    "w": "a",
+    "s": 0.96,
+    "e": 1.0
+   },
+   {
+    "w": "mão",
+    "s": 1.04,
+    "e": 1.2
+   },
+   {
+    "w": "dele",
+    "s": 1.28,
+    "e": 1.44
+   },
+   {
+    "w": "com",
+    "s": 1.56,
+    "e": 1.68
+   },
+   {
+    "w": "força:",
+    "s": 1.76,
+    "e": 2.56
+   },
+   {
+    "w": "o",
+    "s": 2.6,
+    "e": 2.64
+   },
+   {
+    "w": "sogro",
+    "s": 2.72,
+    "e": 3.12
+   },
+   {
+    "w": "vira",
+    "s": 3.16,
+    "e": 3.28
+   },
+   {
+    "w": "um",
+    "s": 3.4,
+    "e": 3.52
+   },
+   {
+    "w": "saco",
+    "s": 3.6,
+    "e": 3.84
+   },
+   {
+    "w": "de",
+    "s": 3.92,
+    "e": 4.0
+   },
+   {
+    "w": "batata",
+    "s": 4.12,
+    "e": 4.48
+   },
+   {
+    "w": "que",
+    "s": 4.52,
+    "e": 4.56
+   },
+   {
+    "w": "ainda",
+    "s": 4.64,
+    "e": 4.88
+   },
+   {
+    "w": "não",
+    "s": 4.96,
+    "e": 5.04
+   },
+   {
+    "w": "abriu,",
+    "s": 5.12,
+    "e": 5.76
+   },
+   {
+    "w": "e",
+    "s": 5.8,
+    "e": 5.84
+   },
+   {
+    "w": "o",
+    "s": 5.88,
+    "e": 5.92
+   },
+   {
+    "w": "seu",
+    "s": 5.96,
+    "e": 6.08
+   },
+   {
+    "w": "braço",
+    "s": 6.16,
+    "e": 6.56
+   },
+   {
+    "w": "sai",
+    "s": 6.64,
+    "e": 6.8
+   },
+   {
+    "w": "de",
+    "s": 6.88,
+    "e": 7.12
+   },
+   {
+    "w": "férias",
+    "s": 7.16,
+    "e": 7.6
+   },
+   {
+    "w": "para",
+    "s": 7.64,
+    "e": 7.68
+   },
+   {
+    "w": "o",
+    "s": 7.72,
+    "e": 7.76
+   },
+   {
+    "w": "interior.",
+    "s": 7.92,
+    "e": 8.56
+   }
+  ]
+ },
+ "s3": {
+  "text": "Nunca elogie o bigode dele: ele acha que é um convite, e no dia seguinte você está cortando a grama dele com o cabelo.",
+  "said": "Nunca elogie o bigode dele: ele acha que é um convite, e no dia seguinte você está cortando a grama dele com o cabelo.",
+  "model": "eleven_v4",
+  "duration": 7.471,
+  "words": [
+   {
+    "w": "Nunca",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "elogie",
+    "s": 0.6,
+    "e": 0.96
+   },
+   {
+    "w": "o",
+    "s": 1.0,
+    "e": 1.04
+   },
+   {
+    "w": "bigode",
+    "s": 1.16,
+    "e": 1.52
+   },
+   {
+    "w": "dele:",
+    "s": 1.6,
+    "e": 2.16
+   },
+   {
+    "w": "ele",
+    "s": 2.24,
+    "e": 2.4
+   },
+   {
+    "w": "acha",
+    "s": 2.52,
+    "e": 2.64
+   },
+   {
+    "w": "que",
+    "s": 2.68,
+    "e": 2.72
+   },
+   {
+    "w": "é",
+    "s": 2.76,
+    "e": 2.8
+   },
+   {
+    "w": "um",
+    "s": 2.84,
+    "e": 2.88
+   },
+   {
+    "w": "convite,",
+    "s": 3.04,
+    "e": 3.76
+   },
+   {
+    "w": "e",
+    "s": 3.8,
+    "e": 3.84
+   },
+   {
+    "w": "no",
+    "s": 3.92,
+    "e": 4.0
+   },
+   {
+    "w": "dia",
+    "s": 4.08,
+    "e": 4.16
+   },
+   {
+    "w": "seguinte",
+    "s": 4.24,
+    "e": 4.72
+   },
+   {
+    "w": "você",
+    "s": 4.88,
+    "e": 5.04
+   },
+   {
+    "w": "está",
+    "s": 5.12,
+    "e": 5.28
+   },
+   {
+    "w": "cortando",
+    "s": 5.36,
+    "e": 5.84
+   },
+   {
+    "w": "a",
+    "s": 5.88,
+    "e": 5.92
+   },
+   {
+    "w": "grama",
+    "s": 6.0,
+    "e": 6.24
+   },
+   {
+    "w": "dele",
+    "s": 6.32,
+    "e": 6.56
+   },
+   {
+    "w": "com",
+    "s": 6.6,
+    "e": 6.64
+   },
+   {
+    "w": "o",
+    "s": 6.68,
+    "e": 6.72
+   },
+   {
+    "w": "cabelo.",
+    "s": 6.8,
+    "e": 7.52
+   }
+  ]
+ },
+ "s4": {
+  "text": "Nunca traga flores de presente: ele planta as flores no seu carro e a sua buzina passa a florescer no sinal.",
+  "said": "Nunca traga flores de presente: ele planta as flores no seu carro e a sua buzina passa a florescer no sinal.",
+  "model": "eleven_v4",
+  "duration": 7.001,
+  "words": [
+   {
+    "w": "Nunca",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "traga",
+    "s": 0.56,
+    "e": 0.8
+   },
+   {
+    "w": "flores",
+    "s": 0.96,
+    "e": 1.28
+   },
+   {
+    "w": "de",
+    "s": 1.36,
+    "e": 1.44
+   },
+   {
+    "w": "presente:",
+    "s": 1.68,
+    "e": 2.4
+   },
+   {
+    "w": "ele",
+    "s": 2.52,
+    "e": 2.64
+   },
+   {
+    "w": "planta",
+    "s": 2.68,
+    "e": 2.88
+   },
+   {
+    "w": "as",
+    "s": 2.96,
+    "e": 3.04
+   },
+   {
+    "w": "flores",
+    "s": 3.12,
+    "e": 3.36
+   },
+   {
+    "w": "no",
+    "s": 3.4,
+    "e": 3.44
+   },
+   {
+    "w": "seu",
+    "s": 3.52,
+    "e": 3.76
+   },
+   {
+    "w": "carro",
+    "s": 3.88,
+    "e": 4.16
+   },
+   {
+    "w": "e",
+    "s": 4.32,
+    "e": 4.4
+   },
+   {
+    "w": "a",
+    "s": 4.44,
+    "e": 4.48
+   },
+   {
+    "w": "sua",
+    "s": 4.52,
+    "e": 4.64
+   },
+   {
+    "w": "buzina",
+    "s": 4.72,
+    "e": 5.2
+   },
+   {
+    "w": "passa",
+    "s": 5.28,
+    "e": 5.52
+   },
+   {
+    "w": "a",
+    "s": 5.56,
+    "e": 5.6
+   },
+   {
+    "w": "florescer",
+    "s": 5.68,
+    "e": 6.16
+   },
+   {
+    "w": "no",
+    "s": 6.24,
+    "e": 6.32
+   },
+   {
+    "w": "sinal.",
+    "s": 6.36,
+    "e": 7.04
+   }
+  ]
+ },
+ "s5": {
+  "text": "Nunca chame ele de \"senhor\": ele responde \"senhor é o chefe\", e pede que você trabalhe de cavalo no churrasco.",
+  "said": "Nunca chame ele de \"senhor\": ele responde \"senhor é o chefe\", e pede que você trabalhe de cavalo no churrasco.",
+  "model": "eleven_v4",
+  "duration": 7.471,
+  "words": [
+   {
+    "w": "Nunca",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "chame",
+    "s": 0.56,
+    "e": 0.8
+   },
+   {
+    "w": "ele",
+    "s": 0.88,
+    "e": 1.04
+   },
+   {
+    "w": "de",
+    "s": 1.12,
+    "e": 1.2
+   },
+   {
+    "w": "\"senhor\":",
+    "s": 1.28,
+    "e": 2.16
+   },
+   {
+    "w": "ele",
+    "s": 2.24,
+    "e": 2.32
+   },
+   {
+    "w": "responde",
+    "s": 2.44,
+    "e": 2.88
+   },
+   {
+    "w": "\"senhor",
+    "s": 3.2,
+    "e": 3.6
+   },
+   {
+    "w": "é",
+    "s": 3.64,
+    "e": 3.68
+   },
+   {
+    "w": "o",
+    "s": 3.733,
+    "e": 3.787
+   },
+   {
+    "w": "chefe\",",
+    "s": 3.84,
+    "e": 4.48
+   },
+   {
+    "w": "e",
+    "s": 4.56,
+    "e": 4.64
+   },
+   {
+    "w": "pede",
+    "s": 4.72,
+    "e": 4.96
+   },
+   {
+    "w": "que",
+    "s": 5.0,
+    "e": 5.04
+   },
+   {
+    "w": "você",
+    "s": 5.12,
+    "e": 5.28
+   },
+   {
+    "w": "trabalhe",
+    "s": 5.36,
+    "e": 5.76
+   },
+   {
+    "w": "de",
+    "s": 5.8,
+    "e": 5.84
+   },
+   {
+    "w": "cavalo",
+    "s": 6.0,
+    "e": 6.56
+   },
+   {
+    "w": "no",
+    "s": 6.6,
+    "e": 6.64
+   },
+   {
+    "w": "churrasco.",
+    "s": 6.72,
+    "e": 7.52
+   }
+  ]
+ },
+ "s6": {
+  "text": "Nunca fale da sogra na frente dele: a sogra aparece atrás da porta com um pote de feijoada e não sai até você decorar a receita.",
+  "said": "Nunca fale da sogra na frente dele: a sogra aparece atrás da porta com um pote de feijoada e não sai até você decorar a receita.",
+  "model": "eleven_v4",
+  "duration": 9.091,
+  "words": [
+   {
+    "w": "Nunca",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "fale",
+    "s": 0.64,
+    "e": 0.88
+   },
+   {
+    "w": "da",
+    "s": 0.96,
+    "e": 1.04
+   },
+   {
+    "w": "sogra",
+    "s": 1.2,
+    "e": 1.6
+   },
+   {
+    "w": "na",
+    "s": 1.68,
+    "e": 1.76
+   },
+   {
+    "w": "frente",
+    "s": 1.8,
+    "e": 2.08
+   },
+   {
+    "w": "dele:",
+    "s": 2.16,
+    "e": 2.8
+   },
+   {
+    "w": "a",
+    "s": 2.84,
+    "e": 2.88
+   },
+   {
+    "w": "sogra",
+    "s": 2.96,
+    "e": 3.28
+   },
+   {
+    "w": "aparece",
+    "s": 3.36,
+    "e": 3.68
+   },
+   {
+    "w": "atrás",
+    "s": 3.8,
+    "e": 4.0
+   },
+   {
+    "w": "da",
+    "s": 4.08,
+    "e": 4.16
+   },
+   {
+    "w": "porta",
+    "s": 4.24,
+    "e": 4.56
+   },
+   {
+    "w": "com",
+    "s": 4.64,
+    "e": 4.72
+   },
+   {
+    "w": "um",
+    "s": 4.8,
+    "e": 4.96
+   },
+   {
+    "w": "pote",
+    "s": 5.0,
+    "e": 5.28
+   },
+   {
+    "w": "de",
+    "s": 5.32,
+    "e": 5.36
+   },
+   {
+    "w": "feijoada",
+    "s": 5.44,
+    "e": 6.0
+   },
+   {
+    "w": "e",
+    "s": 6.24,
+    "e": 6.32
+   },
+   {
+    "w": "não",
+    "s": 6.48,
+    "e": 6.64
+   },
+   {
+    "w": "sai",
+    "s": 6.8,
+    "e": 7.04
+   },
+   {
+    "w": "até",
+    "s": 7.12,
+    "e": 7.44
+   },
+   {
+    "w": "você",
+    "s": 7.52,
+    "e": 7.76
+   },
+   {
+    "w": "decorar",
+    "s": 7.92,
+    "e": 8.16
+   },
+   {
+    "w": "a",
+    "s": 8.2,
+    "e": 8.24
+   },
+   {
+    "w": "receita.",
+    "s": 8.4,
+    "e": 9.12
+   }
+  ]
+ },
+ "s7": {
+  "text": "Se quiser saber mais dicas, segue o Professor. Até o sogro já segue.",
+  "said": "Se quiser saber mais dicas, segue o Professor. Até o sogro já segue.",
+  "model": "eleven_v4",
+  "duration": 4.989,
+  "words": [
+   {
+    "w": "Se",
+    "s": 0.0,
+    "e": 0.16
+   },
+   {
+    "w": "quiser",
+    "s": 0.24,
+    "e": 0.4
+   },
+   {
+    "w": "saber",
+    "s": 0.48,
+    "e": 0.72
+   },
+   {
+    "w": "mais",
+    "s": 0.88,
+    "e": 1.12
+   },
+   {
+    "w": "dicas,",
+    "s": 1.2,
+    "e": 1.84
+   },
+   {
+    "w": "segue",
+    "s": 1.92,
+    "e": 2.16
+   },
+   {
+    "w": "o",
+    "s": 2.2,
+    "e": 2.24
+   },
+   {
+    "w": "Professor.",
+    "s": 2.52,
+    "e": 3.0
+   },
+   {
+    "w": "Até",
+    "s": 3.2,
+    "e": 3.52
+   },
+   {
+    "w": "o",
+    "s": 3.56,
+    "e": 3.6
+   },
+   {
+    "w": "sogro",
+    "s": 3.76,
+    "e": 4.16
+   },
+   {
+    "w": "já",
+    "s": 4.2,
+    "e": 4.32
+   },
+   {
+    "w": "segue.",
+    "s": 4.4,
+    "e": 5.04
+   }
+  ]
+ }
+}
