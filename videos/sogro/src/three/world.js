@@ -425,7 +425,6 @@ export function buildWorld() {
   refs.street = st.userData;
 
   refs.prof = makeProfessor({mood: "feliz"});
-  dressPajamas(refs.prof);
   refs.prof.traverse((m) => (m.castShadow = true));
   world.add(refs.prof);
 
@@ -434,7 +433,7 @@ export function buildWorld() {
   refs.sogra = makeSogra();
   world.add(refs.sogra);
   refs.car = makeCar();
-  refs.car.position.set(STREET + 6.4, 0, 6.6);
+  refs.car.position.set(STREET + 7.0, 0, 4.8);
   world.add(refs.car);
   refs.flowers = makeFlowers();
   refs.flowers.position.set(1.05, 1.3, 0);

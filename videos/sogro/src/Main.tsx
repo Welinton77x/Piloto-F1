@@ -14,7 +14,7 @@ const musicVolume = (f: number) => {
   return base * fadeOut;
 };
 
-const SFX_VOL: Record<string, number> = {pop: 0.45, aspirador: 0.3, whoosh: 0.45, crec: 0.55, vento: 0.35, tum: 0.6, tsss: 0.4, motor: 0.4, buzina: 0.35, passinhos: 0.45, plim: 0.5, suspiro: 0.45, violao: 0.4};
+const SFX_VOL: Record<string, number> = {pop: 0.225, aspirador: 0.15, whoosh: 0.225, crec: 0.275, vento: 0.175, tum: 0.3, tsss: 0.2, motor: 0.2, buzina: 0.175, passinhos: 0.225, plim: 0.25, suspiro: 0.225, violao: 0.2};
 const COMPUTED = new Set<string>();
 
 /** music: volume da trilha (1 = original da v2, 0.25 = bem baixa, 0 = sem trilha). */

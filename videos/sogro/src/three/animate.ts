@@ -43,7 +43,7 @@ export function profPose(frame: number): Pose | null {
       return {x: lerp(STREET - 2.6, STREET + 3.4, k), y: 0, z: 1.8, rot: Math.PI / 2, walk: walking ? 0.35 : 0};
     }
     case "s4":
-      return {x: STREET + 2.2, y: 0, z: 2.0, rot: 0.74, walk: 0};
+      return {x: STREET + 3.2, y: 0, z: 2.0, rot: 0.93, walk: 0};
     case "s5": {
       const k = prog(local, 0, d - 10);
       return {x: lerp(STREET - 6, STREET + 5, k), y: 0, z: 1.6, rot: Math.PI / 2, walk: k > 0 && k < 1 ? 0.35 : 0};
@@ -96,7 +96,7 @@ function camKeys(id: string, local: number): Key[] {
       const t: V3 = [p.x + 2.5, 2.2, p.z];
       return [[local, t, 19, 0, 4], [local + 1, t, 19, 0, 4]];
     }
-    case "s4": return [[0, [STREET + 4.0, 2.2, 4.0], 28, -6, 8], [d, [STREET + 4.0, 2.2, 4.0], 27, -4, 8]];
+    case "s4": return [[0, [STREET + 4.6, 2.2, 3.8], 30, -6, 8], [d, [STREET + 4.6, 2.2, 3.8], 29, -4, 8]];
     case "s5": {
       const p = profPose(cutById.s5.start + local)!;
       const t: V3 = [p.x + 0.5, 2.4, p.z];
@@ -138,7 +138,8 @@ export function applyFrame(refs: any, frame: number) {
   // --- Professor ---
   const P = refs.prof.userData.parts;
   const pp = profPose(frame)!;
-  refs.prof.position.set(pp.x, pp.y, pp.z);
+  const bob = pp.walk ? Math.abs(Math.sin(local * pp.walk)) * 0.07 : 0; // pisada: sobe e desce ao andar
+  refs.prof.position.set(pp.x, pp.y + bob, pp.z);
   refs.prof.rotation.set(0, pp.rot, 0);
   let mood = "feliz";
   if (id === "s2" && local >= W("s2", 8)) mood = "surpreso";
@@ -170,8 +171,8 @@ export function applyFrame(refs: any, frame: number) {
     refs.sogro.scale.set(1, 1, 1);
     const SP = refs.sogro.userData.parts;
     if (id === "s2") {
-      // aperto de mão: o sogro se achata como um saco de batata
-      const k = smooth(W("s2", 8), W("s2", 8) + 14, local);
+      // aperto de mão: o sogro se achata como um saco de batata (mola com leve sobressalto)
+      const k = spr(local, W("s2", 8), 7);
       refs.sogro.scale.set(1 + 0.25 * k, 1 - 0.28 * k, 1 + 0.25 * k);
       setBigLimb(SP.arms[1], {raise: 0.2, forward: 1.2, bend: 0.4});
     } else if (id === "s7") {
@@ -184,7 +185,8 @@ export function applyFrame(refs: any, frame: number) {
   refs.sogra.visible = !!sg;
   if (sg) {
     const walkingS = prog(local, 0, 40) < 1;
-    refs.sogra.position.set(sg.x, 0, sg.z);
+    const sgBob = walkingS ? Math.abs(Math.sin(local * 0.35)) * 0.06 : 0;
+    refs.sogra.position.set(sg.x, sgBob, sg.z);
     refs.sogra.rotation.set(0, sg.rot, 0);
     const GP = refs.sogra.userData.parts;
     GP.hips[0].rotation.x = walkingS ? Math.sin(local * 0.35) * 0.5 : 0;
@@ -194,24 +196,29 @@ export function applyFrame(refs: any, frame: number) {
   // --- objetos ---
   // carro com flores: as flores brotam do capô entre as palavras 8 e 12
   const fk = smooth(W("s4", 8), W("s4", 12), local);
-  refs.flowers.scale.setScalar(Math.max(0.001, id === "s4" ? 1.6 * fk : 1.6));
+  const pop = spr(local, W("s4", 8), 9); // flores brotam com mola (passam do tamanho e assentam)
+  refs.flowers.scale.setScalar(Math.max(0.001, id === "s4" ? 1.6 * pop : 1.6));
+  // carro quica quando as flores caem no capô
+  const cs = local - W("s4", 12);
+  const bounce = id === "s4" && cs > 0 ? 0.12 * Math.exp(-cs / 6) * Math.abs(Math.cos(cs * 0.7)) : 0;
+  refs.car.position.set(STREET + 7.0, bounce, 4.8);
   refs.flowers.visible = id === "s4" || id === "s5" || id === "s6" || id === "s7";
   refs.car.visible = id === "s4" || id === "s3" || id === "s5" || id === "s7";
 
   // cavalo de pau: sempre na mão do Professor durante a cavalgada
   refs.horse.visible = id === "s5";
-  refs.horse.position.set(pp.x + 0.95, 0, pp.z);
+  refs.horse.position.set(pp.x + 0.95, pp.walk ? Math.abs(Math.sin(local * pp.walk)) * 0.05 : 0, pp.z);
   refs.horse.rotation.set(0, pp.rot, 0);
 
   // cortador de grama: empurrado à frente do Professor na cena do bigode
   refs.mower.visible = id === "s3";
-  refs.mower.position.set(pp.x + 0.95, 0, pp.z);
+  refs.mower.position.set(pp.x + 0.95, id === "s3" ? 0.012 * Math.sin(local * 1.7) : 0, pp.z); // o cortador vibra ao empurrar
   refs.mower.rotation.set(0, pp.rot, 0);
 
   // vapor da panela na cozinha
   refs.steam.forEach((s: any, i: number) => {
     const k = ((local * 0.03 + i * 0.33) % 1);
-    s.position.set(-1.0 + (i - 1) * 0.22, 1.9 + k * 1.4, ROOM.z0 + 0.8);
+    s.position.set(-1.0 + (i - 1) * 0.22 + Math.sin(local * 0.05 + i) * 0.15 * k, 1.9 + k * 1.4, ROOM.z0 + 0.8);
     s.scale.setScalar(0.6 + k * 0.6);
     s.visible = id === "s6";
   });
