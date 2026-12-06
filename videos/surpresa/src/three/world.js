@@ -8,6 +8,9 @@ export const ROOM = {x: 7, z0: -6, z1: 6, H: 6.2};
 export const SALA = 0;
 export const DESK_Z = -2.6;
 export const PROF_START = {x: -0.6, z: 0.6, rot: 0};
+// carteiras: duas fileiras (fundo e meio da sala); cada aluno senta atrás da sua carteira
+export const DESKS = [[-4.4, -2.6], [-2.2, -2.6], [0, -2.6], [2.2, -2.6], [4.4, -2.6], [0, -0.8], [2.2, -0.8], [4.4, -0.8]];
+export const TEACHER = {x: 3.0, z: 1.6};
 
 const box = (w, h, d, c, o) => mesh(new THREE.BoxGeometry(w, h, d), c, o);
 const cyl = (rt, rb, h, c, o, seg = 24) => mesh(new THREE.CylinderGeometry(rt, rb, h, seg), c, o);
@@ -331,7 +334,7 @@ function buildClass() {
   bp.position.set(0, 3.6, ROOM.z0 + 0.15);
   g.add(bp);
   // carteiras da turma (fileiras atrás do Professor)
-  for (const x of [-2.2, 2.2]) for (const z of [DESK_Z, DESK_Z + 1.8]) {
+  for (const [x, z] of DESKS) {
     g.add(at(box(1.6, 0.12, 0.9, "#b07a46"), x, 1.0, z));
     for (const [dx, dz] of [[-0.7, -0.35], [0.7, -0.35], [-0.7, 0.35], [0.7, 0.35]]) g.add(at(box(0.09, 1.0, 0.09, "#5a3a22"), x + dx, 0.5, z + dz));
   }
@@ -421,9 +424,14 @@ function makeDog() {
   return g;
 }
 
+// professora em pé, com coque e saia azul
+function makeTeacher() {
+  return makePerson({shirt: "#e8708f", skin: "#f2c29f", hairStyle: "bun-back", hairC: "#5a3218", pants: "#2e4a7a"});
+}
+
 // colega sentado na carteira (personagem secundário, molde do usuário)
-function makeClassmate() {
-  const p = makePerson({shirt: "#3a9ad9", skin: "#d9a27a", hairStyle: "spiky", hairC: "#141414"});
+function makeClassmate(i = 0) {
+  const p = makePerson({shirt: SHIRTS[(i * 3 + 1) % 8], skin: SKINS[(i * 2 + 1) % 8], hairStyle: HAIRS[(i * 3 + 2) % 8], hairC: HAIR_COLORS[(i * 3 + 2) % 8]});
   p.userData.parts.hips.forEach((h) => (h.rotation.x = -1.45));
   return p;
 }
@@ -450,10 +458,20 @@ export function buildWorld() {
   world.add(refs.glue);
   refs.dog = makeDog();
   world.add(refs.dog);
-  refs.colega = makeClassmate();
-  refs.colega.position.set(2.2, 0, DESK_Z + 1.2);
-  refs.colega.rotation.y = Math.PI;
-  world.add(refs.colega);
+  // turma: um aluno atrás de cada carteira (o colega da frente é o da carteira 2,2 / -0.8)
+  refs.students = DESKS.map(([x, z], i) => {
+    const p = makeClassmate(i);
+    p.position.set(x, 0, z - 0.6);
+    p.rotation.y = Math.PI;
+    world.add(p);
+    return p;
+  });
+  refs.colega = refs.students[6];
+  // professora (personagem secundário): fica no canto da sala, olhando a turma
+  refs.professora = makeTeacher();
+  refs.professora.position.set(TEACHER.x, 0, TEACHER.z);
+  refs.professora.rotation.y = -0.5;
+  world.add(refs.professora);
   world.traverse((m) => {
     if (m.isMesh) m.castShadow = true;
   });

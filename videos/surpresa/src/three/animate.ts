@@ -4,7 +4,9 @@ import {spring} from "remotion";
 // @ts-ignore módulo JS
 import {setMood, setArm} from "./professor.js";
 // @ts-ignore módulo JS
-import {DESK_Z, PROF_START, ROOM} from "./world.js";
+import {setBigLimb} from "./gymcast.js";
+// @ts-ignore módulo JS
+import {DESK_Z, PROF_START, ROOM, TEACHER} from "./world.js";
 import {cutById, planById, sceneAt, wordLocal, FPS} from "../data/timeline";
 
 type V3 = [number, number, number];
@@ -59,7 +61,7 @@ type Key = [number, V3, number, number, number];
 function camKeys(id: string, local: number): Key[] {
   const d = cutById[id].dur;
   switch (id) {
-    case "s1": return [[0, [0.4, 2.4, -0.6], 22, 0, 3], [d, [0.4, 2.4, -0.6], 22, 0, 3]];
+    case "s1": return [[0, [0.6, 2.4, -0.6], 28, 0, 3], [d, [0.6, 2.4, -0.6], 28, 0, 3]];
     case "s2": return [[0, [0.2, 2.6, -0.2], 18, 0, 3], [d, [0.2, 2.6, -0.2], 18, 0, 3]];
     case "s3": return [[0, [-1.8, 2.2, -0.6], 20, 0, 4], [d, [-1.8, 2.2, -0.6], 20, 0, 4]];
     case "s4": return [[0, [1.3, 2.2, -0.6], 27, 0, 4], [d, [1.3, 2.2, -0.6], 27, 0, 4]];
@@ -68,7 +70,7 @@ function camKeys(id: string, local: number): Key[] {
       const t: V3 = [lerp(4.6, 1.2, k), 2.4, lerp(-0.6, -2.4, k)];
       return [[local, t, 22, 0, 4], [local + 1, t, 22, 0, 4]];
     }
-    case "s6": return [[0, [0, 2.4, 0], 20, 0, 3], [d, [0, 2.4, 0], 20, 0, 3]];
+    case "s6": return [[0, [1.0, 2.4, 0], 26, 0, 3], [d, [1.0, 2.4, 0], 26, 0, 3]];
   }
   return [[0, [0, 2, 0], 20, 0, 10], [d, [0, 2, 0], 20, 0, 10]];
 }
@@ -154,7 +156,18 @@ export function applyFrame(refs: any, frame: number) {
   if (id === "s4" && local >= W("s4", 31)) refs.dog.rotation.x = Math.sin((local - W("s4", 31)) * 0.5) * 0.25;
 
   // colega sentado com a folha na carteira
-  refs.colega.visible = id === "s4" || id === "s5" || id === "s2" || id === "s3";
+  // turma sempre na sala; a professora acena na abertura e aponta o quadro na contagem
+  refs.students.forEach((st: any, i: number) => {
+    st.position.y = 0;
+    st.visible = true;
+  });
+  const TP = refs.professora.userData.parts;
+  refs.professora.position.set(TEACHER.x, Math.abs(Math.sin(local * 0.2)) * (id === "s6" ? 0.05 : 0), TEACHER.z);
+  let tArm: any = {raise: 0.15, forward: 0.1, bend: 0.1};
+  if (id === "s1") tArm = {raise: 2.1 + Math.sin(local * 0.35) * 0.3, forward: 0, bend: 0.5}; // acena
+  if (id === "s3") tArm = {raise: 0.2, forward: 1.1, bend: 0.2}; // aponta o quadro
+  if (id === "s6") tArm = {raise: 0.2 + Math.sin(local * 0.4) * 0.2, forward: 0.1, bend: 0.4};
+  setBigLimb(TP.arms[1], tArm);
 
   // relógio: fica na parede e sai com pernas de pato na cena 5
   const ck = refs.clock;
