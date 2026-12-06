@@ -351,8 +351,10 @@ function makeClock() {
   const rim = at(cyl(0.98, 0.98, 0.1, "#e74c3c"), 0, 0, -0.02);
   rim.rotation.x = Math.PI / 2;
   g.add(rim);
-  g.add(at(box(0.07, 0.6, 0.05, "#1d1d1d"), 0, 0.28, 0.1));
-  g.add(at(box(0.5, 0.07, 0.05, "#1d1d1d"), 0.2, 0.0, 0.1));
+  const hour = at(box(0.07, 0.6, 0.05, "#1d1d1d"), 0, 0.28, 0.1);
+  const minute = at(box(0.5, 0.07, 0.05, "#1d1d1d"), 0.2, 0.0, 0.1);
+  g.add(hour, minute);
+  g.userData.hands = [hour, minute];
   const legs = [];
   for (const s of [-1, 1]) {
     const leg = at(cyl(0.05, 0.05, 0.9, "#1d1d1d"), s * 0.35, -1.25, 0);
@@ -371,7 +373,7 @@ function makeAnthill() {
   g.add(at(box(2.4, 0.04, 1.2, "#ffffff"), 0, 0.02, 0));
   const ants = [];
   for (let i = 0; i < 14; i++) {
-    const a = at(sphere(0.07, "#1d1d1d"), -1.0 + i * 0.15, 0.1, 0.3 * Math.sin(i * 0.8));
+    const a = at(sphere(0.12, "#1d1d1d"), -1.0 + i * 0.2, 0.1, 0.3 * Math.sin(i * 0.8));
     g.add(a);
     ants.push(a);
   }
@@ -409,6 +411,7 @@ function makeGlue() {
 // cachorro da escola (anda até a carteira na cena 4)
 function makeDog() {
   const g = new THREE.Group();
+  g.scale.setScalar(1.3);
   g.add(at(rbox(1.3, 0.6, 0.6, 0.15, "#c98a4b"), 0, 0.75, 0));
   g.add(at(rbox(0.5, 0.5, 0.5, 0.15, "#c98a4b"), 0.85, 1.1, 0));
   g.add(at(rbox(0.22, 0.3, 0.12, 0.05, "#7a4b2c"), 0.85, 1.4, 0.22));

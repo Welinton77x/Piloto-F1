@@ -31,7 +31,7 @@ export function profPose(frame: number): Pose | null {
   switch (id) {
     case "s1": return {x: PROF_START.x, y: 0, z: PROF_START.z, rot: 0, walk: 0};
     case "s2": return {x: PROF_START.x, y: 0, z: PROF_START.z, rot: 0, walk: 0};
-    case "s3": return {x: -1.6, y: 0, z: 0.4, rot: 0.5, walk: 0};
+    case "s3": return {x: -1.6, y: 0, z: 0.4, rot: 0, walk: 0};
     case "s4": return {x: -1.0, y: 0, z: 0.6, rot: 0, walk: 0};
     case "s5": {
       const k = prog(local, 0, d - 10);
@@ -105,7 +105,10 @@ export function applyFrame(refs: any, frame: number) {
   const pp = profPose(frame)!;
   const bob = pp.walk ? Math.abs(Math.sin(local * pp.walk)) * 0.07 : 0;
   refs.prof.position.set(pp.x, pp.y + bob, pp.z);
-  refs.prof.rotation.set(0, pp.rot, 0);
+  // na cena 2 ele vira para o colega, olhando pelos binóculos
+  const rotY = pp.rot; // o corpo fica de frente; quem mira é o binóculo
+  const aim = id === "s2" ? 0.6 * smooth(W("s2", 20), W("s2", 20) + 15, local) : 0; // mira no colega
+  refs.prof.rotation.set(0, rotY, 0);
   let mood = "feliz";
   if (id === "s2" && local >= W("s2", 11)) mood = "surpreso";
   if (id === "s4" && local >= W("s4", 26)) mood = "surpreso";
@@ -118,7 +121,7 @@ export function applyFrame(refs: any, frame: number) {
   let aR: any = {raise: 0.1, forward: walk ? walk : 0, bend: walk ? 0.4 : 0.1};
   if (id === "s1") aR = {raise: 0.25 + Math.sin(local * 0.3) * 0.15, forward: 0.2, bend: 0.2}; // acenando
   if (id === "s2") aL = aR = {raise: 0.2, forward: 1.3, bend: 1.2}; // binóculos no rosto
-  if (id === "s3") aR = {raise: 0.2, forward: 1.2, bend: 0.1, point: true}; // apontando para o formigueiro
+  if (id === "s3") aR = {raise: 0.9, forward: 0.4, bend: 0.1, point: true}; // apontando de lado para o formigueiro
   if (id === "s4") aR = {raise: 0.25, forward: 0.6, bend: 0.9};
   if (id === "s6") aR = {raise: 0.2 + Math.sin(local * 0.4) * 0.2, forward: 0.1, bend: 0.4};
   setArm(P.arms[0], aL);
@@ -126,13 +129,16 @@ export function applyFrame(refs: any, frame: number) {
 
   // binóculos: presos ao rosto do Professor na cena 2
   refs.bino.visible = id === "s2" && local >= W("s2", 11) - 4;
-  refs.bino.position.set(pp.x, 3.9, pp.z + 0.6);
-  refs.bino.rotation.set(0, pp.rot, 0);
+  refs.bino.position.set(pp.x + Math.sin(rotY) * 0.66, 3.02, pp.z + Math.cos(rotY) * 0.66);
+  refs.bino.rotation.set(0, rotY + aim, 0);
 
   // formigueiro: as formigas se mexem em fila na cena 3
   refs.anthill.visible = id === "s3";
+  // contagem: o Professor aponta uma formiga de cada vez e ela cresce
+  const count = Math.floor(prog(local, W("s3", 11), W("s3", 21)) * 14);
   refs.anthill.userData.ants.forEach((a: any, i: number) => {
     a.position.y = 0.1 + Math.abs(Math.sin(local * 0.25 + i)) * 0.05;
+    a.scale.setScalar(id === "s3" && i === count ? 2.4 : 1);
   });
 
   // gelatina na carteira: aparece na cena 4 e cai da carteira ao ser lambida
@@ -141,9 +147,11 @@ export function applyFrame(refs: any, frame: number) {
   // cachorro: entra andando pelo corredor e lambe a folha
   const dogK = prog(local, W("s4", 26), W("s4", 31));
   refs.dog.visible = id === "s4";
-  refs.dog.position.set(lerp(6.4, 3.6, dogK), 0, 0.3);
+  refs.dog.position.set(lerp(6.4, 3.0, dogK), 0, lerp(0.3, -0.5, dogK));
   refs.dog.rotation.set(0, Math.PI / 2 + 0.2, 0);
   refs.dog.position.y = dogK > 0 && dogK < 1 ? Math.abs(Math.sin(local * 0.4)) * 0.06 : 0;
+  // lambendo a folha: a cabeça balança depois que ele chega na carteira
+  if (id === "s4" && local >= W("s4", 31)) refs.dog.rotation.x = Math.sin((local - W("s4", 31)) * 0.5) * 0.25;
 
   // colega sentado com a folha na carteira
   refs.colega.visible = id === "s4" || id === "s5" || id === "s2" || id === "s3";
@@ -156,4 +164,9 @@ export function applyFrame(refs: any, frame: number) {
   ck.position.set(ckPos.x, ckPos.y + (onFloor ? Math.abs(Math.sin(local * 0.3)) * 0.08 : 0), ckPos.z);
   ck.rotation.set(0, onFloor ? -0.3 : 0, 0);
   ck.userData.legs.forEach((l: any) => (l.visible = onFloor));
+  // dando aula de horário: os ponteiros giram rápido depois de "dar aula"
+  const teach = id === "s5" && local >= W("s5", 36);
+  ck.userData.hands.forEach((h: any, i: number) => {
+    h.rotation.z = teach ? -(local - W("s5", 36)) * (0.35 + i * 0.25) : 0;
+  });
 }
