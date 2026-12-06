@@ -13,4 +13,4 @@ Status: APROVADO (2026-12-06, "Pode fazer"). Narrador: Will – Deep v4. Profess
 | s7 | Se quiser saber mais dicas, segue o Professor. Até o sogro já segue. | CTA com o sogro acenando; card @professorpowerguido |
 
 Termos pomposos (texto amarelo acima das cabeças): APERTO DE TORNEIRA, CORTE CAPILAR GRAMADO, FLORESCIMENTO AUTOMOTIVO, TROTE DOMINICAL, FEIJOADA PROTOCOLAR.
-Duração: ~55 s a 1.15×.
+Duração final: 0:48 (1.15×).
